@@ -103,8 +103,9 @@ void main() {
         }
       }
       final hint = find.text('لا فروع بعد — انقر + لإضافة فرع.');
-      final hintHeight =
-          hint.evaluate().isEmpty ? -1.0 : tester.getSize(hint).height;
+      final hintHeight = hint.evaluate().isEmpty
+          ? -1.0
+          : tester.getSize(hint.first).height;
       lines.add(
         '${question.id}: block actual=${actualBlockHeight.toStringAsFixed(2)} '
         'plan=${plannedBlockHeight.toStringAsFixed(2)} '
