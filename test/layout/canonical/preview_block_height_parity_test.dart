@@ -85,13 +85,37 @@ void main() {
       final plannedTitleHeight = LayoutUnits.ptToPx(
         plan.titleHeightPtOf(question.id)!,
       );
+      final bodyField = find.byKey(ValueKey<String>('body-${question.id}'));
+      final actualBodyHeight = tester.getSize(bodyField).height;
+      final actualBodyWidth = tester.getSize(bodyField).width;
+      var plannedBodyWidth = -1.0;
+      var plannedBodyHeight = -1.0;
+      for (final page in layout.pages) {
+        for (final block in page.blocks) {
+          if (block.semanticNodeId != question.id) continue;
+          for (final child in block.children) {
+            if (child.kind == LayoutBlockKind.body) {
+              plannedBodyWidth = child.rect.width;
+              plannedBodyHeight = child.rect.height;
+            }
+          }
+        }
+      }
+      final hint = find.text('لا فروع بعد — انقر + لإضافة فرع.');
+      final hintHeight =
+          hint.evaluate().isEmpty ? -1.0 : tester.getSize(hint).height;
       lines.add(
         '${question.id}: block actual=${actualBlockHeight.toStringAsFixed(2)} '
         'plan=${plannedBlockHeight.toStringAsFixed(2)} '
         'diff=${(actualBlockHeight - plannedBlockHeight).toStringAsFixed(2)} | '
         'title actual=${actualTitleHeight.toStringAsFixed(2)} '
         'plan=${plannedTitleHeight.toStringAsFixed(2)} '
-        'diff=${(actualTitleHeight - plannedTitleHeight).toStringAsFixed(2)}',
+        'diff=${(actualTitleHeight - plannedTitleHeight).toStringAsFixed(2)} | '
+        'body actual=${actualBodyHeight.toStringAsFixed(2)}x'
+        '${actualBodyWidth.toStringAsFixed(2)} '
+        'plan=${plannedBodyHeight.toStringAsFixed(2)}x'
+        '${plannedBodyWidth.toStringAsFixed(2)} | '
+        'hint=$hintHeight',
       );
     }
     // يفشل عمداً في التشخيص ليعرض القياسات في سجل CI.
