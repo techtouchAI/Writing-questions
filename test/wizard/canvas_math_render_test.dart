@@ -186,9 +186,10 @@ void main() {
       );
       await _pumpPreview(tester, controller);
 
-      // الحقول الفارغة لا تُطبع ولا تُنشئ محتوى وهمياً؛ تلميح واحد إرشادي
-      // للفرع المفقود، والسؤال يبقى بلا فروع وبلا أي معادلة.
-      expect(find.text('لا فروع بعد — انقر + لإضافة فرع.'), findsOneWidget);
+      // الحقول الفارغة لا تُطبع ولا تُنشئ محتوى وهمياً؛ ولا تلميح داخل
+      // هندسة الكتلة (كان يحجز 35px لا تُطبع في PDF). السؤال يبقى بلا فروع
+      // وبلا أي معادلة.
+      expect(find.text('لا فروع بعد — انقر + لإضافة فرع.'), findsNothing);
       expect(controller.questions.single.branches, isEmpty);
       expect(find.text('أ)'), findsNothing);
       expect(find.byType(Math), findsNothing);

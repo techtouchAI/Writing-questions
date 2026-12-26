@@ -6167,16 +6167,10 @@ class _ExamPreviewScreenState extends State<ExamPreviewScreen> {
           ),
         ],
         // السؤال الجديد يبدأ بلا فروع؛ تُنشأ فقط بطلب صريح (زر +).
-        if (question.branches.isEmpty)
-          Padding(
-            padding: const EdgeInsetsDirectional.only(start: 44, top: 2, bottom: 2),
-            child: Text(
-              layout.isLtr
-                  ? 'No branches yet — tap + to add one.'
-                  : 'لا فروع بعد — انقر + لإضافة فرع.',
-              style: PaperStyles.hint(textStyle),
-            ),
-          ),
+        // لا تلميح «لا فروع بعد» هنا: كان داخل هندسة الكتلة فيحجز 35px
+        // (نص 31px + حشوة 4px) لا تُطبع في PDF، فيزحف كل سؤال لاحق بمقدار
+        // ثابت. سطح الورقة يعرض ما يُطبع فقط؛ الإرشاد في شاشة إعداد السؤال
+        // (question_step_screen) وزر + في شريط إجراءات السؤال.
         for (final branch in data.branches) ...<Widget>[
           if (blockSpacing > 0) SizedBox(height: blockSpacing),
           _buildBranchBlock(controller, layout, branch, plan),

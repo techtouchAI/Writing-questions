@@ -184,7 +184,7 @@ void main() {
       expect(find.text('( ب )'), findsOneWidget);
     });
 
-    testWidgets('deletes the last branch and shows the empty hint', (tester) async {
+    testWidgets('deletes the last branch and leaves no hint geometry', (tester) async {
       final controller = ExamWizardController(document: _document());
       await _pumpPreview(tester, controller);
 
@@ -192,7 +192,9 @@ void main() {
       await tester.pump();
 
       expect(controller.document.questions.single.branches, isEmpty);
-      expect(find.textContaining('لا فروع بعد'), findsOneWidget);
+      // سطح الورقة يعرض ما يُطبع فقط: لا تلميح «لا فروع بعد» داخل هندسة
+      // الكتلة (كان يحجز 35px لا تُطبع في PDF فيزحف السؤال التالي).
+      expect(find.textContaining('لا فروع بعد'), findsNothing);
     });
   });
 
