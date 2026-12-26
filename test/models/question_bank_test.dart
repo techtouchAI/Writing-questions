@@ -168,7 +168,10 @@ void main() {
       for (final paper in bank.papers) {
         final questions = bank.questionsForPaper(paper.id);
         expect(questions, isNotEmpty, reason: paper.id);
-        expect(questions.first.order, 1, reason: paper.id);
+        // قد لا تبدأ الورقة من 1 (ورقة عربي سادس أدبي صفحة ثانية: س4–س8)،
+        // لكن ترتيب المصدر يجب أن يكون متزايداً دائماً.
+        expect(questions.first.order, greaterThanOrEqualTo(1),
+            reason: paper.id);
         for (var i = 1; i < questions.length; i++) {
           expect(
             questions[i].order,
