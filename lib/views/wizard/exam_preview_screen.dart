@@ -6001,7 +6001,9 @@ class _ExamPreviewScreenState extends State<ExamPreviewScreen> {
                 action(
                   key: 'ctx-delete',
                   icon: Icons.delete_outline,
-                  label: 'حذف',
+                  // «حذف المحدد» لا «حذف»: يميّزه عن زر تأكيد الحذف في حوار
+                  // حذف السؤال، ويوضح أنه يعمل على التحديد الصريح فقط.
+                  label: 'حذف المحدد',
                   enabled: deleteBranch != null || deleteQuestion != null,
                   onPressed: () {
                     if (deleteBranch != null) {
