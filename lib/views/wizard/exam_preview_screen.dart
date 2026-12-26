@@ -5966,7 +5966,7 @@ class _ExamPreviewScreenState extends State<ExamPreviewScreen> {
                             marksQuestion, marks);
                       }
                     },
-                    onSubmitted: (value) {
+                    onFieldSubmitted: (value) {
                       final marks = _parseMarks(value);
                       if (marks == null) {
                         _showMessage('أدخل الدرجة رقماً (مثال: 20).',
