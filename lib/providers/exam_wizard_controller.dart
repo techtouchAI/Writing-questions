@@ -425,6 +425,73 @@ class ExamWizardController extends ChangeNotifier {
     _clampCurrentQuestion();
   }
 
+  /// يُدرج أسئلة منقولة من بنك الأسئلة دفعة واحدة في نقطة تراجع واحدة.
+  ///
+  /// - كل سؤال مُدرَج يُنسخ بهويات جديدة كلياً ([QuestionModel.duplicated])
+  ///   حتى لو أُدرج السؤال نفسه مرتين أو أُعيد استعمال الكائن نفسه: لا
+  ///   تتكرر هوية سؤال/فرع/نقطة أبداً على الورقة، والترقيم اليدوي للأصل
+  ///   لا ينتقل (الرقم من الموضع).
+  /// - عند [atIndex] (وافتراضياً في آخر الورقة) تُحفظ المُدرَجات
+  ///   بالترتيب نفسه ترتيبَ المصدر، ثم يُعاد الترقيم حسب الإعداد.
+  /// - الورقة الجديدة بسؤال فارغ وحيد تُستبدل به المُدرَجات بدل ترك
+  ///   سؤال فارغ في المقدمة (ملء الورقة من البنك).
+  ///
+  /// يعيد فهرس أول سؤال مُدرَج، أو -1 إن كانت القائمة فارغة.
+  int insertQuestionsFromBank(
+    List<QuestionModel> inserted, {
+    int? atIndex,
+  }) {
+    if (inserted.isEmpty) {
+      return -1;
+    }
+    final onlyEmptyPlaceholder = questions.length == 1 &&
+        !questions.single.hasContent &&
+        questions.single.attachments.isEmpty &&
+        questions.single.dividerAfter == null;
+    final List<QuestionModel> fresh;
+    final ExamDocument next;
+    final int insertAt;
+    if (onlyEmptyPlaceholder && (atIndex == null || atIndex <= 1)) {
+      insertAt = 0;
+      fresh = <QuestionModel>[
+        for (var i = 0; i < inserted.length; i++)
+          inserted[i].duplicated(questionNumber: i + 1),
+      ];
+      next = _document.copyWith(questions: fresh);
+    } else {
+      insertAt = (atIndex ?? questions.length).clamp(0, questions.length);
+      fresh = <QuestionModel>[
+        for (var i = 0; i < inserted.length; i++)
+          inserted[i].duplicated(questionNumber: insertAt + i + 1),
+      ];
+      next = _document.withQuestionsInsertedAt(insertAt, fresh);
+    }
+    _commit(next);
+    _currentQuestionIndex =
+        insertAt.clamp(0, math.max(0, questions.length - 1));
+    _selectedQuestionIndex = _currentQuestionIndex;
+    _selectedBranch = null;
+    notifyListeners();
+    return insertAt;
+  }
+
+  /// يستبدل السؤال عند [index] بسؤال بنك منقول، في موضعه نفسه وبنقطة
+  /// تراجع واحدة وبهوية جديدة كلياً. يبقى التحرير الكامل بعد الاستبدال
+  /// كأي سؤال آخر. يعيد [index].
+  int replaceQuestionFromBank(int index, QuestionModel replacement) {
+    RangeError.checkValidIndex(index, questions, 'index');
+    _blockHeights.remove(questions[index].id);
+    final fresh = replacement.duplicated(
+      questionNumber: questions[index].questionNumber,
+    );
+    _commit(_document.withQuestionAt(index, fresh));
+    _currentQuestionIndex = index;
+    _selectedQuestionIndex = index;
+    _selectedBranch = null;
+    notifyListeners();
+    return index;
+  }
+
   void updateQuestionCategory(int index, String category) {
     _commit(_document.withQuestionAt(index, questions[index].copyWith(category: category)));
   }
