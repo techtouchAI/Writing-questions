@@ -346,6 +346,25 @@ class ExamDocument {
     );
   }
 
+  /// نسخة مع إدراج [inserted] دفعة واحدة عند الموضع [index] (يُسمح
+  /// بالموضع `questions.length` أي الإلحاق في الآخر) مع بقاء ترتيب
+  /// المُدرَجات كما هي، ثم يُعاد الترقيم حسب الإعداد. قائمة فارغة تعيد
+  /// المستند كما هو. هذه هي نقطة دخول أسئلة بنك الأسئلة إلى الورقة.
+  ExamDocument withQuestionsInsertedAt(
+    int index,
+    List<QuestionModel> inserted,
+  ) {
+    if (index < 0 || index > questions.length) {
+      throw RangeError.range(index, 0, questions.length, 'index');
+    }
+    if (inserted.isEmpty) {
+      return this;
+    }
+    final updated = List<QuestionModel>.of(questions)
+      ..insertAll(index, inserted);
+    return copyWith(questions: updated);
+  }
+
   ExamDocument withQuestionRemoved(int index) {
     RangeError.checkValidIndex(index, questions, 'index');
     final updated = List<QuestionModel>.of(questions)..removeAt(index);

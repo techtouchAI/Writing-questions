@@ -54,6 +54,7 @@ import 'header_footer_forms.dart';
 import 'paper_header_footer_view.dart';
 import 'paper_styles.dart';
 import 'question_fields_sheet.dart';
+import 'question_bank_picker_sheet.dart';
 import 'preview_toolbar.dart';
 
 /// مرجع عنصر عائم (مستندياً، أو مرفق قديم داخل سؤال/فرع).
@@ -3489,6 +3490,17 @@ class _ExamPreviewScreenState extends State<ExamPreviewScreen> {
         ),
         actions: <Widget>[
           IconButton(
+            key: const ValueKey<String>('preview-question-bank'),
+            constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
+            icon: const Icon(Icons.library_books_outlined),
+            tooltip: 'بنك الأسئلة',
+            onPressed: _isBusy
+                ? null
+                : () {
+                    unawaited(_showQuestionBank());
+                  },
+          ),
+          IconButton(
             constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
             icon: const Icon(Icons.settings_outlined),
             tooltip: 'إعدادات الورقة',
@@ -5801,6 +5813,33 @@ class _ExamPreviewScreenState extends State<ExamPreviewScreen> {
     ));
   }
 
+  /// بنك الأسئلة: منتقي أوراق مفرّعة من المصادر تُملى في الورقة بترتيب
+  /// المصدر (ورقة كاملة أو سؤالاً منفرداً، وإدراجاً بعد المحدد أو
+  /// استبدالاً له). بعد الإدراج يصير أول سؤال مُدرَج هو المحدَّد على
+  /// الورقة فيكتب المدرس فيه مباشرة أو يفتح «خاناته» كما يحب.
+  Future<void> _showQuestionBank() async {
+    if (_locked || _isBusy) {
+      return;
+    }
+    final controller = _controller!;
+    final replaceIndex = _actionQuestionIndex();
+    final insertedId = await showModalBottomSheet<String>(
+      context: context,
+      isScrollControlled: true,
+      builder: (sheetContext) => QuestionBankPickerSheet(
+        controller: controller,
+        replaceIndex: replaceIndex,
+      ),
+    );
+    if (!mounted || insertedId == null) {
+      return;
+    }
+    setState(() {
+      _clearSelection();
+      _selectedQuestions.add(insertedId);
+    });
+  }
+
   /// الشريط السياقي السفلي: أدوات الكتابة اليومية في مكان واحد ثابت أسفل
   /// الشاشة وخارج هندسة الورقة — سؤال/فرع/نقطة جدد، الدرجة بحقل رقمي
   /// مباشر (لا حوار)، معادلة بصرية للحقل النشط، وحذف العنصر المحدَّد
@@ -5953,6 +5992,15 @@ class _ExamPreviewScreenState extends State<ExamPreviewScreen> {
                   label: 'خانات',
                   enabled: index != null,
                   onPressed: () => _showQuestionFields(index!),
+                ),
+                action(
+                  key: 'ctx-question-bank',
+                  icon: Icons.library_books_outlined,
+                  label: 'بنك الأسئلة',
+                  enabled: true,
+                  onPressed: () {
+                    unawaited(_showQuestionBank());
+                  },
                 ),
                 const SizedBox(width: 4),
                 // الدرجة: رقم خام يُكتب هنا فيُطبع في موضعه على الورقة
