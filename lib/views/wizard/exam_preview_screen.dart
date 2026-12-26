@@ -8196,16 +8196,4 @@ String _readableInlineContent(InlineContent content) {
     appendNode(node);
   }
   return buffer.toString().replaceAll(RegExp(r'\s+'), ' ').trim();
-}  appendNode(node.opening);
-      appendNode(node.number);
-      appendNode(node.numberUnitGap);
-      appendNode(node.unit);
-      appendNode(node.closing);
-    }
-  }
-
-  for (final node in content.nodes) {
-    appendNode(node);
-  }
-  return buffer.toString().replaceAll(RegExp(r'\s+'), ' ').trim();
 }
