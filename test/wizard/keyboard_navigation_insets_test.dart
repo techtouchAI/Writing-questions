@@ -51,7 +51,7 @@ void main() {
         // PointsEditor also owns a FilledButton ('تطبيق'). Never let a
         // generic first-button finder stand in for the actual navigation.
         final next = find.ancestor(
-          of: find.text(header ? 'التالي: إعداد السؤال الأول' : 'التالي: سؤال جديد'),
+          of: find.text(header ? 'التالي: ورقة الأسئلة' : 'التالي: سؤال جديد'),
           matching: find.byWidgetPredicate((widget) => widget is FilledButton),
         );
         expect(next, findsOneWidget);

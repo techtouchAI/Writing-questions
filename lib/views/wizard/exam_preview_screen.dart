@@ -3473,6 +3473,9 @@ class _ExamPreviewScreenState extends State<ExamPreviewScreen> {
     final selectionFormat = _selectionFormatState();
 
     return Scaffold(
+      // الشريط السياقي السفلي خارج الورقة تماماً: لا يشارك هندستها
+      // المطبوعة ولا يغيّر أي ارتفاع فيها (نفس قاعدة شريط الأدوات العلوي).
+      bottomNavigationBar: _buildContextBar(controller),
       appBar: AppBar(
         // العنوان ثابت حرفياً (تعتمد عليه اختبارات الواجهة)؛ عدد الصفحات
         // يظهر في حوار المراجعة قبل التصدير.
@@ -3480,7 +3483,7 @@ class _ExamPreviewScreenState extends State<ExamPreviewScreen> {
         leading: IconButton(
           constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
           icon: const Icon(Icons.arrow_forward),
-          tooltip: 'العودة للأسئلة',
+          tooltip: 'العودة للترويسة',
           onPressed: widget.onBackToQuestions,
         ),
         actions: <Widget>[
@@ -5777,6 +5780,245 @@ class _ExamPreviewScreenState extends State<ExamPreviewScreen> {
               ),
             ),
           ],
+        ),
+      ),
+    );
+  }
+
+  /// الشريط السياقي السفلي: أدوات الكتابة اليومية في مكان واحد ثابت أسفل
+  /// الشاشة وخارج هندسة الورقة — سؤال/فرع/نقطة جدد، الدرجة بحقل رقمي
+  /// مباشر (لا حوار)، معادلة بصرية للحقل النشط، وحذف العنصر المحدَّد
+  /// صراحة. يبقى شريط الأدوات العلوي للأدوات الخبيرة (تكرار/رقم/ترتيب).
+  ///
+  /// آلية التبسيط: المدرس لا يتنقّل بين شاشات ولا يفتح حوارات لأرقام
+  /// وتواليف متكررة؛ يحدّد العنصر على الورقة فيجد أدواته تحته فوراً.
+  Widget _buildContextBar(ExamWizardController controller) {
+    final document = controller.document;
+    final index = _actionQuestionIndex();
+    final busy = _locked || _isBusy;
+
+    final PointsOwner? editOwner = _multiSelect
+        ? null
+        : _selectedBranches.length == 1
+            ? PointsOwner.branch(_selectedBranches.single)
+            : _selectedQuestions.length == 1 && index != null
+                ? PointsOwner.question(index)
+                : null;
+
+    // هدف حقل الدرجة: الفرع المحدَّد صراحةً أولاً، وإلا السؤال المستهدف.
+    // (لا يُشتق الفرع الوحيد تلقائياً هنا كما في `_actionBranchRef` كي لا
+    // يتبدّل معنى الحقل بمجرد حذف فرع.)
+    final BranchRef? marksBranch = !_multiSelect &&
+            _selectedBranches.length == 1 &&
+            document.containsRef(_selectedBranches.single)
+        ? _selectedBranches.single
+        : null;
+    final int? marksQuestion = marksBranch == null ? index : null;
+    final String? marksKey = marksBranch != null
+        ? 'b:${marksBranch.questionIndex}:${marksBranch.branchIndex}'
+        : marksQuestion != null
+            ? 'q:$marksQuestion'
+            : null;
+    final String marksInitial = marksBranch != null
+        ? _formatMarksInput(document.branchAt(marksBranch).marks)
+        : marksQuestion != null
+            ? _formatMarksInput(
+                controller.questions[marksQuestion].marksOverride ?? 0)
+            : '';
+
+    // حقل المعادلة: النشط فعلاً أولاً (مكان المؤشر)، وإلا منطوق العنصر
+    // المستهدف (فرع محدد ← سؤال مستهدف).
+    String? mathFieldKey;
+    final activeKey = _activeFieldKey;
+    if (activeKey != null && _fields.containsKey(activeKey)) {
+      mathFieldKey = activeKey;
+    } else if (marksBranch != null) {
+      mathFieldKey = _branchStatementKey(document.branchAt(marksBranch).id);
+    } else if (index != null) {
+      mathFieldKey = _statementKey(controller.questions[index].id);
+    }
+
+    // الحذف على التحديد الصريح فقط: لا حذف كيان لم يقصده المستخدم عبر
+    // اشتقاقات الأدوات (فرع وحيد/سؤال حالي).
+    final BranchRef? deleteBranch = !_multiSelect &&
+            _selectedBranches.length == 1 &&
+            document.containsRef(_selectedBranches.single)
+        ? _selectedBranches.single
+        : null;
+    final int? deleteQuestion = deleteBranch == null &&
+            !_multiSelect &&
+            _selectedQuestions.length == 1
+        ? index
+        : null;
+
+    if (busy || (index == null && mathFieldKey == null)) {
+      return const SizedBox.shrink();
+    }
+
+    Widget action({
+      required String key,
+      required IconData icon,
+      required String label,
+      required bool enabled,
+      required VoidCallback onPressed,
+    }) {
+      return TextButton.icon(
+        key: ValueKey<String>(key),
+        onPressed: enabled ? onPressed : null,
+        icon: Icon(icon, size: 20),
+        label: Text(label),
+        style: TextButton.styleFrom(
+          minimumSize: const Size(48, 48),
+          padding: const EdgeInsets.symmetric(horizontal: 10),
+        ),
+      );
+    }
+
+    return Material(
+      key: const ValueKey<String>('preview-context-bar'),
+      color: Theme.of(context).colorScheme.surfaceContainerHighest,
+      child: SafeArea(
+        top: false,
+        child: Container(
+          decoration: BoxDecoration(
+            border: Border(
+              top: BorderSide(color: Theme.of(context).dividerColor),
+            ),
+          ),
+          child: SingleChildScrollView(
+            scrollDirection: Axis.horizontal,
+            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+            child: Row(
+              children: <Widget>[
+                action(
+                  key: 'ctx-add-question',
+                  icon: Icons.add_circle_outline,
+                  label: 'سؤال',
+                  enabled: true,
+                  onPressed: () {
+                    controller.addQuestion();
+                    // العنصر الجديد يصير المحدَّد فوراً: يكتب المدرس فيه
+                    // مباشرة والشريط يعمل عليه.
+                    setState(() {
+                      _clearSelection();
+                      _selectedQuestions.add(controller.questions.last.id);
+                    });
+                  },
+                ),
+                action(
+                  key: 'ctx-add-branch',
+                  icon: Icons.add,
+                  label: 'فرع',
+                  enabled: index != null,
+                  onPressed: () {
+                    final questionIndex = index!;
+                    controller.addBranch(questionIndex);
+                    setState(() {
+                      _clearSelection();
+                      _selectedBranches.add(BranchRef(
+                        questionIndex: questionIndex,
+                        branchIndex: controller
+                                .questions[questionIndex].branches.length -
+                            1,
+                      ));
+                    });
+                  },
+                ),
+                action(
+                  key: 'ctx-add-point',
+                  icon: Icons.add,
+                  label: 'نقطة',
+                  enabled: editOwner != null,
+                  onPressed: () => controller.addPoint(editOwner!),
+                ),
+                const SizedBox(width: 4),
+                // الدرجة: رقم خام يُكتب هنا فيُطبع في موضعه على الورقة
+                // بصيغة «(٢٠ درجة)». فارغٌ للسؤال = تلقائي (مجموع
+                // الفروع والنقاط)، وللفرع = صفر — كحواري التحرير السابقين.
+                SizedBox(
+                  key: const ValueKey<String>('ctx-marks-field'),
+                  width: 84,
+                  child: TextFormField(
+                    // مفتاح بهدف الحقل: تبدّل الهدف (سؤال/فرع) يعيد قراءة
+                    // قيمته من النموذج، ولا تمسّ إعادة البناء نصاً يُكتب.
+                    key: ValueKey<String>('ctx-marks-input-$marksKey'),
+                    initialValue: marksInitial,
+                    enabled: marksKey != null,
+                    keyboardType:
+                        const TextInputType.numberWithOptions(decimal: true),
+                    textInputAction: TextInputAction.done,
+                    decoration: InputDecoration(
+                      isDense: true,
+                      hintText: marksBranch != null ? 'درجة الفرع' : 'الدرجة',
+                      helperText: marksBranch == null && marksQuestion != null
+                          ? 'فارغ = تلقائي'
+                          : null,
+                      border: const OutlineInputBorder(),
+                    ),
+                    onChanged: (value) {
+                      if (value.trim().isEmpty) return;
+                      final marks = _parseMarks(value);
+                      if (marks == null) return;
+                      if (marksBranch != null) {
+                        controller.updateBranchMarks(marksBranch, marks);
+                      } else if (marksQuestion != null) {
+                        controller.updateQuestionMarksOverride(
+                            marksQuestion, marks);
+                      }
+                    },
+                    onFieldSubmitted: (value) {
+                      final marks = _parseMarks(value);
+                      if (marks == null) {
+                        _showMessage('أدخل الدرجة رقماً (مثال: 20).',
+                            isError: true);
+                        return;
+                      }
+                      if (marksBranch != null) {
+                        controller.updateBranchMarks(marksBranch, marks);
+                      } else if (marksQuestion != null) {
+                        controller.updateQuestionMarksOverride(
+                          marksQuestion,
+                          value.trim().isEmpty ? null : marks,
+                        );
+                      }
+                    },
+                  ),
+                ),
+                const SizedBox(width: 4),
+                action(
+                  key: 'ctx-math',
+                  icon: Icons.functions,
+                  label: 'معادلة',
+                  enabled:
+                      mathFieldKey != null && _fields.containsKey(mathFieldKey),
+                  onPressed: () {
+                    final field = _fields[mathFieldKey];
+                    if (field != null) {
+                      unawaited(_editEquationInFieldController(field));
+                    }
+                  },
+                ),
+                action(
+                  key: 'ctx-delete',
+                  icon: Icons.delete_outline,
+                  // «حذف المحدد» لا «حذف»: يميّزه عن زر تأكيد الحذف في حوار
+                  // حذف السؤال، ويوضح أنه يعمل على التحديد الصريح فقط.
+                  label: 'حذف المحدد',
+                  enabled: deleteBranch != null || deleteQuestion != null,
+                  onPressed: () {
+                    if (deleteBranch != null) {
+                      setState(() {
+                        controller.removeBranch(deleteBranch);
+                        _clearSelection();
+                      });
+                    } else if (deleteQuestion != null) {
+                      _confirmDeleteQuestion(deleteQuestion);
+                    }
+                  },
+                ),
+              ],
+            ),
+          ),
         ),
       ),
     );

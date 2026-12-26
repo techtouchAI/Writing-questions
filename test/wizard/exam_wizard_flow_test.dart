@@ -13,8 +13,6 @@ import 'package:writing_questions_app/models/point_kind.dart';
 import 'package:writing_questions_app/models/question_model.dart';
 import 'package:writing_questions_app/models/question_option.dart';
 import 'package:writing_questions_app/providers/exam_wizard_controller.dart';
-import 'package:writing_questions_app/views/widgets/mixed_content_editor.dart';
-import 'package:writing_questions_app/views/widgets/rich_content_field.dart';
 import 'package:writing_questions_app/views/widgets/tex_text.dart';
 import 'package:writing_questions_app/views/wizard/branch_editor_card.dart';
 import 'package:writing_questions_app/views/wizard/exam_preview_screen.dart';
@@ -183,7 +181,7 @@ Widget _preview(ExamWizardController controller) {
 
 void main() {
   group('Wizard step flow', () {
-    testWidgets('walks header → first question → second question → preview', (tester) async {
+    testWidgets('يكتب مباشرة على الورقة: ترويسة ← ورقة بلا خطوة إعداد', (tester) async {
       tester.view.physicalSize = const Size(1200, 2000);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.resetPhysicalSize);
@@ -200,74 +198,64 @@ void main() {
       expect(find.text('مثال: ساعتان'), findsOneWidget);
       expect(find.text('إضافة مدرس ثانٍ (يمين الورقة)'), findsOneWidget);
 
-      await tester.ensureVisible(find.text('التالي: إعداد السؤال الأول'));
-      await tester.tap(find.text('التالي: إعداد السؤال الأول'));
+      await tester.ensureVisible(find.text('التالي: ورقة الأسئلة'));
+      await tester.tap(find.text('التالي: ورقة الأسئلة'));
       await tester.pumpAndSettle();
 
-      // الخطوة 2: العنوان ديناميكي ويبدأ بلا فروع (تُنشأ صراحة).
-      expect(find.text('إعداد السؤال الأول'), findsOneWidget);
-      expect(find.text('الفرع (أ)'), findsNothing);
-      expect(find.textContaining('لا فروع بعد'), findsOneWidget);
-
-      // إضافة فرع جديد تنشئ (أ) ثم (ب) بنفس الأدوات.
-      await tester.ensureVisible(find.textContaining('إضافة فرع جديد'));
-      await tester.tap(find.textContaining('إضافة فرع جديد'));
-      await tester.pumpAndSettle();
-      expect(find.text('الفرع (أ)'), findsOneWidget);
-      await tester.tap(find.textContaining('إضافة فرع جديد'));
-      await tester.pumpAndSettle();
-      expect(find.text('الفرع (ب)'), findsOneWidget);
-
-      // بدون محتوى لا يُسمح بالمتابعة.
-      await tester.tap(find.text('التالي: سؤال جديد'));
-      await tester.pumpAndSettle();
-      expect(find.text('إعداد السؤال الأول'), findsOneWidget);
-
-      // منطوق السؤال يُكتب من الحقل الغني: النقر يفتح محرر المحتوى، فلا كود
-      // خام على الشاشة ولا في المخزون.
-      final statementField = find.byType(RichContentField).first;
-      await tester.ensureVisible(statementField);
-      await tester.tap(statementField);
-      await tester.pump();
-      await tester.pump();
-      await tester.enterText(
-        find
-            .descendant(
-              of: find.byType(MixedContentEditor),
-              matching: find.byType(TextField),
-            )
-            .first,
-        'عرّف الفاعل',
-      );
-      await tester.tap(find.text('حفظ المحتوى'));
-      await tester.pump();
-      await tester.pump();
-      // الدرجة: الرقم الخام فقط، يطبعه النظام «(٢٠ درجة)».
-      final marksField = find.widgetWithText(TextFormField, 'درجة السؤال').first;
-      await tester.ensureVisible(marksField);
-      await tester.enterText(marksField, '20');
-      await tester.pumpAndSettle();
-      await tester.tap(find.text('التالي: سؤال جديد'));
-      await tester.pumpAndSettle();
-      expect(find.text('إعداد السؤال الثاني'), findsOneWidget);
-      expect(find.text('الفرع (أ)'), findsNothing);
-      expect(find.textContaining('لا فروع بعد'), findsOneWidget);
-
-      // إنهاء وعرض النموذج من سؤال فارغ مرفوض، ومن السؤال الأول مقبول.
-      await tester.tap(find.text('السؤال الأول'));
-      await tester.pumpAndSettle();
-      await tester.tap(find.text('إنهاء وعرض النموذج'));
-      await tester.pumpAndSettle();
-
+      // الورقة هي المحرّر: لا شاشة إعداد منفصلة؛ الورقة نفسها سطح الكتابة.
+      expect(find.byType(QuestionStepScreen), findsNothing);
       expect(find.textContaining('الخطوة 3: معاينة A4'), findsOneWidget);
       expect(find.byKey(const ValueKey<String>('a4-page-0')), findsOneWidget);
-      // سطر العنوان: الرقم التلقائي + المنطوق + الدرجة بصيغة (٢٠ درجة).
+      // لا تلميح تحرير داخل هندسة الورقة (كان يزحف بالأسئلة 35px).
+      expect(find.textContaining('لا فروع بعد'), findsNothing);
+
+      Finder byKeyPrefix(String prefix) => find.byWidgetPredicate(
+            (widget) =>
+                widget.key is ValueKey<String> &&
+                (widget.key as ValueKey<String>).value.startsWith(prefix),
+          );
+
+      // منطوق السؤال يُكتب مباشرة في حقله على الورقة.
+      final statement = byKeyPrefix('statement-').first;
+      await tester.tap(statement);
+      await tester.pump();
+      await tester.enterText(statement, 'عرّف الفاعل');
+      await tester.pump();
+
+      // الشريط السياقي السفلي: إنشاء فرع بلمسة واحدة من مكانه الثابت.
+      final addBranch = find.byKey(const ValueKey<String>('ctx-add-branch'));
+      expect(addBranch, findsOneWidget);
+      await tester.tap(addBranch);
+      await tester.pumpAndSettle();
+      expect(byKeyPrefix('branch-statement-'), findsOneWidget);
+
+      // إعادة تحديد السؤال (الفرع المُنشأ صار محدّداً) لكتابة درجته
+      // بحقل الشريط المباشر — لا حوار منفصل.
+      await tester.tap(byKeyPrefix('statement-').first);
+      await tester.pump();
+      await tester.enterText(
+        find.byKey(const ValueKey<String>('ctx-marks-field')),
+        '20',
+      );
+      await tester.pumpAndSettle();
+
+      // سطر العنوان: الرقم التلقائي + المنطوق + الدرجة بصيغة (٢٠ درجة)،
+      // وكلها مرسومة في فقرات حقول الورقة نفسها.
       expect(find.text('السؤال الأول/'), findsOneWidget);
-      // الدرجة جريان نصّي داخل فقرة الحقل نفسها (لا ودجة بجانبه)، فتُقرأ من
-      // شجرة الأسطر التي رسمها الحقل فعلاً.
       expect(_gradeDrawnInSomeField(tester, '(٢٠ درجة)'), isTrue,
           reason: 'الدرجة ليست مرسومة في فقرة أي حقل.');
-      expect(find.text('عرّف الفاعل'), findsOneWidget);
+      expect(_gradeDrawnInSomeField(tester, 'عرّف الفاعل'), isTrue,
+          reason: 'المنطوق ليس في أي حقل.');
+
+      // سؤال جديد من الشريط السياقي يظهر كتلة ثانية على الورقة.
+      await tester.tap(find.byKey(const ValueKey<String>('ctx-add-question')));
+      await tester.pumpAndSettle();
+      expect(byKeyPrefix('question-block-').evaluate().length, 2);
+
+      // الرجوع من الورقة يعود لخطوة الترويسة مباشرة.
+      await tester.tap(find.byTooltip('العودة للترويسة'));
+      await tester.pumpAndSettle();
+      expect(find.text('الخطوة 1: ترويسة الورقة وتذييلها'), findsOneWidget);
     });
 
     // بطاقة الفرع بنفس بنية السؤال: الرقم ← المنطوق ← الدرجة ← النص ← النقاط،

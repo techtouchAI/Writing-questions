@@ -349,7 +349,7 @@ void main() {
     expect(find.byTooltip('مراجعة وتصدير Word'), findsNothing);
     // لا وجود لنسخة «نموذج الإجابة» ولا لأي زر يفتحها في أي مرحلة.
     expect(find.byTooltip('عرض نموذج الإجابة'), findsNothing);
-    await _tap(tester, find.byTooltip('العودة للأسئلة'));
+    await _tap(tester, find.byTooltip('العودة للترويسة'));
     expect(back, isTrue);
     expect(tester.takeException(), isNull);
   });

@@ -15,8 +15,14 @@ enum WizardStep { header, questions, preview }
 
 /// المعالج المتسلسل لإنشاء ورقة الأسئلة (Wizard Flow):
 ///
-/// 1. الترويسة والتذييل ← 2. إعداد الأسئلة سؤالاً سؤالاً ←
-/// 3. المعاينة A4 (تحرير مباشر، سحب وإفلات، أدوات عائمة، تصدير PDF/Word).
+/// 1. الترويسة والتذييل ← 2. الورقة A4 نفسها سطحَ كتابةٍ مباشرة: «الورقة هي
+/// المحرّر» — تُكتب الأسئلة والفروع والنقاط في مكانها على الصفحة مع شريط
+/// سياقي سفلي لأدوات الإنشاء والدرجة والمعادلة، ومعاينة حيّة للطباعة في
+/// الوقت نفسه (سحب وإفلات، أدوات عائمة، تصدير PDF/Word).
+///
+/// بقيت حالة [WizardStep.questions] وشاشة `QuestionStepScreen` في الكود
+/// مساراً احتياطياً (تُفتح عند طلبها صراحة بـ`initialStep`) لكن التدفق
+/// الافتراضي الجديد يتجاوزها من الترويسة إلى الورقة مباشرة.
 ///
 /// يملك [ExamWizardController] ويوفّره لكل الخطوات؛ زر الرجوع في النظام
 /// يعود خطوة واحدة بدل الخروج مباشرة.
@@ -98,7 +104,7 @@ class _ExamWizardScreenState extends State<ExamWizardScreen> {
         _goTo(WizardStep.header);
         return false;
       case WizardStep.preview:
-        _goTo(WizardStep.questions);
+        _goTo(WizardStep.header);
         return false;
     }
   }
@@ -138,7 +144,9 @@ class _ExamWizardScreenState extends State<ExamWizardScreen> {
               ..updateName(name)
               ..updateSettings(settings)
               ..openQuestion(0);
-            _goTo(WizardStep.questions);
+            // الورقة هي المحرّر: من الترويسة إلى الورقة مباشرة، بلا خطوة
+            // إعداد منفصلة يكتب فيها المدرس بشكل أعمى عن الشكل.
+            _goTo(WizardStep.preview);
           },
           // مسودة الترويسة والتذييل عند الخروج المبكر: تُحفظ في المتحكم (ومن ثم
           // بالحفظ التلقائي) دون انتقال للخطوة التالية.
@@ -159,7 +167,7 @@ class _ExamWizardScreenState extends State<ExamWizardScreen> {
       case WizardStep.preview:
         return ExamPreviewScreen(
           key: const ValueKey<WizardStep>(WizardStep.preview),
-          onBackToQuestions: () => _goTo(WizardStep.questions),
+          onBackToQuestions: () => _goTo(WizardStep.header),
         );
     }
   }
