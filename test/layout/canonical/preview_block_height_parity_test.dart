@@ -1,7 +1,12 @@
-// بوابة تشخيصية: هل ارتفاع كتلة السؤال وعنوانه في المعاينة الإنتاجية
-// يساوي ارتفاعهما في الخطة القانونية التي يطبعها PDF؟
+// بوابة دائمة: ارتفاع كتلة السؤال وعنوانه ونصّه في المعاينة الإنتاجية
+// يساوي ارتفاعه في الخطة القانونية التي يطبعها PDF، ومواضع قمم الكتل
+// لا تنزاح تراكمياً (زحف الأسئلة).
 //
-// الغرض من هذا الملف قياس الانحراف قبل إصلاحه، ثم تحويله إلى بوابة دائمة.
+// الخلفية: قياس تشخيصي سابق أظهر أن صفّ العنوان مطابق تماماً (diff=0)
+// لكن الكتلة أطول من الخطة بثبات 35.00px لكل سؤال بلا فروع، وهو تلميح
+// «لا فروع بعد» (نص 31px + حشوة 4px) داخل عمود الكتلة: عنصر تحرير كان
+// يحجز هندسة ورق لا تُطبع في PDF فيزحف كل ما بعده. أُزيل التلميح من
+// سطح الورقة، وهذه البوابة تمنع عودة أي عنصر غير مطبوع إلى هندسة الكتلة.
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
@@ -18,6 +23,10 @@ import 'package:writing_questions_app/models/paper_settings.dart';
 import 'package:writing_questions_app/models/question_model.dart';
 import 'package:writing_questions_app/providers/exam_wizard_controller.dart';
 import 'package:writing_questions_app/views/wizard/exam_preview_screen.dart';
+
+/// سماحية القياس بالبكسل المنطقي: كسر سطر واحد أو عنصر غير مطبوع واحد
+/// يتجاوزها بأضعاف (التلميح المحذوف كان 35px).
+const double kParityTolerancePx = 2.0;
 
 ExamDocument _document() => ExamDocument(
       name: 'قياس ارتفاع الكتل',
@@ -75,56 +84,103 @@ void main() {
     );
     final plan = CanonicalPagePlan.fromLayout(layout);
 
-    final lines = <String>[];
+    // لا عنصر تحرير داخل هندسة الكتلة: تلميح الفرع الفارغ أُزيل من سطح
+    // الورقة (يظهر إرشاده في شاشة إعداد السؤال لا على الورقة المطبوعة).
+    expect(find.textContaining('لا فروع بعد'), findsNothing);
+    expect(find.textContaining('No branches yet'), findsNothing);
+
+    String? previousId;
+    var previousActualTop = 0.0;
+    var previousPlanTopPx = 0.0;
+    var previousPageIndex = -1;
+
     for (final question in controller.questions) {
-      final block = find.byKey(ValueKey<String>('question-block-${question.id}'));
+      final plannedRect = plan.questionRectPx(question.id);
+      expect(plannedRect, isNotNull,
+          reason: 'لا خطة للسؤال ${question.id}');
+      final rect = plannedRect!;
+      final plannedBlockHeight = rect.height;
+
+      final block =
+          find.byKey(ValueKey<String>('question-block-${question.id}'));
       expect(block, findsOneWidget);
       final actualBlockHeight = tester.getSize(block).height;
-      final plannedBlockHeight = plan.questionRectPx(question.id)!.height;
-      final titleField = find.byKey(ValueKey<String>('statement-${question.id}'));
-      final actualTitleHeight = tester.getSize(titleField).height;
-      final plannedTitleHeight = LayoutUnits.ptToPx(
-        plan.titleHeightPtOf(question.id)!,
+      expect(
+        actualBlockHeight,
+        closeTo(plannedBlockHeight, kParityTolerancePx),
+        reason: '${question.id}: block actual=$actualBlockHeight '
+            'plan=$plannedBlockHeight '
+            'diff=${actualBlockHeight - plannedBlockHeight}',
       );
-      final bodyField = find.byKey(ValueKey<String>('body-${question.id}'));
-      final actualBodyHeight = tester.getSize(bodyField).height;
-      final actualBodyWidth = tester.getSize(bodyField).width;
-      var plannedBodyWidth = -1.0;
-      var plannedBodyHeight = -1.0;
+
+      final titleField =
+          find.byKey(ValueKey<String>('statement-${question.id}'));
+      expect(titleField, findsOneWidget);
+      final actualTitleHeight = tester.getSize(titleField).height;
+      final plannedTitleHeight =
+          LayoutUnits.ptToPx(plan.titleHeightPtOf(question.id)!);
+      expect(
+        actualTitleHeight,
+        closeTo(plannedTitleHeight, kParityTolerancePx),
+        reason: '${question.id}: title actual=$actualTitleHeight '
+            'plan=$plannedTitleHeight '
+            'diff=${actualTitleHeight - plannedTitleHeight}',
+      );
+
+      // جسم السؤال في الخطة بالنقاط (pt)؛ يُحوَّل إلى بكسل قبل المقارنة.
+      var plannedBodyWidthPx = -1.0;
+      var plannedBodyHeightPx = -1.0;
       for (final page in layout.pages) {
-        for (final block in page.blocks) {
-          if (block.semanticNodeId != question.id) continue;
-          for (final child in block.children) {
+        for (final plannedBlock in page.blocks) {
+          if (plannedBlock.semanticNodeId != question.id) continue;
+          for (final child in plannedBlock.children) {
             if (child.kind == LayoutBlockKind.body) {
-              plannedBodyWidth = child.rect.width;
-              plannedBodyHeight = child.rect.height;
+              plannedBodyWidthPx =
+                  LayoutUnits.ptToPx(child.rect.width);
+              plannedBodyHeightPx =
+                  LayoutUnits.ptToPx(child.rect.height);
             }
           }
         }
       }
-      final hint = find.text('لا فروع بعد — انقر + لإضافة فرع.');
-      final hintHeight = hint.evaluate().isEmpty
-          ? -1.0
-          : tester.getSize(hint.first).height;
-      lines.add(
-        '${question.id}: block actual=${actualBlockHeight.toStringAsFixed(2)} '
-        'plan=${plannedBlockHeight.toStringAsFixed(2)} '
-        'diff=${(actualBlockHeight - plannedBlockHeight).toStringAsFixed(2)} | '
-        'title actual=${actualTitleHeight.toStringAsFixed(2)} '
-        'plan=${plannedTitleHeight.toStringAsFixed(2)} '
-        'diff=${(actualTitleHeight - plannedTitleHeight).toStringAsFixed(2)} | '
-        'body actual=${actualBodyHeight.toStringAsFixed(2)}x'
-        '${actualBodyWidth.toStringAsFixed(2)} '
-        'plan=${plannedBodyHeight.toStringAsFixed(2)}x'
-        '${plannedBodyWidth.toStringAsFixed(2)} | '
-        'hint=$hintHeight',
+      expect(plannedBodyHeightPx, greaterThan(0),
+          reason: 'لا كتلة جسم في الخطة للسؤال ${question.id}');
+      final bodyField =
+          find.byKey(ValueKey<String>('body-${question.id}'));
+      expect(bodyField, findsOneWidget);
+      final actualBodySize = tester.getSize(bodyField);
+      expect(
+        actualBodySize.height,
+        closeTo(plannedBodyHeightPx, kParityTolerancePx),
+        reason: '${question.id}: body height '
+            'actual=${actualBodySize.height} plan=$plannedBodyHeightPx '
+            'diff=${actualBodySize.height - plannedBodyHeightPx}',
       );
+      expect(
+        actualBodySize.width,
+        closeTo(plannedBodyWidthPx, kParityTolerancePx),
+        reason: '${question.id}: body width '
+            'actual=${actualBodySize.width} plan=$plannedBodyWidthPx '
+            'diff=${actualBodySize.width - plannedBodyWidthPx}',
+      );
+
+      // زحف المواضع: نفس الصفحة ← فرق القمتين في المعاينة يساوي فرقهما
+      // في الخطة، فلا يتراكم أي انحراف على الأسئلة اللاحقة.
+      final actualTop = tester.getTopLeft(block).dy;
+      if (previousId != null && rect.pageIndex == previousPageIndex) {
+        expect(
+          actualTop - previousActualTop,
+          closeTo(rect.top - previousPlanTopPx, kParityTolerancePx),
+          reason: '${question.id} بعد $previousId: topDelta actual='
+              '${actualTop - previousActualTop} plan='
+              '${rect.top - previousPlanTopPx} '
+              'diff=${(actualTop - previousActualTop) - (rect.top - previousPlanTopPx)}',
+        );
+      }
+      previousId = question.id;
+      previousActualTop = actualTop;
+      previousPlanTopPx = rect.top;
+      previousPageIndex = rect.pageIndex;
     }
-    // يفشل عمداً في التشخيص ليعرض القياسات في سجل CI.
-    expect(
-      lines.join('\n'),
-      isEmpty,
-      reason: 'قياسات الارتفاع (كتلة / عنوان):\n${lines.join('\n')}',
-    );
   });
 }
