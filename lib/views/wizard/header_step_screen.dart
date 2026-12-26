@@ -155,7 +155,7 @@ class _HeaderStepScreenState extends State<HeaderStepScreen> {
             child: FilledButton.icon(
               onPressed: _submit,
               icon: const Icon(Icons.arrow_back),
-              label: const Text('التالي: إعداد السؤال الأول', style: TextStyle(fontSize: 16)),
+              label: const Text('التالي: ورقة الأسئلة', style: TextStyle(fontSize: 16)),
             ),
           ),
         ),
