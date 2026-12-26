@@ -53,6 +53,7 @@ import 'canonical_reorder_panel.dart';
 import 'header_footer_forms.dart';
 import 'paper_header_footer_view.dart';
 import 'paper_styles.dart';
+import 'question_fields_sheet.dart';
 import 'preview_toolbar.dart';
 
 /// مرجع عنصر عائم (مستندياً، أو مرفق قديم داخل سؤال/فرع).
@@ -5785,6 +5786,21 @@ class _ExamPreviewScreenState extends State<ExamPreviewScreen> {
     );
   }
 
+  /// خانات السؤال: الطريقة الثانية للكتابة بجانب الكتابة المباشرة على
+  /// الورقة — خانات بسيطة للمنطوق والمحتوى والدرجة والفروع تُحفظ فوراً
+  /// في مكان السؤال المحدد على الورقة.
+  void _showQuestionFields(int questionIndex) {
+    final controller = _controller!;
+    unawaited(showModalBottomSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      builder: (sheetContext) => QuestionFieldsSheet(
+        controller: controller,
+        questionIndex: questionIndex,
+      ),
+    ));
+  }
+
   /// الشريط السياقي السفلي: أدوات الكتابة اليومية في مكان واحد ثابت أسفل
   /// الشاشة وخارج هندسة الورقة — سؤال/فرع/نقطة جدد، الدرجة بحقل رقمي
   /// مباشر (لا حوار)، معادلة بصرية للحقل النشط، وحذف العنصر المحدَّد
@@ -5930,6 +5946,13 @@ class _ExamPreviewScreenState extends State<ExamPreviewScreen> {
                   label: 'نقطة',
                   enabled: editOwner != null,
                   onPressed: () => controller.addPoint(editOwner!),
+                ),
+                action(
+                  key: 'ctx-fields',
+                  icon: Icons.list_alt,
+                  label: 'خانات',
+                  enabled: index != null,
+                  onPressed: () => _showQuestionFields(index!),
                 ),
                 const SizedBox(width: 4),
                 // الدرجة: رقم خام يُكتب هنا فيُطبع في موضعه على الورقة
