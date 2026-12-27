@@ -1023,6 +1023,193 @@
       "source": "ورقة وزارية رسمية — اللجنة الدائمة للامتحانات العامة (الدور الأول 2024/2025)",
       "sourceUrl": "https://karraraliraqii.blogspot.com/2025/07/2025_31.html",
       "instruction": "الوقت: ثلاث ساعات. ملاحظة: الإجابة عن خمسة أسئلة فقط، ولكل سؤال 20 درجة."
+    },
+    {
+      "id": "geography-prep6lit-final-2025",
+      "grade": "prep6lit",
+      "subject": "الجغرافية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الجغرافية الدور الأول — السادس الأدبي 2025",
+      "source": "اللجنة الدائمة للامتحانات العامة — الدراسة الإعدادية / الأدبي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/07/2025_1.html",
+      "instruction": "ملاحظة: أجب عن خمسة أسئلة فقط، ولكل سؤال 20 درجة. الوقت: ثلاث ساعات."
+    },
+    {
+      "id": "english-prep6sci-final-d2-2025",
+      "grade": "prep6sci",
+      "subject": "اللغة الإنكليزية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة اللغة الإنكليزية الدور الثاني — السادس العلمي 2025",
+      "source": "ورقة وزارية — الدور الثاني 2025 (مشتركة علمي/أدبي)",
+      "sourceUrl": "https://iraqedu.net/انكليزي-دور-ثاني-السادس-الاعدادي-2025/",
+      "instruction": "ورقة الدور الثاني 2025، أُضيفت بديلاً عن الصفحة الأولى للدور الأول التي لم تُسترد متونها (الأجوبة النموذجية الرسمية لا تعيد المتون)."
+    },
+    {
+      "id": "english-prep6lit-final-d2-2025",
+      "grade": "prep6lit",
+      "subject": "اللغة الإنكليزية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة اللغة الإنكليزية الدور الثاني — السادس الأدبي 2025",
+      "source": "ورقة وزارية — الدور الثاني 2025 (مشتركة علمي/أدبي)",
+      "sourceUrl": "https://iraqedu.net/انكليزي-دور-ثاني-السادس-الاعدادي-2025/",
+      "instruction": "ورقة الدور الثاني 2025، أُضيفت بديلاً عن الصفحة الأولى للدور الأول التي لم تُسترد متونها (الأجوبة النموذجية الرسمية لا تعيد المتون)."
+    },
+    {
+      "id": "bio-middle2-final-2025",
+      "grade": "middle2",
+      "subject": "الأحياء",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الأحياء نهاية السنة — الثاني المتوسط 2025",
+      "source": "الأجوبة النموذجية — الثاني المتوسط 2024/2025 الدور الأول (موقع الأستاذ أحمد مهدي)",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_14.html",
+      "instruction": "فُرّغت من الأجوبة النموذجية التي تطبع الأسئلة. ملاحظات: بنود التعليل في س1/ب مستنتجة من الإجابات النموذجية؛ س2/أ غير مسترد؛ نصوص فراغات س3/ب وعبارات س6/أ غير مستردة (ذُكرت الإجابات فقط)."
+    },
+    {
+      "id": "physics-prep5sci-mid-2025",
+      "grade": "prep5sci",
+      "subject": "الفيزياء",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة الفيزياء نصف السنة — الخامس العلمي 2025",
+      "source": "ثانوية الأحرار للبنين — امتحانات نصف السنة / الدور الأول للعام الدراسي 2024/2025 (موقع الأستاذ أحمد مهدي)",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/01/2025_1.html",
+      "instruction": "الإجابة عن خمسة أسئلة فقط، لكل سؤال 20 درجة."
+    },
+    {
+      "id": "english-prep5sci-mid-2025",
+      "grade": "prep5sci",
+      "subject": "اللغة الإنكليزية",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة اللغة الإنكليزية نصف السنة — الخامس العلمي 2025 (الصفحة الأولى)",
+      "source": "5th preparatory class — Mid-year exam 2024/2025 (موقع الأستاذ أحمد مهدي)",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/01/2025_58.html",
+      "instruction": "الصفحة الأولى فقط (Q1 وQ2). الصفحة الثانية (Q3 فصاعداً) لم تُسترد بعد. الوقت: ساعتان."
+    },
+    {
+      "id": "english-prep5lit-mid-2025",
+      "grade": "prep5lit",
+      "subject": "اللغة الإنكليزية",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة اللغة الإنكليزية نصف السنة — الخامس الأدبي 2025",
+      "source": "Al_Ahrar high school — الخامس الإعدادي / نصف السنة 2024/2025 (موقع الأستاذ أحمد مهدي)",
+      "sourceUrl": "https://amsebehm2017.com/2025/01/2025_80.html",
+      "instruction": "أول نموذج (First a sample)."
+    },
+    {
+      "id": "arabic-prep5sci-mid-2025",
+      "grade": "prep5sci",
+      "subject": "اللغة العربية",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة اللغة العربية نصف السنة — الخامس العلمي 2025",
+      "source": "ادارة ثانوية الاحرار للبنين — امتحانات نصف السنه / الدور الاول للعام الدراسي 2024/2025 (موقع الأستاذ أحمد مهدي)",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/01/2025_39.html",
+      "instruction": "الإنشاء والقواعد والأدب."
+    },
+    {
+      "id": "arabic-prep4sci-final-2025",
+      "grade": "prep4sci",
+      "subject": "اللغة العربية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة اللغة العربية نهاية السنة — الرابع العلمي 2025",
+      "source": "ادارة ثانوية الاحرار للبنين — اسئلة امتحان نهاية السنه / الدور الاول للعام الدراسي 2024/2025 (موقع الأستاذ أحمد مهدي)",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_78.html",
+      "instruction": "الإنشاء (20 درجة)، القواعد (30 درجة)، الادب (30 درجة)."
+    },
+    {
+      "id": "history-prep5lit-final-2025",
+      "grade": "prep5lit",
+      "subject": "التاريخ",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة التاريخ نهاية السنة — الخامس الأدبي 2025",
+      "source": "ثانوية الأحرار للبنين — اسئلة امتحان نهاية السنة / الدور الاول للعام الدراسي 2024/2025 (موقع الأستاذ أحمد مهدي)",
+      "sourceUrl": "https://amsebehm2017.com/2025/05/2025_83.html",
+      "instruction": "ملاحظة: الاجابة عن خمسة اسئلة فقط لكل سؤال (20 درجة)."
+    },
+    {
+      "id": "math-prep4sci-mid-2025",
+      "grade": "prep4sci",
+      "subject": "الرياضيات",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة الرياضيات نصف السنة — الرابع العلمي 2025",
+      "source": "إدارة ثانوية البيراق للمتفوقين — أسئلة نصف السنة للعام الدراسي 2024-2025 (موقع الأستاذ أحمد الداوودي)",
+      "sourceUrl": "https://ahmed-aldaoody.com/2025/01/2025-4_17.html",
+      "instruction": "الإجابة على خمسة أسئلة فقط، ولكل سؤال 20 درجة (لكل فرع 10 درجات). الوقت: ساعتان. ملاحظة: صيغتا س2/أ وس6/ب غير مؤكدتين تماماً من صعوبة قراءة الصورة."
+    },
+    {
+      "id": "arabic-prep5lit-mid-2025",
+      "grade": "prep5lit",
+      "subject": "اللغة العربية",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة اللغة العربية نصف السنة — الخامس الأدبي 2025",
+      "source": "ادارة ثانوية الأحرار — أسئلة نصف السنة للعام الدراسي 2024-2025 (موقع الأستاذ أحمد مهدي)",
+      "sourceUrl": "https://amsebehm2017.com/2025/01/2025_55.html",
+      "instruction": "الانشاء (20 درجة)، القواعد (25 درجة)، الأدب (25 درجة)، البلاغة (10 درجات)."
+    },
+    {
+      "id": "math-prep5lit-final-2025",
+      "grade": "prep5lit",
+      "subject": "الرياضيات",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الرياضيات نهاية السنة — الخامس الأدبي 2025",
+      "source": "ادارة ثانوية الاحرار — أسئلة امتحانات نهاية السنة / الدور الأول للعام الدراسي 2024/2025 (موقع الأستاذ أحمد مهدي)",
+      "sourceUrl": "https://amsebehm2017.com/search/label/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D8%AF%D8%A8%D9%8A",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة ولكل سؤال 20 درجة."
+    },
+    {
+      "id": "english-prep5lit-final-2025",
+      "grade": "prep5lit",
+      "subject": "اللغة الإنكليزية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة اللغة الإنكليزية نهاية السنة — الخامس الأدبي 2025 (الصفحة الأولى)",
+      "source": "5th Grade — Final Exam, First attempt 2024/2025 (موقع الأستاذ أحمد مهدي)",
+      "sourceUrl": "https://amsebehm2017.com/search/label/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D8%AF%D8%A8%D9%8A",
+      "instruction": "الصفحة الأولى فقط (Q1 وQ2 وQ3). الصفحة الثانية (Q4 فصاعداً) لم تُسترد بعد."
+    },
+    {
+      "id": "geography-prep5lit-final-2025",
+      "grade": "prep5lit",
+      "subject": "الجغرافية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الجغرافية نهاية السنة — الخامس الأدبي 2025",
+      "source": "ثانوية الأحرار للبنين — اسئلة امتحان نهاية السنه / الدور الاول للعام الدراسي 2024/2025 (موقع الأستاذ أحمد مهدي)",
+      "sourceUrl": "https://amsebehm2017.com/search/label/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D8%AF%D8%A8%D9%8A",
+      "instruction": "ملاحظة: الاجابة عن خمسة اسئلة فقط لكل سؤال (20 درجة)."
+    },
+    {
+      "id": "economics-prep5lit-final-2025",
+      "grade": "prep5lit",
+      "subject": "الاقتصاد",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الاقتصاد نهاية السنة — الخامس الأدبي 2025",
+      "source": "ثانوية الأحرار للبنين — اسئلة امتحان نهاية السنه / الدور الاول للعام الدراسي 2024/2025 (موقع الأستاذ أحمد مهدي)",
+      "sourceUrl": "https://amsebehm2017.com/search/label/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D8%AF%D8%A8%D9%8A",
+      "instruction": "ملاحظة: الاجابة عن خمسة اسئلة فقط لكل سؤال (20 درجة)."
+    },
+    {
+      "id": "arabic-prep6sci-final-2025-p1",
+      "grade": "prep6sci",
+      "subject": "اللغة العربية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة قواعد اللغة العربية الدور الأول — السادس العلمي 2025 (الجزء الأول)",
+      "source": "الأجوبة النموذجية للفرع العلمي الدور الأول 2025 — إعداد الدكتور حامد حاجي حمزة (موقع الأستاذ أحمد مهدي)",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/06/2025_0334088673.html",
+      "instruction": "ورقة جزئية: تشمل السؤال الأول والثاني فقط كما وردا في الأجوبة النموذجية؛ السؤال الثالث لم يُسترد بعد."
     }
   ],
   "questions": [
@@ -14112,6 +14299,2388 @@
         {
           "statement": "جـ) باتت الدول النامية أكثر اعتمادية على الدول المتقدمة، اذكر أسباب ذلك.",
           "marks": 6
+        }
+      ]
+    },
+    {
+      "id": "geo6l-q1",
+      "paperId": "geography-prep6lit-final-2025",
+      "order": 1,
+      "statement": "س1: عرّف ما يأتي:",
+      "points": [
+        {
+          "text": "البقع الجافة"
+        },
+        {
+          "text": "البواخر الخطية"
+        },
+        {
+          "text": "جفاف التربة"
+        },
+        {
+          "text": "الدول الحاجزة"
+        },
+        {
+          "text": "نمو السكان"
+        },
+        {
+          "text": "دراسة كولين كلارك"
+        }
+      ]
+    },
+    {
+      "id": "geo6l-q2",
+      "paperId": "geography-prep6lit-final-2025",
+      "order": 2,
+      "statement": "س2: علل (خمس) من العبارات الآتية:",
+      "points": [
+        {
+          "text": "(1) يقل عدد السياح العراقيين المتجهين إلى الأمريكتين."
+        },
+        {
+          "text": "(2) خروج كل من الصين واليابان من نمط المجتمع الفتي."
+        },
+        {
+          "text": "(3) تستخدم المياه الثقيلة في المراجل لتوليد البخار."
+        },
+        {
+          "text": "(4) يُزرع محصول الرز مرتين في السنة ضمن نمط الزراعة الكثيفة."
+        },
+        {
+          "text": "(5) يُربي سكان بيئة الهضاب الماعز بشكل خاص."
+        },
+        {
+          "text": "(6) بناء المطارات خارج المدن لمسافات بعيدة."
+        }
+      ]
+    },
+    {
+      "id": "geo6l-q3",
+      "paperId": "geography-prep6lit-final-2025",
+      "order": 3,
+      "statement": "س3: أجب عن (أربعة) مما يأتي:",
+      "points": [
+        {
+          "text": "(1) ما مقومات اختيار المصافي؟"
+        },
+        {
+          "text": "(2) وضح أسباب الوفيات."
+        },
+        {
+          "text": "(3) بين أهمية القوة لدول العالم."
+        },
+        {
+          "text": "(4) اذكر مقاييس العلاقة بين السكان والموارد."
+        },
+        {
+          "text": "(5) وضح العوامل المشجعة على السياحة والترويح."
+        }
+      ]
+    },
+    {
+      "id": "geo6l-q4",
+      "paperId": "geography-prep6lit-final-2025",
+      "order": 4,
+      "statement": "س4:",
+      "branches": [
+        {
+          "statement": "أ) اذكر مجالات استعمال الكبريت."
+        },
+        {
+          "statement": "ب) أكمل (خمس) من العبارات الآتية بما يناسبها:",
+          "points": [
+            {
+              "text": "(1) من أهم مزايا النقل بالطائرات هي ............"
+            },
+            {
+              "text": "(2) تُعرف الأنهار التي تجري في دولة واحدة بالأنهار ............ والأنهار التي تجري في أكثر من دولة بـ ............"
+            },
+            {
+              "text": "(3) تُعد ............ و ............ المجال الرئيس الذي تهتم به جغرافية السكان."
+            },
+            {
+              "text": "(4) يأتي حوالي نصف إنتاج فول الصويا في العالم من ............"
+            },
+            {
+              "text": "(5) يمكن التمييز في العراق بين الريف والمدينة على أساس ............ و ............"
+            },
+            {
+              "text": "(6) تصنف الصناعات حسب حاجة استهلاك منتجاتها إلى ............ و ............"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo6l-q5",
+      "paperId": "geography-prep6lit-final-2025",
+      "order": 5,
+      "statement": "س5:",
+      "branches": [
+        {
+          "statement": "أ) وضح أهمية الملاحة البحرية في البحر المتوسط والبحر الأحمر."
+        },
+        {
+          "statement": "ب) استخدم الباحثون العديد من الأسس لتعريف المدينة، عدد فقط هذه الأسس مع التوضيح بالشرح أهم هذه الأسس في تعريف المدينة."
+        }
+      ]
+    },
+    {
+      "id": "geo6l-q6",
+      "paperId": "geography-prep6lit-final-2025",
+      "order": 6,
+      "statement": "س6: أجب عن (فرعين) مما يأتي:",
+      "branches": [
+        {
+          "statement": "أ) قارن بين التربة المحلية والتربة المنقولة."
+        },
+        {
+          "statement": "ب) وضع عدد من الباحثين عدة نظريات لتفسير الطريقة التي تتوزع فيها استعمالات الأرض، ومن هذه النظريات، نظرية الدوائر المتراكزة، أجب عن الأسئلة الآتية:",
+          "points": [
+            {
+              "text": "(1) من هو العالم الذي استنتج هذه النظرية؟"
+            },
+            {
+              "text": "(2) عزز بالرسم أنموذج للمناطق التي تمثلها الدوائر المتراكزة."
+            },
+            {
+              "text": "(3) ماذا تبين فكرة هذه النظرية؟"
+            },
+            {
+              "text": "(4) أي من المناطق تكون الأعلى قيمة في سعر الأرض؟"
+            },
+            {
+              "text": "(5) هل بالإمكان تطبيق هذه النظرية على مدن أخرى في العالم؟"
+            }
+          ]
+        },
+        {
+          "statement": "ج) برهن جغرافياً: (هرم المجتمع المسن في العالم)."
+        }
+      ]
+    },
+    {
+      "id": "english-prep6sci-final-d2-2025-q1",
+      "paperId": "english-prep6sci-final-d2-2025",
+      "order": 1,
+      "statement": "Q1-A) Reading Comprehension: (20 Marks) Read this text carefully then answer (5) of the questions that follow. (10 M):",
+      "body": "One sunny morning, an old woman was driving her small silver car through the busy streets of the city. She followed the traffic rules carefully. Suddenly, a police officer stopped her. He looked surprised and said, 'Excuse me, madam. You seem quite old to be driving alone. Are you sure you're able to drive safely at your age?' The woman smiled politely and replied, 'Officer. I have been driving for over forty years. I have never had an accident. My eyesight is still very good.' The officer seemed unsure and asked, 'Can you prove that your eyesight is still good?' Without hesitation, the woman opened her handbag and took out a small sewing needle and a piece of thread. Calmly and quickly, she put the thread through the small hole in the needle. She looked at the officer and said, 'If I can do this, then I can see the road very well!' The officer was surprised and laughed 'That's amazing!' he said. 'Your eyesight is better than mine!' He smiled respectfully and said 'That's very admirable, madam. Have a safe drive.' The woman thanked him, smiled and drove away confidently. She felt proud that she could prove herself and she hoped people would learn that age does not always mean weakness or inability.",
+      "points": [
+        {
+          "text": "1. Why did the police officer stop the old woman?"
+        },
+        {
+          "text": "2. The woman had been driving for only five years. (True / False)"
+        },
+        {
+          "text": "3. How did the woman prove her eyesight was good?"
+        },
+        {
+          "text": "4. Where was the woman driving?"
+        },
+        {
+          "text": "5. What lesson can we learn from the story? (a. Don't judge people by age. b. Police officers are always right)"
+        },
+        {
+          "text": "6. Give the passage a suitable title."
+        }
+      ]
+    },
+    {
+      "id": "english-prep6sci-final-d2-2025-q2",
+      "paperId": "english-prep6sci-final-d2-2025",
+      "order": 2,
+      "statement": "Q1-B) Answer or complete (Five) of the following sentences using information from your text book: (10 M):",
+      "points": [
+        {
+          "text": "1. The banker has to assess new business ideas. (True / False)"
+        },
+        {
+          "text": "2. The library has information about language tests. It also ..............."
+        },
+        {
+          "text": "3. Why do people have to follow the law?"
+        },
+        {
+          "text": "4. Why did Samira not translate the Arabic phrase \"Akl il-inab habba habba\" literally into English? {a. She didn't know how to say it. b. It wouldn't have been clear to English listeners.}"
+        },
+        {
+          "text": "5. What do the diabetics have to do every day?"
+        },
+        {
+          "text": "6. If we don't take breaks, the pressure of life can affect both our ............ and ............ health."
+        }
+      ]
+    },
+    {
+      "id": "english-prep6sci-final-d2-2025-q3",
+      "paperId": "english-prep6sci-final-d2-2025",
+      "order": 3,
+      "statement": "Q2-A) Grammar and Functions: (30 Marks) Re-write the following sentences, follow the instructions between brackets. (Choose 10) (20 M):",
+      "points": [
+        {
+          "text": "1. This is a new computer, so I think it is faster than the other one. (Expectation)"
+        },
+        {
+          "text": "2. I (clean) my room and I (find) $30 under my bed. (Put one verb in the past continuous and one in the past simple)"
+        },
+        {
+          "text": "3. Have you finished your homework? She asked me ............... (Reported question)"
+        },
+        {
+          "text": "4. The leaves fell because of the wind. The wind ............... (Rewrite the sentence with the correct form of \"Make\")"
+        },
+        {
+          "text": "5. If it (be) sunny tomorrow, we will go for a picnic. (Correct the form of the verb)"
+        },
+        {
+          "text": "6. You decided not to go to the park with your friends. Now you regret it. (Regret: use \"If only\")"
+        },
+        {
+          "text": "7. (next / being / are / week / The / replaced / windows). (Put the words in the correct order to make a passive sentence)"
+        },
+        {
+          "text": "8. The Tigris Hotel has a fabulous pool. (The pool opened two months ago) (Use the correct relative pronoun to make one sentence)"
+        },
+        {
+          "text": "9. \"I will arrive on time\" I knew I ............... (Future in the past)"
+        },
+        {
+          "text": "10. She (not like) coffee, but now she (drink) it every day. (Use the correct form of \"used to\" and the present or past simple)"
+        },
+        {
+          "text": "11. You meet a pilot. You ask: (how long / be a pilot?) (Write a question using the words in brackets. Use the present perfect simple or present perfect continuous)"
+        },
+        {
+          "text": "12. ............... An average of eight hours a night is about right. (Use an imperative to give advice)"
+        }
+      ]
+    },
+    {
+      "id": "english-prep6sci-final-d2-2025-q4",
+      "paperId": "english-prep6sci-final-d2-2025",
+      "order": 4,
+      "statement": "Q2-B) Choose the correct word between brackets: (5 only) (10 M):",
+      "points": [
+        {
+          "text": "1. He has had that car (since / for) a long time."
+        },
+        {
+          "text": "2. We need a (few / little) water for the plants."
+        },
+        {
+          "text": "3. I like this jacket. Can I (try on it / try it on)?"
+        },
+        {
+          "text": "4. When you get in a car, you (needn't / need to) put on your seat belt."
+        },
+        {
+          "text": "5. Let's (take / taking) a taxi to the airport."
+        },
+        {
+          "text": "6. It was the most (frightened / frightening) day of my life."
+        }
+      ]
+    },
+    {
+      "id": "english-prep6sci-final-d2-2025-q5",
+      "paperId": "english-prep6sci-final-d2-2025",
+      "order": 5,
+      "statement": "Q3) Vocabulary and Spelling: (20 Marks)",
+      "branches": [
+        {
+          "statement": "A/ Complete each sentence with the suitable word from the box: (10 M) [lifeguard, instilled, dizzy, qualifications, plumber, renewable]:",
+          "points": [
+            {
+              "text": "1. She went pale and felt ............ during the lesson."
+            },
+            {
+              "text": "2. Water, wind and sunlight are all examples of ............ natural resources."
+            },
+            {
+              "text": "3. A ............ is someone who is responsible for the safety of swimmers."
+            },
+            {
+              "text": "4. His parents ............ in him the value of saving before spending."
+            },
+            {
+              "text": "5. I can't get that job because I don't have the right ............"
+            }
+          ],
+          "marks": 10
+        },
+        {
+          "statement": "B/ Match the words and phrases in list A with their definitions in List B. (5 only) (5 M): List A: 1. considerable 2. spectacular 3. transaction 4. boarding card 5. efficient 6. pollution ; List B: a. activity in your bank account. b. a lot (of) c. working quickly and well d. the process of damaging the air, water or land with chemicals. e. if you lose this, you can't get on an airplane. f. something which is wonderful to look at.",
+          "marks": 5
+        },
+        {
+          "statement": "C/ Write the missing words. (Choose 5 only) (5 M):",
+          "points": [
+            {
+              "text": "1. frequent, freq. ; experience, ............"
+            },
+            {
+              "text": "2. usual, unusual ; legal, ............"
+            },
+            {
+              "text": "3. joint in the arm, ............"
+            },
+            {
+              "text": "4. do, done ; see, ............"
+            },
+            {
+              "text": "5. the opposite of deep, ............"
+            },
+            {
+              "text": "6. careful, carefully ; peaceful, ............"
+            }
+          ],
+          "marks": 5
+        }
+      ]
+    },
+    {
+      "id": "english-prep6sci-final-d2-2025-q6",
+      "paperId": "english-prep6sci-final-d2-2025",
+      "order": 6,
+      "statement": "Q4) Literature Focus: (10 Marks) Answer or complete (5) of the following questions: (10 M):",
+      "points": [
+        {
+          "text": "1. What were the people carried away by?"
+        },
+        {
+          "text": "2. The woman bought the canary from a ..............."
+        },
+        {
+          "text": "3. How did the canary greet his owner in the morning?"
+        },
+        {
+          "text": "4. Katherine was the ............ of five children in the family. (fourth / third)"
+        },
+        {
+          "text": "5. Why did Katherine move to London in 1903?"
+        },
+        {
+          "text": "6. What was the canary to the woman?"
+        }
+      ]
+    },
+    {
+      "id": "english-prep6sci-final-d2-2025-q7",
+      "paperId": "english-prep6sci-final-d2-2025",
+      "order": 7,
+      "statement": "Q5) Writing: (20 Marks) Choose either A or B.",
+      "branches": [
+        {
+          "statement": "A/ Write a short essay giving your opinion about this statement: \"Studying while you're working is worth all the hard work.\" Your essay should have a short introduction and a conclusion. Remember to use linking words and phrases. You should write (100-120) words.",
+          "marks": 20
+        },
+        {
+          "statement": "B/ Write (100-120) words on the advantages of studying English in Britain.",
+          "marks": 20
+        }
+      ]
+    },
+    {
+      "id": "english-prep6lit-final-d2-2025-q1",
+      "paperId": "english-prep6lit-final-d2-2025",
+      "order": 1,
+      "statement": "Q1-A) Reading Comprehension: (20 Marks) Read this text carefully then answer (5) of the questions that follow. (10 M):",
+      "body": "One sunny morning, an old woman was driving her small silver car through the busy streets of the city. She followed the traffic rules carefully. Suddenly, a police officer stopped her. He looked surprised and said, 'Excuse me, madam. You seem quite old to be driving alone. Are you sure you're able to drive safely at your age?' The woman smiled politely and replied, 'Officer. I have been driving for over forty years. I have never had an accident. My eyesight is still very good.' The officer seemed unsure and asked, 'Can you prove that your eyesight is still good?' Without hesitation, the woman opened her handbag and took out a small sewing needle and a piece of thread. Calmly and quickly, she put the thread through the small hole in the needle. She looked at the officer and said, 'If I can do this, then I can see the road very well!' The officer was surprised and laughed 'That's amazing!' he said. 'Your eyesight is better than mine!' He smiled respectfully and said 'That's very admirable, madam. Have a safe drive.' The woman thanked him, smiled and drove away confidently. She felt proud that she could prove herself and she hoped people would learn that age does not always mean weakness or inability.",
+      "points": [
+        {
+          "text": "1. Why did the police officer stop the old woman?"
+        },
+        {
+          "text": "2. The woman had been driving for only five years. (True / False)"
+        },
+        {
+          "text": "3. How did the woman prove her eyesight was good?"
+        },
+        {
+          "text": "4. Where was the woman driving?"
+        },
+        {
+          "text": "5. What lesson can we learn from the story? (a. Don't judge people by age. b. Police officers are always right)"
+        },
+        {
+          "text": "6. Give the passage a suitable title."
+        }
+      ]
+    },
+    {
+      "id": "english-prep6lit-final-d2-2025-q2",
+      "paperId": "english-prep6lit-final-d2-2025",
+      "order": 2,
+      "statement": "Q1-B) Answer or complete (Five) of the following sentences using information from your text book: (10 M):",
+      "points": [
+        {
+          "text": "1. The banker has to assess new business ideas. (True / False)"
+        },
+        {
+          "text": "2. The library has information about language tests. It also ..............."
+        },
+        {
+          "text": "3. Why do people have to follow the law?"
+        },
+        {
+          "text": "4. Why did Samira not translate the Arabic phrase \"Akl il-inab habba habba\" literally into English? {a. She didn't know how to say it. b. It wouldn't have been clear to English listeners.}"
+        },
+        {
+          "text": "5. What do the diabetics have to do every day?"
+        },
+        {
+          "text": "6. If we don't take breaks, the pressure of life can affect both our ............ and ............ health."
+        }
+      ]
+    },
+    {
+      "id": "english-prep6lit-final-d2-2025-q3",
+      "paperId": "english-prep6lit-final-d2-2025",
+      "order": 3,
+      "statement": "Q2-A) Grammar and Functions: (30 Marks) Re-write the following sentences, follow the instructions between brackets. (Choose 10) (20 M):",
+      "points": [
+        {
+          "text": "1. This is a new computer, so I think it is faster than the other one. (Expectation)"
+        },
+        {
+          "text": "2. I (clean) my room and I (find) $30 under my bed. (Put one verb in the past continuous and one in the past simple)"
+        },
+        {
+          "text": "3. Have you finished your homework? She asked me ............... (Reported question)"
+        },
+        {
+          "text": "4. The leaves fell because of the wind. The wind ............... (Rewrite the sentence with the correct form of \"Make\")"
+        },
+        {
+          "text": "5. If it (be) sunny tomorrow, we will go for a picnic. (Correct the form of the verb)"
+        },
+        {
+          "text": "6. You decided not to go to the park with your friends. Now you regret it. (Regret: use \"If only\")"
+        },
+        {
+          "text": "7. (next / being / are / week / The / replaced / windows). (Put the words in the correct order to make a passive sentence)"
+        },
+        {
+          "text": "8. The Tigris Hotel has a fabulous pool. (The pool opened two months ago) (Use the correct relative pronoun to make one sentence)"
+        },
+        {
+          "text": "9. \"I will arrive on time\" I knew I ............... (Future in the past)"
+        },
+        {
+          "text": "10. She (not like) coffee, but now she (drink) it every day. (Use the correct form of \"used to\" and the present or past simple)"
+        },
+        {
+          "text": "11. You meet a pilot. You ask: (how long / be a pilot?) (Write a question using the words in brackets. Use the present perfect simple or present perfect continuous)"
+        },
+        {
+          "text": "12. ............... An average of eight hours a night is about right. (Use an imperative to give advice)"
+        }
+      ]
+    },
+    {
+      "id": "english-prep6lit-final-d2-2025-q4",
+      "paperId": "english-prep6lit-final-d2-2025",
+      "order": 4,
+      "statement": "Q2-B) Choose the correct word between brackets: (5 only) (10 M):",
+      "points": [
+        {
+          "text": "1. He has had that car (since / for) a long time."
+        },
+        {
+          "text": "2. We need a (few / little) water for the plants."
+        },
+        {
+          "text": "3. I like this jacket. Can I (try on it / try it on)?"
+        },
+        {
+          "text": "4. When you get in a car, you (needn't / need to) put on your seat belt."
+        },
+        {
+          "text": "5. Let's (take / taking) a taxi to the airport."
+        },
+        {
+          "text": "6. It was the most (frightened / frightening) day of my life."
+        }
+      ]
+    },
+    {
+      "id": "english-prep6lit-final-d2-2025-q5",
+      "paperId": "english-prep6lit-final-d2-2025",
+      "order": 5,
+      "statement": "Q3) Vocabulary and Spelling: (20 Marks)",
+      "branches": [
+        {
+          "statement": "A/ Complete each sentence with the suitable word from the box: (10 M) [lifeguard, instilled, dizzy, qualifications, plumber, renewable]:",
+          "points": [
+            {
+              "text": "1. She went pale and felt ............ during the lesson."
+            },
+            {
+              "text": "2. Water, wind and sunlight are all examples of ............ natural resources."
+            },
+            {
+              "text": "3. A ............ is someone who is responsible for the safety of swimmers."
+            },
+            {
+              "text": "4. His parents ............ in him the value of saving before spending."
+            },
+            {
+              "text": "5. I can't get that job because I don't have the right ............"
+            }
+          ],
+          "marks": 10
+        },
+        {
+          "statement": "B/ Match the words and phrases in list A with their definitions in List B. (5 only) (5 M): List A: 1. considerable 2. spectacular 3. transaction 4. boarding card 5. efficient 6. pollution ; List B: a. activity in your bank account. b. a lot (of) c. working quickly and well d. the process of damaging the air, water or land with chemicals. e. if you lose this, you can't get on an airplane. f. something which is wonderful to look at.",
+          "marks": 5
+        },
+        {
+          "statement": "C/ Write the missing words. (Choose 5 only) (5 M):",
+          "points": [
+            {
+              "text": "1. frequent, freq. ; experience, ............"
+            },
+            {
+              "text": "2. usual, unusual ; legal, ............"
+            },
+            {
+              "text": "3. joint in the arm, ............"
+            },
+            {
+              "text": "4. do, done ; see, ............"
+            },
+            {
+              "text": "5. the opposite of deep, ............"
+            },
+            {
+              "text": "6. careful, carefully ; peaceful, ............"
+            }
+          ],
+          "marks": 5
+        }
+      ]
+    },
+    {
+      "id": "english-prep6lit-final-d2-2025-q6",
+      "paperId": "english-prep6lit-final-d2-2025",
+      "order": 6,
+      "statement": "Q4) Literature Focus: (10 Marks) Answer or complete (5) of the following questions: (10 M):",
+      "points": [
+        {
+          "text": "1. What were the people carried away by?"
+        },
+        {
+          "text": "2. The woman bought the canary from a ..............."
+        },
+        {
+          "text": "3. How did the canary greet his owner in the morning?"
+        },
+        {
+          "text": "4. Katherine was the ............ of five children in the family. (fourth / third)"
+        },
+        {
+          "text": "5. Why did Katherine move to London in 1903?"
+        },
+        {
+          "text": "6. What was the canary to the woman?"
+        }
+      ]
+    },
+    {
+      "id": "english-prep6lit-final-d2-2025-q7",
+      "paperId": "english-prep6lit-final-d2-2025",
+      "order": 7,
+      "statement": "Q5) Writing: (20 Marks) Choose either A or B.",
+      "branches": [
+        {
+          "statement": "A/ Write a short essay giving your opinion about this statement: \"Studying while you're working is worth all the hard work.\" Your essay should have a short introduction and a conclusion. Remember to use linking words and phrases. You should write (100-120) words.",
+          "marks": 20
+        },
+        {
+          "statement": "B/ Write (100-120) words on the advantages of studying English in Britain.",
+          "marks": 20
+        }
+      ]
+    },
+    {
+      "id": "bio2f-q1",
+      "paperId": "bio-middle2-final-2025",
+      "order": 1,
+      "statement": "س1:",
+      "branches": [
+        {
+          "statement": "أ) عرّف خمسة مما يأتي:",
+          "points": [
+            {
+              "text": "التماثل"
+            },
+            {
+              "text": "الالجين"
+            },
+            {
+              "text": "الاستحالة"
+            },
+            {
+              "text": "الاهداب"
+            },
+            {
+              "text": "اللافقريات"
+            },
+            {
+              "text": "الفايروسات"
+            }
+          ]
+        },
+        {
+          "statement": "ب) علل ما يأتي:",
+          "points": [
+            {
+              "text": "استعمال بعض الضفادع جلده في عملية التبادل الغازي؛"
+            },
+            {
+              "text": "تخفيف الوزن والمساعدة في الطيران؛"
+            },
+            {
+              "text": "وجود مواد زيتية متطايرة عطرة؛"
+            },
+            {
+              "text": "احتواء الطحالب على بلاستيدات خضر فتقوم بعملية البناء الضوئي؛"
+            },
+            {
+              "text": "لا تمتلك النباتات أوعية ناقلة متخصصة وظيفيا كالخشب او اللحاء؛"
+            },
+            {
+              "text": "يقوم الحجاب الحاجز بفصل الجوف الجسمي إلى جزء صدري وجزء بطني."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio2f-q2",
+      "paperId": "bio-middle2-final-2025",
+      "order": 2,
+      "statement": "س2/ب: قارن بين نباتات ذوات الفلقة الواحدة وذوات الفلقتين."
+    },
+    {
+      "id": "bio2f-q3",
+      "paperId": "bio-middle2-final-2025",
+      "order": 3,
+      "statement": "س3:",
+      "branches": [
+        {
+          "statement": "أ) اجب عما يأتي:",
+          "points": [
+            {
+              "text": "1- ما هي مجاميع الفطريات؟ أ- الفطريات البيضية ب- الفطريات البازيدية (الدعامية) ج- الفطريات الكيسية د- الفطريات اللاقحة (الاقترانية)"
+            },
+            {
+              "text": "2- ما هي أنظمة تصنيف الكائنات الحية؟ أ- النظام الاصطناعي ب- النظام الطبيعي ج- النظام التطوري"
+            }
+          ]
+        },
+        {
+          "statement": "ب) املا الفراغات الآتية (نصوص الفراغات غير مستردة من المصدر المتاح؛ الإجابات النموذجية هي):",
+          "points": [
+            {
+              "text": "التسمية الثنائية"
+            },
+            {
+              "text": "الاسفنجيات"
+            },
+            {
+              "text": "خمس ممالك"
+            },
+            {
+              "text": "الاميبا"
+            },
+            {
+              "text": "مسك الأنثى أثناء التزاوج"
+            },
+            {
+              "text": "النظام الاصطناعي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio2f-q4",
+      "paperId": "bio-middle2-final-2025",
+      "order": 4,
+      "statement": "س4:",
+      "branches": [
+        {
+          "statement": "أ) اوضح بالرسم التكاثر الجنسي في البراميسيوم مع التأشير؟"
+        },
+        {
+          "statement": "ب) اذكر التركيب النسيجي للورقة؟"
+        }
+      ]
+    },
+    {
+      "id": "bio2f-q5",
+      "paperId": "bio-middle2-final-2025",
+      "order": 5,
+      "statement": "س5:",
+      "branches": [
+        {
+          "statement": "أ) كيف تصنف الطحالب وما هي انواعها؟"
+        },
+        {
+          "statement": "ب) تكلم عن أشكال البكتريا والأمراض التي تسببها؟"
+        }
+      ]
+    },
+    {
+      "id": "bio2f-q6",
+      "paperId": "bio-middle2-final-2025",
+      "order": 6,
+      "statement": "س6:",
+      "branches": [
+        {
+          "statement": "أ) ضع علامة صح أمام العبارة الصحيحة وعلامة خطأ أمام العبارة الخاطئة؟ خمسة فقط (نصوص العبارات غير مستردة من المصدر المتاح)."
+        },
+        {
+          "statement": "ب) عدد الأمراض التي تسببها الفايروسات؟"
+        }
+      ]
+    },
+    {
+      "id": "phy5sm-q1",
+      "paperId": "physics-prep5sci-mid-2025",
+      "order": 1,
+      "statement": "س1/ عرف خمساً مما يأتي:",
+      "points": [
+        {
+          "text": "الجسم الجاسئ"
+        },
+        {
+          "text": "مركز الثقل"
+        },
+        {
+          "text": "طاقة الوضع"
+        },
+        {
+          "text": "القصور الذاتي"
+        },
+        {
+          "text": "السقوط الحر"
+        },
+        {
+          "text": "الضرب الاتجاهي"
+        }
+      ]
+    },
+    {
+      "id": "phy5sm-q2",
+      "paperId": "physics-prep5sci-mid-2025",
+      "order": 2,
+      "statement": "س2:",
+      "branches": [
+        {
+          "statement": "أ) متى يكون العزم الناتج عن تأثير القوة في تدوير جسم بمقداره الأعظم؟ ومتى ينعدم؟"
+        },
+        {
+          "statement": "ب) على ماذا يعتمد عزم القوة؟"
+        }
+      ]
+    },
+    {
+      "id": "phy5sm-q3",
+      "paperId": "physics-prep5sci-mid-2025",
+      "order": 3,
+      "statement": "س3:",
+      "branches": [
+        {
+          "statement": "أ) رجل يسحب مكنسة كهربائية بقوة تساوي F=50N بزاوية 30° مع الأفق احسب الشغل المنجز من قبل الرجل على المكنسة الكهربائية عند تحريكها إزاحة 3M باتجاه اليمين علماً ان COS30=√3/2"
+        },
+        {
+          "statement": "ب) عند قذف كرة شاقوليا نحو الاعلى فان سرعتها تساوي صفرا لحظة وصولها الى اعلى نقطة من مسارها. فهل يعني ان تعجيلها يساوي صفراً؟"
+        }
+      ]
+    },
+    {
+      "id": "phy5sm-q4",
+      "paperId": "physics-prep5sci-mid-2025",
+      "order": 4,
+      "statement": "س4:",
+      "branches": [
+        {
+          "statement": "أ) جد مركبتي القوة (25N) والتي تميل بزاوية 127° عن محور X علما ان sin37=0.8 و COS37=0.6"
+        },
+        {
+          "statement": "ب) اشتق معادلة الازاحة بدلاله كل من السرعة النهائية والسرعة الابتدائية والزمن."
+        }
+      ]
+    },
+    {
+      "id": "phy5sm-q5",
+      "paperId": "physics-prep5sci-mid-2025",
+      "order": 5,
+      "statement": "س5:",
+      "branches": [
+        {
+          "statement": "أ) من نقطة على سطح الارض قذف حجر شاقوليا نحو الاعلى فوصل قمه مساره بعد (3S) من لحظة قذفه. احسب:",
+          "points": [
+            {
+              "text": "1_ مقدار السرعة التي قذف بها الحجر"
+            },
+            {
+              "text": "2_ اعلى ارتفاع يصل اليه الحجر فوق سطح الارض"
+            }
+          ]
+        },
+        {
+          "statement": "ب) اذكر نص قانون الجذب العام ذاكراً التعبير الرياضي للقانون؟"
+        }
+      ]
+    },
+    {
+      "id": "phy5sm-q6",
+      "paperId": "physics-prep5sci-mid-2025",
+      "order": 6,
+      "statement": "س6:",
+      "branches": [
+        {
+          "statement": "أ) علل ما يأتي:",
+          "points": [
+            {
+              "text": "1- لايمكن لزورق صغير ان يحرك باخرة كبيرة يؤثر فيها بقوة؟"
+            },
+            {
+              "text": "2- عندما تتوقف السيارة بصورة مفاجئة بعد حركتها بخط مستقيم تجد ان جسمك يندفع نحو الامام؟"
+            }
+          ]
+        },
+        {
+          "statement": "ب) قارن بين التصادم المرن التام والتصادم عديم المرونه"
+        }
+      ]
+    },
+    {
+      "id": "en5sm-q1",
+      "paperId": "english-prep5sci-mid-2025",
+      "order": 1,
+      "statement": "Q-1\\ A) Read the following passage carefully (10M) Answer the following questions (5only):",
+      "body": "Mr. And Mrs. Perry had four children. One evening, Mrs. Perry went Out, and Mr. Perry stayed at home with the children. They were Upstairs in their bedrooms. Mr. Perry was reading his newspaper for half an Hour, and then he heard someone on the stairs. Go up to your bedroom and stay there!' he shouted. few minutes later, he again heard someone on the stairs. Go upstairs, or I'm going to come and span you!'\" he said angrily. This happened again, and then someone knocked at the front door. Mr. Perry went to it. One of his neighbours was there Is my small son here?\" he said to Mr. Perry. Yes, I'm here, 'someone answered from upstairs, 'but Mr. Perry Always stops me going home.\"",
+      "points": [
+        {
+          "text": "1. Was Mr. Perry at home?"
+        },
+        {
+          "text": "2. How many children Mr. and Mrs. Perry had?"
+        },
+        {
+          "text": "3. Mr. Perry heard someone on the stairs (True /False)"
+        },
+        {
+          "text": "4. What did Mr. Perry shout?"
+        },
+        {
+          "text": "5. Did someone knock at the front door?"
+        },
+        {
+          "text": "6. Who was on the stairs?"
+        }
+      ],
+      "marks": 10
+    },
+    {
+      "id": "en5sm-q2",
+      "paperId": "english-prep5sci-mid-2025",
+      "order": 2,
+      "statement": "Q-1\\ B) Textbook passage answer the following questions (5only) (10M):",
+      "points": [
+        {
+          "text": "1. The first Babylon Festival held was in 1987 (True / False)"
+        },
+        {
+          "text": "2. Which was the largest hall in Babylon?"
+        },
+        {
+          "text": "3. Internet is ______________"
+        },
+        {
+          "text": "4. Who use internet first?"
+        },
+        {
+          "text": "5. The Oryx can live in the desert (True / false)"
+        },
+        {
+          "text": "6. What is the Oryx?"
+        }
+      ],
+      "marks": 10
+    },
+    {
+      "id": "en5sm-q3",
+      "paperId": "english-prep5sci-mid-2025",
+      "order": 3,
+      "statement": "Q-2\\ A) Grammar and function do as required (5only) (10M):",
+      "points": [
+        {
+          "text": "1. He eats breakfast every morning at 7o'clock (Question)"
+        },
+        {
+          "text": "2. How fast he (drive) When the accident happened? (Correct the verb)"
+        },
+        {
+          "text": "3. Layla is Canadian, ______________? (Tag question)"
+        },
+        {
+          "text": "4. If he (knock) at the back door, I will open it. (Correct the verb)"
+        },
+        {
+          "text": "5. / An /Green/ car /old/it/ is/. (reorder the sentence)"
+        },
+        {
+          "text": "6. I am sure the thief broke the window. (make deduction)"
+        }
+      ],
+      "marks": 10
+    },
+    {
+      "id": "en5sm-q4",
+      "paperId": "english-prep5sci-mid-2025",
+      "order": 4,
+      "statement": "Q-2\\ B) Grammer and Function choose the correct words(5only) (5M):",
+      "points": [
+        {
+          "text": "1, Noor was (such / so) a lovely girl that all loved her."
+        },
+        {
+          "text": "2. She has been talking to her sister (for / since) 12 o'clock"
+        },
+        {
+          "text": "3. They haven't arrived here (yet. Just)"
+        },
+        {
+          "text": "4. My cat (looks\\ looks like) a tiger"
+        },
+        {
+          "text": "5. Have you (ever \\ never) listened to her?"
+        },
+        {
+          "text": "6. He has been working (For \\ Since) three weeks in this project."
+        }
+      ],
+      "marks": 5
+    },
+    {
+      "id": "en5lm-q1",
+      "paperId": "english-prep5lit-mid-2025",
+      "order": 1,
+      "statement": "Q1) Reading comprehension: (10 Marks) Read the following passage carefully. Now answer the following questions. (5 only) (10 M.):",
+      "body": "Helen lived with her sister Mary. Both of them were about seventy-five years old, and neither of them had ever married. They had a small, old car, and when they wanted to go somewhere, which they did very rarely, Mary always drove, because her eyes were better. One weekend they drove to a large town to look at things which they had read about in the newspaper. Neither of them had been to that town before. They were driving along in a lot of traffic when they turned right into a street which cars were not allowed to go into. There was a policeman there, and he blew his whistle, but Mary did not stop, so he got on to his motor-cycle and followed them. After he had ordered them to stop, he said, 'Didn't you hear me blow my whistle?' 'Yes, we did,' admitted Mary politely, 'but Mummy told us never to stop when men whistle at us.'",
+      "points": [
+        {
+          "text": "1. Where did Mary and Helen drive one day?"
+        },
+        {
+          "text": "2. What did they do in the town?"
+        },
+        {
+          "text": "3. What did the policeman do?"
+        },
+        {
+          "text": "4. Had her mother really meant that she should not stop when a policeman blew his whistle?"
+        },
+        {
+          "text": "5. A policeman tried to stop her one day. (True / False)"
+        },
+        {
+          "text": "6. She did not stop, because she did not hear him blow his whistle. (True / False)"
+        }
+      ],
+      "marks": 10
+    },
+    {
+      "id": "en5lm-q2",
+      "paperId": "english-prep5lit-mid-2025",
+      "order": 2,
+      "statement": "Q2) Textbook passages: (10 Marks) Choose or answer the following questions using the information from your text book: (5 only) (10 M.):",
+      "points": [
+        {
+          "text": "1. Is the Festival famous? Where?"
+        },
+        {
+          "text": "2. What play is being performed on Monday 5th May?"
+        },
+        {
+          "text": "3. Who invented the Internet and where?"
+        },
+        {
+          "text": "4. What is the oryax?"
+        },
+        {
+          "text": "5. The oryax was hunted for two reasons? What are they?"
+        },
+        {
+          "text": "6. Bilal has only seen two plays at the Festival. (True / False)"
+        }
+      ],
+      "marks": 10
+    },
+    {
+      "id": "en5lm-q3",
+      "paperId": "english-prep5lit-mid-2025",
+      "order": 3,
+      "statement": "Q3) Grammar and Functions: (15 Marks)",
+      "branches": [
+        {
+          "statement": "A) Follow the instructions between brackets: (5 only) (10 M.):",
+          "points": [
+            {
+              "text": "1. (Children wear) a school uniform in Iraq? (Correct the form of the verb)"
+            },
+            {
+              "text": "2. They didn't expect to see us, ........? (Complete with the correct tag question)"
+            },
+            {
+              "text": "3. Salwa's in the kitchen. She ......... (cook) for three hours now. (Write the verbs in the present perfect continuous)"
+            },
+            {
+              "text": "4. If you leave chocolate in the sun, It.......... (go) soft. (Correct the form of the verb)"
+            },
+            {
+              "text": "5. He hasn't called me. Perhaps he lost my number. He might have .......... (lose) my number. (Correct the form of the verb)"
+            },
+            {
+              "text": "6. She was wearing a (red /nice / white/ and) jacket. (Reorder the adjectives)"
+            },
+            {
+              "text": "7. The bed was hard. I couldn't sleep. (Join the sentences using \"so ....that\")"
+            }
+          ],
+          "marks": 10
+        },
+        {
+          "statement": "B) Choose the correct choice: (5 only) (5 M.):",
+          "points": [
+            {
+              "text": "1. She has lived there (since / for) 2003."
+            },
+            {
+              "text": "2. They have (gone / been) to Dubai. They'll be back in Iraq in five days."
+            },
+            {
+              "text": "3. Are you afraid (of / about) snakes?"
+            },
+            {
+              "text": "4. Everything is fresh and green outside. It (must / can't) have rained in the night."
+            },
+            {
+              "text": "5. Fuad (looks like / looks) very tired today."
+            },
+            {
+              "text": "6. It was (such / so) a cold day that I wore my big coat."
+            }
+          ],
+          "marks": 5
+        }
+      ]
+    },
+    {
+      "id": "en5lm-q4",
+      "paperId": "english-prep5lit-mid-2025",
+      "order": 4,
+      "statement": "Q4) Vocabulary: (10 Marks) Match the words and write the compound nouns: (5 only) (10 M.):",
+      "points": [
+        {
+          "text": "1 phone — computer / game / message / phone / money / phone"
+        },
+        {
+          "text": "2 laptop — (نفس القائمة)"
+        },
+        {
+          "text": "3 mobile"
+        },
+        {
+          "text": "4 camera"
+        },
+        {
+          "text": "5 text"
+        },
+        {
+          "text": "6 pocket"
+        }
+      ],
+      "marks": 10
+    },
+    {
+      "id": "en5lm-q5",
+      "paperId": "english-prep5lit-mid-2025",
+      "order": 5,
+      "statement": "5) Spelling: (5 Marks) Complete the following with correctly spelt words. (5 only) (5 M.):",
+      "points": [
+        {
+          "text": "1. use, using; sit, ..................."
+        },
+        {
+          "text": "2. Another word for choose is ..........................."
+        },
+        {
+          "text": "3. work, works; visit, ..................."
+        },
+        {
+          "text": "4. The opposite of correct is ..........................."
+        },
+        {
+          "text": "5. live, lived; cut, ..................."
+        },
+        {
+          "text": "6. A word meaning \"Full of people\" is ..............."
+        }
+      ],
+      "marks": 5
+    },
+    {
+      "id": "en5lm-q6",
+      "paperId": "english-prep5lit-mid-2025",
+      "order": 6,
+      "statement": "Q6) Literature focus: (10 Marks) Choose the correct choice or do as required: (5 only) (10 M.):",
+      "points": [
+        {
+          "text": "1. What is drama?"
+        },
+        {
+          "text": "2. When a text is performed on a stage, it is called (a. a play b. a movie)."
+        },
+        {
+          "text": "3. The play (Baghdadi Bath) opened with ...................."
+        },
+        {
+          "text": "4. Where and when was Jawad Al-Assadi born? (Answer)"
+        },
+        {
+          "text": "5. Al-Assadi moved to Beirut and established .................. (complete)"
+        },
+        {
+          "text": "6. The Baghdadi Bath ends happily. (True / False)"
+        }
+      ],
+      "marks": 10
+    },
+    {
+      "id": "en5lm-q7",
+      "paperId": "english-prep5lit-mid-2025",
+      "order": 7,
+      "statement": "Q7) Writing: (10 Marks) Choose either A or B (10 M.):",
+      "branches": [
+        {
+          "statement": "A) Write a paragraph about \"Mobile phones\". (Advantages and disadvantages)",
+          "marks": 10
+        },
+        {
+          "statement": "B) Write an e-mail to your friend who asked you about Ramadan.",
+          "marks": 10
+        }
+      ]
+    },
+    {
+      "id": "ar5sm-q1",
+      "paperId": "arabic-prep5sci-mid-2025",
+      "order": 1,
+      "statement": "الانشاء: اكتب في احد الموضوعين:",
+      "points": [
+        {
+          "text": "1- قال رسول الله (ﷺ) ((إنَّ اللهَ يحبُّ إذا عملَ أحدُكم عملاً أن يتقنه))"
+        },
+        {
+          "text": "2- قال تعالى ((وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ))"
+        }
+      ]
+    },
+    {
+      "id": "ar5sm-q2",
+      "paperId": "arabic-prep5sci-mid-2025",
+      "order": 2,
+      "statement": "القواعد — س1/ مثل لما يأتي بجمل مفيدة مضبوطة بالشكل (خمس فقط):",
+      "points": [
+        {
+          "text": "1- جملة فيها الخبر مصدر مسؤول."
+        },
+        {
+          "text": "2- جملة فيها فعل من الافعال الناقصة يفيد الاستمرار."
+        },
+        {
+          "text": "3- جملة فيها خبر (أنَّ) مؤكد بلام التوكيد المفتوحة."
+        },
+        {
+          "text": "4- جملة تفيد العطف بالاداة (حتى)."
+        },
+        {
+          "text": "5- جمله فيها نعت سببي."
+        },
+        {
+          "text": "6- جملة فيها انواع المبتدأ (شبه جملة)."
+        }
+      ]
+    },
+    {
+      "id": "ar5sm-q3",
+      "paperId": "arabic-prep5sci-mid-2025",
+      "order": 3,
+      "statement": "القواعد — س2:",
+      "branches": [
+        {
+          "statement": "أ) بين ما حذف من المبتدأ او خبر في كل مما يأتي (اثنين فقط):",
+          "points": [
+            {
+              "text": "1- قال الشاعر: في عُنقي لأُسدينَّ يداً لكلِّ ذي حاجةٍ يُرجِيها"
+            },
+            {
+              "text": "2- لولا الهواء لماتت الاحياء"
+            },
+            {
+              "text": "3- يمين الله لأبُرَّنَّ والدي"
+            }
+          ]
+        },
+        {
+          "statement": "ب) اعرب ما يأتي (جمله واحده فقط):",
+          "points": [
+            {
+              "text": "1- هذا رَجُلٌ مجتهدٌ أولاده"
+            },
+            {
+              "text": "2- ينجح الجادُّ لا الكسول"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ar5sm-q4",
+      "paperId": "arabic-prep5sci-mid-2025",
+      "order": 4,
+      "statement": "القواعد — س3:",
+      "branches": [
+        {
+          "statement": "أ) عين المعطوف و المعطوف عليه وحرف العطف مبيناً معناه فيما يأتي:",
+          "points": [
+            {
+              "text": "1- قال تعالى ((وَإِذْ قَتَلْتُمْ نَفْسًا فَادَّارَأْتُمْ فِيهَا وَاللَّهُ مُخْرِجٌ مَّا كُنتُمْ تَكْتُمُونَ))"
+            },
+            {
+              "text": "2- قال تعالى ((أَفَأَنتَ تُسْمِعُ الصُّمَّ أَوْ تَهْدِي الْعُمْيَ وَمَن كَانَ فِي ضَلَالٍ مُّبِينٍ))"
+            },
+            {
+              "text": "3- قال تعالى ((قَالُوا سَوَاءٌ عَلَيْنَا أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ الْوَاعِظِينَ))"
+            }
+          ]
+        },
+        {
+          "statement": "ب) اذكر انواع النعت الجامد مع ذكر الامثلة (خمس فقط)"
+        }
+      ]
+    },
+    {
+      "id": "ar5sm-q5",
+      "paperId": "arabic-prep5sci-mid-2025",
+      "order": 5,
+      "statement": "الادب — س1:",
+      "branches": [
+        {
+          "statement": "أ) ما الاغراض الجديده التي ظهرت في العصر الاموي؟"
+        },
+        {
+          "statement": "ب) عرف النقائض ثم علل سبب ظهورها؟"
+        }
+      ]
+    },
+    {
+      "id": "ar5sm-q6",
+      "paperId": "arabic-prep5sci-mid-2025",
+      "order": 6,
+      "statement": "الادب — س2:",
+      "branches": [
+        {
+          "statement": "أ) ما نوع الخطب؟ ما مميزات الخطابة في العصر لاموي؟"
+        },
+        {
+          "statement": "ب) اكتب ما تحفظه من قصيدة الفرزدق ذاكراً الغرض الذي نظمت فيه القصيدة؟"
+        }
+      ]
+    },
+    {
+      "id": "ar5sm-q7",
+      "paperId": "arabic-prep5sci-mid-2025",
+      "order": 7,
+      "statement": "الادب — س3:",
+      "branches": [
+        {
+          "statement": "أ) ما اللقب الذي اشتهر به ابو العلاء المعري؟ لماذا لقب بهذا اللقب؟ اذكر ثلاثة مؤلفات مشهورة للشاعر؟"
+        },
+        {
+          "statement": "ب) ما الاغراض الشهيرة التي نظم بها الشاعر بشار بن برد اكتب اربعة ابيات مما تحفظه من قصيدته مع ذكر عنوانها؟"
+        }
+      ]
+    },
+    {
+      "id": "ar4sf-q1",
+      "paperId": "arabic-prep4sci-final-2025",
+      "order": 1,
+      "statement": "الانشاء (20 درجة): اكتب في احد الموضوعين:",
+      "points": [
+        {
+          "text": "1- قال الشاعر: انما الامم الاخلاق مابقيت فان ذهبت اخلاقهم ذهبوا"
+        },
+        {
+          "text": "2- سَعْيُ الفَتى في عَيْشِهِ عِبَادَه وَقَائِدٌ يَهديهِ لِلسَّعادَه لِأَنَّ بِالسَّعيِ يَقومُ الكَونُ وَاللهُ لِلساعينَ نِعْمَ العَوْنُ"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "ar4sf-q2",
+      "paperId": "arabic-prep4sci-final-2025",
+      "order": 2,
+      "statement": "القواعد (30 درجة) — س1:",
+      "branches": [
+        {
+          "statement": "أ) استخرج الفعل وبين نوعه وعلامة اعرابه ((ترك واحدة) (6 درجة):",
+          "points": [
+            {
+              "text": "1_ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
+            },
+            {
+              "text": "2_ فَوَيْلٌ لِّلَّذِينَ يَكْتُبُونَ الْكِتَابَ"
+            },
+            {
+              "text": "3_ لَن نَّخْشَى الْعَدُوَّ"
+            },
+            {
+              "text": "4_ لَمْ يَلِدْ وَلَمْ يُولَدْ"
+            }
+          ],
+          "marks": 6
+        },
+        {
+          "statement": "ب) { رَفَضَ الْعِرَاقِيُّونَ الظُّلْمَ رَفْضًا قَاطِعًا خَشْيَةً مِنَ اللهِ، وَقَدْ بَرْهَنُوا عَلَى ذَلِكَ أَمَامَ الْعَدُوِّ } استخرج المفاعيل وبين نوعها (8 درجة)",
+          "marks": 8
+        }
+      ]
+    },
+    {
+      "id": "ar4sf-q3",
+      "paperId": "arabic-prep4sci-final-2025",
+      "order": 3,
+      "statement": "القواعد — س2:",
+      "branches": [
+        {
+          "statement": "أ) { حَضَرَ الضُّيُوفُ وَالْمُضِيفُ غَائِبٌ } استخرج الحال وصاحب الحال. (4 درجة)",
+          "marks": 4
+        },
+        {
+          "statement": "ب) قال تعالى ((فَلَا تَمِيلُوا كُلَّ الْمَيْلِ)) استخرج ما ناب عن المفعول المطلق (2درجة)",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "ar4sf-q4",
+      "paperId": "arabic-prep4sci-final-2025",
+      "order": 4,
+      "statement": "القواعد — س3:",
+      "branches": [
+        {
+          "statement": "أ) دل على اداة الشرط وما دلالتها وفعل الشرط وجوابه في الجملة الاتية (ترك واحدة)(4 درجة):",
+          "points": [
+            {
+              "text": "1_ ما تَبْذُلْ مِنْ جُهْدٍ يَنْفَعُكَ"
+            },
+            {
+              "text": "2_ حَيْثُمَا تَتَوَجَّهْ تَجِدْ وَجْهَ اللهِ"
+            }
+          ],
+          "marks": 4
+        },
+        {
+          "statement": "ب) اعرب الجملة الاتية: { كَأَنَّهَا كِيسٌ قَمْحٍ } (6 درجة)",
+          "marks": 6
+        }
+      ]
+    },
+    {
+      "id": "ar4sf-q5",
+      "paperId": "arabic-prep4sci-final-2025",
+      "order": 5,
+      "statement": "الادب (30 درجة) — س1/ اجب عن ما يأتي:",
+      "points": [
+        {
+          "text": "1- عرف المعلقات وما سبب تسميتها؟ (5 درجة)"
+        },
+        {
+          "text": "2- ماذا نقصد بـ(الشوهاء – البتراء) والى أي عصر تنتمي؟ (5 درجة)"
+        },
+        {
+          "text": "3- اكتب ما تحفظ من خطبة قس بن ساعده في الارشاد و النصح. (5 درجة)"
+        }
+      ],
+      "marks": 15
+    },
+    {
+      "id": "ar4sf-q6",
+      "paperId": "arabic-prep4sci-final-2025",
+      "order": 6,
+      "statement": "الادب — س2/ اجب عن ثلاثة فقط مما يأتي:",
+      "points": [
+        {
+          "text": "1- شاعر يماني لقب برجل الشدة من هو؟ وماذا يعد؟ اكتب بيتين من قصيدته؟ (5درجة)"
+        },
+        {
+          "text": "2- ماذا يقدم لنا نص زرقاء اليمامة؟ وماذا يرسم لنا نص عده بن الطبيب؟ (5 درجة)"
+        },
+        {
+          "text": "3- بماذا امتاز شعر (كعب بن مالك)؟ عدد ثلاث من الامثال؟ (5درجة)"
+        },
+        {
+          "text": "4- عرف الرسالة ثم عدد ثلاث من خصائصها؟ (5 درجة)"
+        }
+      ],
+      "marks": 15
+    },
+    {
+      "id": "his5lf-q1",
+      "paperId": "history-prep5lit-final-2025",
+      "order": 1,
+      "statement": "س1/ عرف مما ياتي (خمس فقط):",
+      "points": [
+        {
+          "text": "جيمس تاون"
+        },
+        {
+          "text": "معركة لايبزك"
+        },
+        {
+          "text": "الرسائل المختومة"
+        },
+        {
+          "text": "محكمة نورمبرغ"
+        },
+        {
+          "text": "خط ماجينو"
+        },
+        {
+          "text": "معركة جتلاند"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "his5lf-q2",
+      "paperId": "history-prep5lit-final-2025",
+      "order": 2,
+      "statement": "س2/ علل خمسا مما ياتي:",
+      "points": [
+        {
+          "text": "زعامة بروسيا لقضية الاتحاد الالماني"
+        },
+        {
+          "text": "رافقت الثورة الصناعية زيادة كبيرة في عدد السكان"
+        },
+        {
+          "text": "تقارب وجهات النظر بين ايطاليا و المانيا و عقد مايعرف بالمحور"
+        },
+        {
+          "text": "فشل مؤتمرات تحديد السلاح التي عقدت في عام 1899 و 1907"
+        },
+        {
+          "text": "اصبح التوازن الدولي قلقا قبل الحرب العالمية الاولى"
+        },
+        {
+          "text": "اصدرت محكمة باريس قرار بحرق كتاب رسائل عن الانكليز لفولتير امام الجمهور"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "his5lf-q3",
+      "paperId": "history-prep5lit-final-2025",
+      "order": 3,
+      "statement": "س3/ املأ الفراغات الاتية:",
+      "points": [
+        {
+          "text": "ان السبب المباشر لاندلاع لحرب العالمية الثانية هي ..........."
+        },
+        {
+          "text": "خضع العراق للاحتلال ............ خلال الحرب العالمية الاولى"
+        },
+        {
+          "text": "من نتائج الحرب العالمية الاولى انفصال البلاد العربية عن ............... بموجب اتفاقية ........."
+        },
+        {
+          "text": "سميت الثورة الامريكية بـ ..........."
+        },
+        {
+          "text": "اطلق الفرنسيون على يوم 14 تموز 1789 يوم ........... وهو ............... لفرنسا"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "his5lf-q4",
+      "paperId": "history-prep5lit-final-2025",
+      "order": 4,
+      "statement": "س4:",
+      "branches": [
+        {
+          "statement": "أ) ماهو اتفاق الكونكوردات تكلم عنه بالتفصيل؟"
+        },
+        {
+          "statement": "ب) اذكر بنقاط مختصرة تاثيرات الحرب العالمية الثانية في البلاد العربية؟"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "his5lf-q5",
+      "paperId": "history-prep5lit-final-2025",
+      "order": 5,
+      "statement": "س5:",
+      "branches": [
+        {
+          "statement": "أ) على ماذا نصت معاهدة باريس الثانية؟"
+        },
+        {
+          "statement": "ب) اذكر بنقاط سلطات وصلاحيات الكونكرس الامريكي؟"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "his5lf-q6",
+      "paperId": "history-prep5lit-final-2025",
+      "order": 6,
+      "statement": "س6:",
+      "branches": [
+        {
+          "statement": "أ) تكلم عن عصبة الابطارثة الثلاثة؟"
+        },
+        {
+          "statement": "ب) ماهي المبادئ التي تحقق اهداف عصبة الامم؟"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "m4sm-q1",
+      "paperId": "math-prep4sci-mid-2025",
+      "order": 1,
+      "statement": "س1/ اجب عن فرعين فقط لكل فرع (10 درجات):",
+      "points": [
+        {
+          "text": "(a) اثبت ان P -> Q ≡ ~Q -> ~P حيث ان P , Q عبارتين رياضيتين"
+        },
+        {
+          "text": "(b) حل المعادلة |x^2 + 4| = 68"
+        },
+        {
+          "text": "(c) قطاع دائري مساحته 37.68 m^2 وطول قطره 12m جد طول قوسه"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "m4sm-q2",
+      "paperId": "math-prep4sci-mid-2025",
+      "order": 2,
+      "statement": "س2/ اجب عما ياتي لكل فرع (10 درجات):",
+      "points": [
+        {
+          "text": "(a) اكتب المقدار بأبسط صورة: (-a)^4 [ ((−a)^3 ∛729) / a^3 ]^2 (الصيغة غير مؤكدة تماماً لصعوبة قراءة الصورة)"
+        },
+        {
+          "text": "(b) جد مجموعة حل المعادلتين: x − y = 1 ، 5x^2 + 2y^2 = 53"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "m4sm-q3",
+      "paperId": "math-prep4sci-mid-2025",
+      "order": 3,
+      "statement": "س3/ اجب عن فرعين فقط لكل فرع (10 درجات):",
+      "points": [
+        {
+          "text": "(a) اذا كانت A = [-3,6] و B = {x: x ≥ 1} جد قيمة بشكل فترة وغطا الاعداد A ∪ B , A ∩ B , A − B"
+        },
+        {
+          "text": "(b) اثبت ان (5·3^{2n} − 4·3^{2n−1}) / (2·3^{2n+1} − 3^{2n}) = 11/15 (البسط غير مؤكد تماماً)"
+        },
+        {
+          "text": "(c) ارسم الدالة y = 5 − |x + 1|"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "m4sm-q4",
+      "paperId": "math-prep4sci-mid-2025",
+      "order": 4,
+      "statement": "س4/ اجب عما ياتي لكل فرع (10 درجات):",
+      "points": [
+        {
+          "text": "(a) من سطح منزل ارتفاعه 9 m وجد راصد ان زاوية ارتفاع اعلى عمارة امامه 60° وزاوية انخفاض قاعدتها 30° جد البعد بين الراصد وارتفاع العمارة"
+        },
+        {
+          "text": "(b) جد اوسع مجال للدالة: 1) 2/(x^2 − 64) ، 2) √(1 − 2x)"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "m4sm-q5",
+      "paperId": "math-prep4sci-mid-2025",
+      "order": 5,
+      "statement": "س5/ اجب عن فرعين فقط لكل فرع (10 درجات):",
+      "points": [
+        {
+          "text": "(a) حل المعادلة في R: 8(x−4)(x−5) = 64"
+        },
+        {
+          "text": "(b) حول الى التقدير الدائري والى التقدير الستيني لكل مما ياتي: 2.6π ، 75°"
+        },
+        {
+          "text": "(c) اذا كان sin θ = 3/5 جد cos θ , tan θ حيث ان θ زاوية حادة في مثلث قائم الزاوية"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "m4sm-q6",
+      "paperId": "math-prep4sci-mid-2025",
+      "order": 6,
+      "statement": "س6/ اجب عما ياتي لكل فرع (10 درجات):",
+      "points": [
+        {
+          "text": "(a) في مثلث قائم الزاوية الفرق بين زاويته 0.22 زاوية نصف قطرية ما قياس كل منهما بالتقدير الستيني"
+        },
+        {
+          "text": "(b) حل المعادلة 3^{2x} * 3 − 4 * 3^{x+2} = −81 (البنية غير مؤكدة تماماً)"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "ar5lm-q1",
+      "paperId": "arabic-prep5lit-mid-2025",
+      "order": 1,
+      "statement": "الانشاء (20 درجة): اكتب في احد الموضوعين الاتيين:",
+      "points": [
+        {
+          "text": "(1) قال رسول الله (صلى الله عليه وسلم): ((المؤمن الذي يخالط الناس ويصبر على اذاهم خير من الذي لا يخالط الناس و لا يصبر على اذاهم))."
+        },
+        {
+          "text": "(2) قال الشاعر: لنا قوم ابتن أخلاقنا شرفا أن نبتدي بالأذى من ليس يؤذينا"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "ar5lm-q2",
+      "paperId": "arabic-prep5lit-mid-2025",
+      "order": 2,
+      "statement": "القواعد (25 درجة) — س1:",
+      "branches": [
+        {
+          "statement": "أ- بين ما حذف من مبتدأ أو خبر فيما يلي لاثنين فقط:",
+          "points": [
+            {
+              "text": "(1) نعم الخلق الوفاء."
+            },
+            {
+              "text": "(2) يمين الله لأبرن والدي."
+            },
+            {
+              "text": "(3) لولا الأخلاق لأنهارت المجتمعات."
+            }
+          ]
+        },
+        {
+          "statement": "ب- أدخل (الباء) على خبر ليس فيما يلي:",
+          "points": [
+            {
+              "text": "(1) ليس محمد قاضيا."
+            },
+            {
+              "text": "(2) ليس كل غني ذا سعادة."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ar5lm-q3",
+      "paperId": "arabic-prep5lit-mid-2025",
+      "order": 3,
+      "statement": "القواعد — س2:",
+      "branches": [
+        {
+          "statement": "أ- حول النعت الحقيقي الى نعت سببي و النعت السببي الى حقيقي مجريا التغييرات اللازمة لاثنين فقط:",
+          "points": [
+            {
+              "text": "(1) قضيت في الريف اياما مشرقة الشمس معتدلة الجو."
+            },
+            {
+              "text": "(2) استاذنا رجل طيبة سريرته عميق تفكيره."
+            },
+            {
+              "text": "(3) تعمل الجامعات على تخريج شباب منيري العقول."
+            }
+          ]
+        },
+        {
+          "statement": "ب- صحح الخطأ في العبارات الآتية:",
+          "points": [
+            {
+              "text": "(1) تبدأ بالعمل الصعب لكن السهل."
+            },
+            {
+              "text": "(2) كن مفتاحا للخير ولا محركا للشر."
+            },
+            {
+              "text": "(3) أحب القراءة لا العلم."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ar5lm-q4",
+      "paperId": "arabic-prep5lit-mid-2025",
+      "order": 4,
+      "statement": "القواعد — س3/ اعرب ما تحته خط اعرابا مفصلا لعشر كلمات فقط:",
+      "points": [
+        {
+          "text": "(1) قال تعالى: ((كنتم خير أمة أخرجت للناس))."
+        },
+        {
+          "text": "(2) قال رسول الله (صلى الله عليه وسلم): ((انما المرء بأصغريه قلبه ولسانه))."
+        },
+        {
+          "text": "(3) اليد العليا خير من اليد السفلى."
+        },
+        {
+          "text": "(4) ينجح الجاد لا الكسول."
+        }
+      ]
+    },
+    {
+      "id": "ar5lm-q5",
+      "paperId": "arabic-prep5lit-mid-2025",
+      "order": 5,
+      "statement": "الأدب (25 درجة) — س1:",
+      "branches": [
+        {
+          "statement": "أ- ما الغزل؟ وما أنواعه؟ ومن هم شعراؤه؟"
+        },
+        {
+          "statement": "ب- للفرزدق قصيدة جميلة قالها للأمام علي بن الحسين زين العابدين (عليهما السلام). ما غرض القصيدة؟ وبم أستهلها الشاعر؟ وضح ذلك ذاكرا ثلاثة ابيات منها."
+        }
+      ]
+    },
+    {
+      "id": "ar5lm-q6",
+      "paperId": "arabic-prep5lit-mid-2025",
+      "order": 6,
+      "statement": "الأدب — س2:",
+      "branches": [
+        {
+          "statement": "أ- قرن الشاعر جميل بثينة الحبيب بالشهيد. أين تجد ذلك في قصيدته؟ ولم ربط الشاعر بينهما؟"
+        },
+        {
+          "statement": "ب- ما أنواع الخطابة؟ وما مميزاتها؟"
+        }
+      ]
+    },
+    {
+      "id": "ar5lm-q7",
+      "paperId": "arabic-prep5lit-mid-2025",
+      "order": 7,
+      "statement": "الأدب — س3:",
+      "branches": [
+        {
+          "statement": "أ- ما يعد الشاعر بشار بن برد؟ وما الأغراض الشعرية التي نظم بها اشعاره؟ وما رأي الجاحظ فيه؟ وضح ذلك مع كتابة ثلاثة ابيات من قصيدته ذاكرا غرضها."
+        },
+        {
+          "statement": "ب- اجب عن احد الفرعين الاتيين:",
+          "points": [
+            {
+              "text": "(1) اكتب ما تحفظه من رسالة عبد الحميد الكاتب الى كتاب عصره."
+            },
+            {
+              "text": "(2) بم لقب الشاعر ابو العلاء المعري؟ ولماذا؟ وما أهم المجموعات الشعرية التي تركها وراءه؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ar5lm-q8",
+      "paperId": "arabic-prep5lit-mid-2025",
+      "order": 8,
+      "statement": "البلاغة (10 درجات):",
+      "branches": [
+        {
+          "statement": "س1/ عرف اثنين مما ياتي:",
+          "points": [
+            {
+              "text": "(1) التورية"
+            },
+            {
+              "text": "(2) حسن التعليل"
+            },
+            {
+              "text": "(3) الاقتباس"
+            }
+          ]
+        },
+        {
+          "statement": "س2/ ما الأغراض التي يخرج اليها التكرار. عددها فقط."
+        }
+      ]
+    },
+    {
+      "id": "m5lf-q1",
+      "paperId": "math-prep5lit-final-2025",
+      "order": 1,
+      "statement": "س1:",
+      "branches": [
+        {
+          "statement": "(A) اكتب بالصورة اللوغارتمية او الاساسية (10 درجات):",
+          "points": [
+            {
+              "text": "125 = 5^3"
+            },
+            {
+              "text": "log2 32 = 5"
+            },
+            {
+              "text": "log4 (1/16) = -2"
+            },
+            {
+              "text": "343 = 7^3"
+            }
+          ],
+          "marks": 10
+        },
+        {
+          "statement": "(B) جد الحد الثالث عشر من المتتابعة الحسابية <12 ، 4 ، -4 ...> (10 درجات)",
+          "marks": 10
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "m5lf-q2",
+      "paperId": "math-prep5lit-final-2025",
+      "order": 2,
+      "statement": "س2:",
+      "branches": [
+        {
+          "statement": "(A) اكتب الحدود الثلاثة الأولى للمتتابعة الهندسية التي اساسها = 2 والتي حدها الخامس يساوي 48 (10 درجات)",
+          "marks": 10
+        },
+        {
+          "statement": "(B) جد قيمة X , Y اذا علمت [3 x; 5 y] + [4 2; -1 3] = [7 6; 4 2] (10 درجات)",
+          "marks": 10
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "m5lf-q3",
+      "paperId": "math-prep5lit-final-2025",
+      "order": 3,
+      "statement": "س3:",
+      "branches": [
+        {
+          "statement": "(A) اثبت ان log10(40/9) + 4 log10 5 + 2 log10 6 = 5 (10 درجات)",
+          "marks": 10
+        },
+        {
+          "statement": "(B) جد المصفوفة A اذا علمت ان -6A + [3 1; -1 5] = -5 (A - [1 1; -1 0]) (10 درجات)",
+          "marks": 10
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "m5lf-q4",
+      "paperId": "math-prep5lit-final-2025",
+      "order": 4,
+      "statement": "س4:",
+      "branches": [
+        {
+          "statement": "(A) اكتب الحدود الستة الأولى للمتتابعة التي حدها العام Un = 1 + (-1)^n ثم مثلها بيانياً (10 درجات)",
+          "marks": 10
+        },
+        {
+          "statement": "(B) جد قيمة h اذا علمت ان |2h+3 -1; 2 h| = 1 (10 درجات)",
+          "marks": 10
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "m5lf-q5",
+      "paperId": "math-prep5lit-final-2025",
+      "order": 5,
+      "statement": "س5:",
+      "branches": [
+        {
+          "statement": "(A) ادخل ستة أوساط حسابية بين 37 ، 2 (10 درجات)",
+          "marks": 10
+        },
+        {
+          "statement": "(B) حل المعادلتين بطريقة المحددات (كرامر) 2x + 3y = 12 ، 5x - 2y - 11 = 0 (10 درجات)",
+          "marks": 10
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "m5lf-q6",
+      "paperId": "math-prep5lit-final-2025",
+      "order": 6,
+      "statement": "س6: احسب الانحراف المعياري للبيانات التالية (20 درجة):",
+      "points": [
+        {
+          "text": "الفئات: 12-22 ، 22-32 ، 32-42 ، 42-52 ، 52-62 ، 62-72"
+        },
+        {
+          "text": "التكرار: 3 ، 5 ، 8 ، 4 ، 2 ، 1"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "en5lf-q1",
+      "paperId": "english-prep5lit-final-2025",
+      "order": 1,
+      "statement": "Q1/Read the following: Now answer the questions: (5 only)",
+      "body": "John had a new car, but it was in the garage for repairs, so he borrowed his wife's old car one evening. He found that it didn't have much gas in the tank, so he drove to the service station and filled it up. But then the car wouldn't start. He thought that there was probably something loose in the battery, so he took a small wrench out of his pocket and hit the battery with it. The car started at once. Then John saw that one light was not working either. There is something loose there too. He thought he hit on the side with his wrench, and it lit up right a way. The garage man was watching, and then he ran over to John and said \"if you ever want to sell your car, I don't want it, but I'd be very happy to make you an offer for that wrench.\"",
+      "points": [
+        {
+          "text": "1-Why did John drive to the service station?"
+        },
+        {
+          "text": "2-The garage man wanted to buy John car's. (true / false)"
+        },
+        {
+          "text": "3-John borrowed his wife's car because ......................"
+        },
+        {
+          "text": "4-How did John make the car start?"
+        },
+        {
+          "text": "5-Who was watching John?"
+        },
+        {
+          "text": "6- Give a suitable title to the passage."
+        }
+      ]
+    },
+    {
+      "id": "en5lf-q2",
+      "paperId": "english-prep5lit-final-2025",
+      "order": 2,
+      "statement": "Text book passage — Q2/Answer the following using information from your text book: (5 only)",
+      "points": [
+        {
+          "text": "1-Oryx usually stay in a small area. (true / false)"
+        },
+        {
+          "text": "2-How does Faisal annoy Dana and Layla?"
+        },
+        {
+          "text": "3-When was the first Babylon international festival held?"
+        },
+        {
+          "text": "4-How many contestants take part in the first round?"
+        },
+        {
+          "text": "5-when the contestants can use the lifeline?"
+        },
+        {
+          "text": "6-What lie did Dana tell her mother?"
+        }
+      ]
+    },
+    {
+      "id": "en5lf-q3",
+      "paperId": "english-prep5lit-final-2025",
+      "order": 3,
+      "statement": "Grammar and functions",
+      "branches": [
+        {
+          "statement": "Q3/A) Do as required: (5 only)",
+          "points": [
+            {
+              "text": "1-If she (have) shorter hair, she (look) nicer. (second conditional)"
+            },
+            {
+              "text": "2-He said he still (live) at home with his parents. (correct the verb)"
+            },
+            {
+              "text": "3-where do you live? he asked me ... (reported question)"
+            },
+            {
+              "text": "4-Ahmed writes story every year. (passive form)"
+            },
+            {
+              "text": "5-let's go to the beach .....................you can do windsurfing. (where / whose)"
+            },
+            {
+              "text": "6-Someone who doesn't care is ..................... (careless / careful)"
+            }
+          ]
+        },
+        {
+          "statement": "Q3/B) Choose the correct answer: (5 only)",
+          "points": [
+            {
+              "text": "1-I haven't seen him ..........ages. (since / for)"
+            },
+            {
+              "text": "2-We (mustn't / don't have to) go to the beach. we can go to the park instead."
+            },
+            {
+              "text": "3-If only I had (written / wrote) my homework."
+            },
+            {
+              "text": "4-Layla's (going to / will) have a party in her house next week."
+            },
+            {
+              "text": "5-The patient had his wounds (stitching / stitched)."
+            },
+            {
+              "text": "6-We often (seeing / are see / see) Fuad in the park with his brother."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo5lf-q1",
+      "paperId": "geography-prep5lit-final-2025",
+      "order": 1,
+      "statement": "س1/ عرف ما ياتي:",
+      "points": [
+        {
+          "text": "الضغط الجوي"
+        },
+        {
+          "text": "التجوية"
+        },
+        {
+          "text": "التلوث"
+        },
+        {
+          "text": "الاحتباس الحراري"
+        },
+        {
+          "text": "التصحر"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "geo5lf-q2",
+      "paperId": "geography-prep5lit-final-2025",
+      "order": 2,
+      "statement": "س2/ علل ما ياتي:",
+      "points": [
+        {
+          "text": "تساعد تيارات المد و الجزر في حركة الملاحة؟"
+        },
+        {
+          "text": "ينخفض الضغط الجوي كلما ارتفعنا الى الاعلى من سطح الارض؟"
+        },
+        {
+          "text": "لا تتكون دلتا عند مصب نهي دجلة و الفرات؟"
+        },
+        {
+          "text": "يكون الماء الخارج من الينابيع دافئ وفي بعض الينابيع حارا؟"
+        },
+        {
+          "text": "لا يمكن دراسة الانسان بمعزل عن البيئة التي يعيش فيها؟"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "geo5lf-q3",
+      "paperId": "geography-prep5lit-final-2025",
+      "order": 3,
+      "statement": "س3:",
+      "branches": [
+        {
+          "statement": "أ) اذكر اعراض التصحر (خمسا فقط)"
+        },
+        {
+          "statement": "ب) اشرح بشكل مفصل نسيم الجبل و الوادي."
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "geo5lf-q4",
+      "paperId": "geography-prep5lit-final-2025",
+      "order": 4,
+      "statement": "س4/ اجب عن فرعين فقط:",
+      "branches": [
+        {
+          "statement": "أ- ما الفرق بين المدى الحراري اليومي و المدى الحراري السنوي"
+        },
+        {
+          "statement": "ب- اذكر انواع السفانا مع شرح كل واحدة منها"
+        },
+        {
+          "statement": "ت- تصنف الملوثات من وجهة نظر البيئة الى نوعين اذكرهما مع الشرح"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "geo5lf-q5",
+      "paperId": "geography-prep5lit-final-2025",
+      "order": 5,
+      "statement": "س5:",
+      "branches": [
+        {
+          "statement": "أ) ماهي الاهمية من الغلاف الجوي غلاف الحياة (خمسا فقط)"
+        },
+        {
+          "statement": "ب) اشرح بشكل مفصل التجوية البايولوجية"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "geo5lf-q6",
+      "paperId": "geography-prep5lit-final-2025",
+      "order": 6,
+      "statement": "س6:",
+      "branches": [
+        {
+          "statement": "أ) ماهي الاجزاء التي ينقسم اليها حوض النهر عددها مع الشرح"
+        },
+        {
+          "statement": "ب) اذكر اسباب ظاهرة الاحتباس الحراري"
+        },
+        {
+          "statement": "ج) عدد فقط من الطرق المستخدمة في معالجة النفايات الصلبة (اثنين فقط)"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "eco5lf-q1",
+      "paperId": "economics-prep5lit-final-2025",
+      "order": 1,
+      "statement": "س1/ عرف خمسة مما ياتي:",
+      "points": [
+        {
+          "text": "علم الاقتصاد"
+        },
+        {
+          "text": "السعر التوازن"
+        },
+        {
+          "text": "الايراد الحدي"
+        },
+        {
+          "text": "الندرة"
+        },
+        {
+          "text": "الانتاج"
+        },
+        {
+          "text": "تكاليف الانتاج"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "eco5lf-q2",
+      "paperId": "economics-prep5lit-final-2025",
+      "order": 2,
+      "statement": "س2:",
+      "branches": [
+        {
+          "statement": "أ) وضح علاقة علم الاقتصاد و التاريخ"
+        },
+        {
+          "statement": "ب) المؤثرات الخارجية التي تؤثر في توازن السوق اذكرها"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "eco5lf-q3",
+      "paperId": "economics-prep5lit-final-2025",
+      "order": 3,
+      "statement": "س3:",
+      "branches": [
+        {
+          "statement": "أ) تكلم عن مرحلة تناقص الغله"
+        },
+        {
+          "statement": "ب) اذكر اهمية او وظائف الاسوق"
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "eco5lf-q4",
+      "paperId": "economics-prep5lit-final-2025",
+      "order": 4,
+      "statement": "س4:",
+      "branches": [
+        {
+          "statement": "أ) التكنولوجيا المستخدمة احد محددات العرض ناقش ذلك"
+        },
+        {
+          "statement": "ب) ما الفرق بين:",
+          "points": [
+            {
+              "text": "التغيير في الكمية المطلوبة"
+            },
+            {
+              "text": "التغير في الطلب"
+            }
+          ]
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "eco5lf-q5",
+      "paperId": "economics-prep5lit-final-2025",
+      "order": 5,
+      "statement": "س5:",
+      "branches": [
+        {
+          "statement": "أ) اكمل الفراغات التالية:",
+          "points": [
+            {
+              "text": "طلب مرن وهي الحالة التي يكون فيها التغير النسبي في .......... اكبر من التغير النسبي في .........."
+            },
+            {
+              "text": "منطقة الربح وهي المنطقة التي تكون فيها .......... اكبر من .........."
+            },
+            {
+              "text": "السوق الوطني ياتي اليه المتعاملون من مناطق مختلفة مثل سوق ...................."
+            },
+            {
+              "text": "سرية المعلومات .............. هو الجهه الوحيدة التي تمتلك المعلومات المختلفة عن السلعه و التكاليف الانتاج و الاسعار"
+            }
+          ]
+        },
+        {
+          "statement": "ب) وضح من شروط سوق المنافسة الكاملة:",
+          "points": [
+            {
+              "text": "التجانس التام بين وحدات السلع"
+            },
+            {
+              "text": "الحرية التامة للدخول الى السوق و الخروج منه"
+            }
+          ]
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "eco5lf-q6",
+      "paperId": "economics-prep5lit-final-2025",
+      "order": 6,
+      "statement": "س6:",
+      "branches": [
+        {
+          "statement": "أ) وضح مفهوم التكاليف الكلية الثابته و التكاليف المتغيره"
+        },
+        {
+          "statement": "ب) وضح المصطلحات الاتية:",
+          "points": [
+            {
+              "text": "الحاجة"
+            },
+            {
+              "text": "قانون العرض"
+            },
+            {
+              "text": "براءات الاختراع"
+            }
+          ]
+        }
+      ],
+      "marks": 20
+    },
+    {
+      "id": "ar6sm-q1",
+      "paperId": "arabic-prep6sci-final-2025-p1",
+      "order": 1,
+      "statement": "س1:",
+      "branches": [
+        {
+          "statement": "أ) قال تعالى: (هَلْ يَنصُرُونَكُمْ أَوْ يَنتَصِرُونَ فَكُبِّبُوا فِيهَا هُمْ وَالْغَاوُونَ) استخرج التوكيد وبين طريقته ونوعه."
+        },
+        {
+          "statement": "ب) قال رسول الله (صلى الله عليه وآله وصحبه وسلم): (لِكُلِّ شَيْءٍ دِعَامَةٌ، وَدِعَامَةُ الْمُؤْمِنِ عَقْلُهُ) عين المتقدم وبين حكم تقديمه والسبب."
+        },
+        {
+          "statement": "ج) قال البارودي: أيُّ قَلْبٍ عَلَى صُدُودِكَ يَبْقَى أَوْ لَمْ يَكُفِّ أَنِّي ذُبْتُ عِشْقًا — ما دلالة (أي)، وما إعرابها؟ ولماذا؟"
+        },
+        {
+          "statement": "د) قال المقنع الكندي: وَلَيْسُوا إِلَى نَصْرِي سِرَاعًا وَإِنْ هُمْ دَعَوْنِي إِلَى نُصْرٍ أَتَيْتُهُمْ شِدَادًا — دلّ على معمولي (ليس) ثم أكد نفيها."
+        },
+        {
+          "statement": "هـ) قال الجواهري: يَا سَامِرَ الْحَيِّ بِي دَاءٌ مِنَ الضَّجَرِ عَاصَاهُ حَتَّى رَنِينُ الْكَأْسِ وَالْوَتَرِ — استخرج المنادى وبين نوعه وإعرابه."
+        },
+        {
+          "statement": "و) قال ابن القيّم: يَا حَبَّذَا ذَاكَ الْخِلَافُ فَإِنَّهُ دَلٌّ عَلَى أَرْكَانِ الْمَدْحِ — دلّ على أركان المدح."
+        },
+        {
+          "statement": "ز) نقول (كان الجو رائعا) تعجب قياسيا وبصيغة الجملة الاسمية ذاكرا طريقة التعجب."
+        }
+      ]
+    },
+    {
+      "id": "ar6sm-q2",
+      "paperId": "arabic-prep6sci-final-2025-p1",
+      "order": 2,
+      "statement": "س2:",
+      "branches": [
+        {
+          "statement": "أ) قال تعالى: (يَهْدِي إِلَى الرُّشْدِ فَآمَنَّا بِهِ وَلَن نُّشْرِكَ بِرَبِّنَا أَحَدًا وَأَنَّهُ تَعَالَىٰ جَدُّ رَبِّنَا مَا اتَّخَذَ صَاحِبَةً وَلَا وَلَدًا):",
+          "points": [
+            {
+              "text": "1- استخرج أداة النفي الأولى واذكر عملها وزمنها المنفي"
+            },
+            {
+              "text": "2- ما نوع (ما) معللا؟"
+            }
+          ]
+        },
+        {
+          "statement": "ب) أجب عن أولا أو ثانيا:",
+          "points": [
+            {
+              "text": "أولاً: يجوز في لفظة (أم) عند النداء وجهان، اذكرها في جملتين مفيدتين مع بيان إعرابها في كل جملة."
+            },
+            {
+              "text": "ثانياً: قال عمر الخيام: لا تُوحِشِ النَّفْسَ بِخَوْفِ الظُّنُونِ وَاغْنَمْ مِنَ الْحَاضِرِ أَمْنَ الْيَقِينِ — لو أكدت الفعلين الواردين في البيت بنون التوكيد، فما حكم توكيدهما؟ ولماذا؟"
+            }
+          ]
+        },
+        {
+          "statement": "ج) قال أبو العتاهية: مَا أَحْسَنَ الشُّغْلَ فِي تَدْبِيرِ مَنْفَعَةٍ أَهْلُ الْفَرَاغِ ذُوُو خَوْضٍ وَإِرْجَافِ — اجعل التعجب القياسي تعجبا سماعيا وبطريقة الاستغاثة."
         }
       ]
     }
