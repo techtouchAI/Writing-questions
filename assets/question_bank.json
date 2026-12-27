@@ -341,6 +341,171 @@
       "source": "ثانوية الأحرار للبنين للعام الدراسي 2024/2025 — موقع الأستاذ أحمد مهدي",
       "sourceUrl": "https://amsebehm2017.com/2025/01/2025_98.html",
       "instruction": "ملاحظة: الإجابة عن خمس أسئلة فقط، لكل سؤال 20 درجة."
+    },
+    {
+      "id": "math-middle2-final-2025",
+      "grade": "middle2",
+      "subject": "الرياضيات",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الرياضيات نهاية السنة — الثاني المتوسط 2025",
+      "source": "موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_38.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط، لكل سؤال 20 درجة."
+    },
+    {
+      "id": "arabic-middle2-final-2025",
+      "grade": "middle2",
+      "subject": "اللغة العربية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة اللغة العربية نهاية السنة — الثاني المتوسط 2025",
+      "source": "متوسطة الفاطميات للبنات للعام الدراسي 2024/2025 — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_42.html",
+      "instruction": "الإنشاء (30 درجة)، القواعد (35 درجة)، الإملاء (15 درجة)."
+    },
+    {
+      "id": "english-middle2-final-2025",
+      "grade": "middle2",
+      "subject": "اللغة الإنكليزية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة اللغة الإنكليزية نهاية السنة — الثاني المتوسط 2025",
+      "source": "موقع الأستاذ أحمد مهدي (لافتة أسئلة نهاية السنة ثاني متوسط)",
+      "sourceUrl": "https://www.amsebehm2017.com/search/label/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9%20%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%AB%D8%A7%D9%86%D9%8A%20%D9%85%D8%AA%D9%88%D8%B3%D8%B7",
+      "instruction": "Final Exam / 2nd Intermediate (الصفحتان الأولى والثانية كاملتان كما وردتا في صورة المصدر)."
+    },
+    {
+      "id": "social-middle2-final-2025",
+      "grade": "middle2",
+      "subject": "الاجتماعيات",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الاجتماعيات نهاية السنة — الثاني المتوسط 2025",
+      "source": "ثانوية الأحرار للبنين للعام الدراسي 2024/2025 — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://amsebehm2017.com/2025/05/2025_43.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط، لكل سؤال 20 درجة."
+    },
+    {
+      "id": "chem-middle2-final-2025",
+      "grade": "middle2",
+      "subject": "الكيمياء",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الكيمياء نهاية السنة — الثاني المتوسط 2025",
+      "source": "موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_75.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط، لكل سؤال 20 درجة."
+    },
+    {
+      "id": "physics-middle2-final-2025",
+      "grade": "middle2",
+      "subject": "الفيزياء",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الفيزياء نهاية السنة — الثاني المتوسط 2025",
+      "source": "موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_61.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط، لكل سؤال 20 درجة."
+    },
+    {
+      "id": "islamic-middle2-final-2025",
+      "grade": "middle2",
+      "subject": "التربية الإسلامية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة التربية الإسلامية نهاية السنة — الثاني المتوسط 2025",
+      "source": "ثانوية الأحرار للبنين (مدرسة المادة: سلوى أحمد حسين) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_79.html",
+      "instruction": "القرآن الكريم (40 درجة)، التربية الإسلامية (50 درجة). الوقت: ساعة ونصف."
+    },
+    {
+      "id": "math-middle3-final-2025",
+      "grade": "middle3",
+      "subject": "الرياضيات",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الرياضيات الوزارية نهاية السنة — الثالث المتوسط 2025",
+      "source": "وزارة التربية — اللجنة الدائمة للامتحانات العامة (الدور الأول 2024/2025)",
+      "sourceUrl": "https://iraqedu.net/رياضيات-دور-اول-الثالث-المتوسط-2025/",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط، ولكل سؤال (20) درجة. الوقت: ثلاث ساعات."
+    },
+    {
+      "id": "islamic-middle3-final-2025",
+      "grade": "middle3",
+      "subject": "التربية الإسلامية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة التربية الإسلامية الوزارية نهاية السنة — الثالث المتوسط 2025",
+      "source": "وزارة التربية — اللجنة الدائمة للامتحانات العامة (الدور الأول 2024/2025) — موقع أسئلتنا",
+      "sourceUrl": "https://aselatna.com/2026/06/2025.html",
+      "instruction": "التربية الإسلامية: (يجب عنها المسلمون فقط) (25 درجة). الوقت: ثلاث ساعات."
+    },
+    {
+      "id": "arabic-middle3-final-2025",
+      "grade": "middle3",
+      "subject": "اللغة العربية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة اللغة العربية الوزارية نهاية السنة — الثالث المتوسط 2025",
+      "source": "وزارة التربية — اللجنة الدائمة للامتحانات العامة (الدور الأول 2024/2025) — موقع أسئلتنا",
+      "sourceUrl": "https://aselatna.com/2026/06/2025.html",
+      "instruction": "اللغة العربية (75 درجة). قواعد اللغة العربية: يجيب المسلمون عن سؤالين ويُجيب غير المسلمين عن جميع الأسئلة. الأدب والنصوص: يجيب المسلمون عن سؤالين فقط ويجيب غير المسلمين عن جميع الأسئلة. الوقت: ثلاث ساعات."
+    },
+    {
+      "id": "english-middle3-final-2025",
+      "grade": "middle3",
+      "subject": "اللغة الإنكليزية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة اللغة الإنكليزية الوزارية نهاية السنة — الثالث المتوسط 2025",
+      "source": "Republic of Iraq - Ministry of Education (First Trial, May 2025)",
+      "sourceUrl": "https://karraraliraqii.blogspot.com/2025/05/2025_22.html",
+      "instruction": "Examination in English for Intermediate Schools. Time: 3 Hours. First Trial. Note: Answer all the questions."
+    },
+    {
+      "id": "social-middle3-final-2025",
+      "grade": "middle3",
+      "subject": "الاجتماعيات",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الاجتماعيات الوزارية نهاية السنة — الثالث المتوسط 2025",
+      "source": "وزارة التربية — اللجنة الدائمة للامتحانات العامة (الدور الأول 2024/2025)",
+      "sourceUrl": "https://iraqedu.net/اسئلة-اجتماعيات-دور-اول-ثالث-متوسط-2025/",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط، ولكل سؤال (20) درجة. الوقت: ثلاث ساعات."
+    },
+    {
+      "id": "bio-middle3-final-2025",
+      "grade": "middle3",
+      "subject": "الأحياء",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الأحياء الوزارية نهاية السنة — الثالث المتوسط 2025 (الإنسان وصحته)",
+      "source": "وزارة التربية — اللجنة الدائمة للامتحانات العامة (الدور الأول 2024/2025)",
+      "sourceUrl": "https://iraqedu.net/اسئلة-احياء-دور-اول-ثالث-متوسط-2025/",
+      "instruction": "المادة: الإنسان وصحته. ملاحظة: أجب عن خمسة أسئلة فقط، ولكل سؤال 20 درجة. الوقت: ثلاث ساعات."
+    },
+    {
+      "id": "chem-middle3-final-2025",
+      "grade": "middle3",
+      "subject": "الكيمياء",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الكيمياء الوزارية نهاية السنة — الثالث المتوسط 2025",
+      "source": "وزارة التربية — اللجنة الدائمة للامتحانات العامة (الدور الأول 2024/2025)",
+      "sourceUrl": "https://iraqedu.net/اسئلة-كيمياء-دور-اول-ثالث-متوسط-2025/",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط، ولكل سؤال (20) درجة. الوقت: ثلاث ساعات."
+    },
+    {
+      "id": "physics-middle3-final-2025",
+      "grade": "middle3",
+      "subject": "الفيزياء",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الفيزياء الوزارية نهاية السنة — الثالث المتوسط 2025",
+      "source": "وزارة التربية — اللجنة الدائمة للامتحانات العامة (الدور الأول 2024/2025) — موقع أسئلتنا",
+      "sourceUrl": "https://aselatna.com/2026/06/2025_01344431275.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط، ولكل سؤال (20) درجة. الوقت: ثلاث ساعات."
     }
   ],
   "questions": [
@@ -4672,6 +4837,2318 @@
         },
         {
           "statement": "س6/ب) تقطع سيارة مسافة مقدارها 450km من بغداد إلى البصرة بزمن قدره 5h وتقطع الطائرة المسافة نفسها بزمن قدره 1h: جد معدل انطلاق كلٍّ من السيارة والطائرة بوحدات m/s؟"
+        }
+      ]
+    },
+    {
+      "id": "math-middle2-final-2025-q1",
+      "paperId": "math-middle2-final-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "أ) معين محيطه 36 فما طول ضلعه؟"
+        },
+        {
+          "statement": "ب) حلّل المقدار باستعمال الفرق بين مربعين:",
+          "points": [
+            {
+              "text": "81a² − b²"
+            },
+            {
+              "text": "h² − 16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-middle2-final-2025-q2",
+      "paperId": "math-middle2-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "أ) شبه منحرف طول القاعدتين المتوازيتين العليا والسفلى 7cm, 9cm وارتفاعه 3cm فما مساحته؟"
+        },
+        {
+          "statement": "ب) حلّل المقدار باستخدام العامل المشترك الأكبر:",
+          "points": [
+            {
+              "text": "√3 h² − 3h"
+            },
+            {
+              "text": "28Z² − 7Z + 7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-middle2-final-2025-q3",
+      "paperId": "math-middle2-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "أ) حلّ معادلة المطلق |x − 22| = 8"
+        },
+        {
+          "statement": "ب) حدّد فيما إذا كان المثلث بالأضلاع المعطاة هو قائم الزاوية: 4, 7, 5"
+        }
+      ]
+    },
+    {
+      "id": "math-middle2-final-2025-q4",
+      "paperId": "math-middle2-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "أ) إذا كانت مجموعة المدخلات {3,5,6,7} والمخرجات {√3 ، √5 ، √6 ، √7} حدّد فيما إذا كانت العلاقة التالية دالة أم لا؟ مع ذكر السبب: {(3,√3) ، (5, √5) ، (6, √6) ، (7, √7)}"
+        },
+        {
+          "statement": "ب) حلّ معادلة الجذر التربيعي: n² − 3 = 13"
+        }
+      ]
+    },
+    {
+      "id": "math-middle2-final-2025-q5",
+      "paperId": "math-middle2-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "أ) حلّ معادلة ((خاصية الضرب الصفري)): 3t − t² = 0"
+        },
+        {
+          "statement": "ب) أوجد ناتج الضرب: (4x+1)(3x−2)"
+        }
+      ]
+    },
+    {
+      "id": "math-middle2-final-2025-q6",
+      "paperId": "math-middle2-final-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "أ) مستودع كروي الشكل للوقود مساحته السطحية 576π أوجد حجمه؟"
+        },
+        {
+          "statement": "ب) أوجد ناتج القسمة: (84x⁶y⁵ + 12x⁵y⁵) ÷ 4x⁵y⁵"
+        }
+      ]
+    },
+    {
+      "id": "arabic-middle2-final-2025-q1",
+      "paperId": "arabic-middle2-final-2025",
+      "order": 1,
+      "statement": "الإنشاء: الإجابة عن أحد الموضوعين:",
+      "marks": 30,
+      "points": [
+        {
+          "text": "1- عبّر بقطعة نثرية مستعيناً بالمقولة الآتية: (الأخ الصالح خيرٌ من نفسك، لأن النفس قد تأمر بالسوء، والأخ الصالح لا يأمر إلا بالخير)"
+        },
+        {
+          "text": "2- قال الشاعر: لا دينَ في الدنيا ولا وطنٌ فالعلمُ كالنورِ لم تحضرْ به ثُرَبُ"
+        }
+      ]
+    },
+    {
+      "id": "arabic-middle2-final-2025-q2",
+      "paperId": "arabic-middle2-final-2025",
+      "order": 2,
+      "statement": "القواعد:",
+      "marks": 35,
+      "branches": [
+        {
+          "statement": "س1/أ) بيّن إعراب ما تحته خطّ (6):",
+          "points": [
+            {
+              "text": "1- كان ذا الحقِّ أَسَدٌ"
+            },
+            {
+              "text": "2- وجمعُ الشمسِ والقمرِ"
+            }
+          ]
+        },
+        {
+          "statement": "س1/ب) عيّن المفاعيل في الجمل الآتية (4):",
+          "points": [
+            {
+              "text": "1- منحَ اللهُ الإنسانَ الحريةَ"
+            },
+            {
+              "text": "2- تدور الأرضُ حول الشمسِ"
+            }
+          ]
+        },
+        {
+          "statement": "س1/ج) اقرأ ثم أجب (5): يُمنحُ المتفوقُ جائزةً",
+          "points": [
+            {
+              "text": "1- ما أسباب حذف الفاعل؟"
+            },
+            {
+              "text": "2- ما إعراب كلمتي (المتفوق جائزة)؟"
+            },
+            {
+              "text": "3- ما إعراب الفعل في الجملة؟"
+            },
+            {
+              "text": "4- ماذا يسمّى الاسم الذي حلّ محلّ الفاعل؟"
+            }
+          ]
+        },
+        {
+          "statement": "س2/أ) تأمّل الجمل ثم أجب (6):",
+          "points": [
+            {
+              "text": "1- علامة إعراب المثنى فرعية أم أصلية"
+            },
+            {
+              "text": "2- ما هي الأسماء التي تلحق بجمع المذكّر السالم عدد اثنان فقط"
+            },
+            {
+              "text": "3- متى يُبنى الفعل المضارع على السكون"
+            }
+          ]
+        },
+        {
+          "statement": "س2/ب) استخرج الاستفهام وبيّن معاني الأسماء مع ترك واحدة (4):",
+          "points": [
+            {
+              "text": "1- ماذا يعدُّ الحقُّ؟"
+            },
+            {
+              "text": "2- كم طالباً في الصفِّ؟"
+            },
+            {
+              "text": "3- أليست الصلاةُ واجبةً"
+            }
+          ]
+        },
+        {
+          "statement": "س3/أ) ما الفرق بين ما تحته خطّ في كلّا الجملتين (4):",
+          "points": [
+            {
+              "text": "1- أكرمتُ كِلا الضيفينِ / أكرمتُ الضيفينِ كِلَيهما"
+            },
+            {
+              "text": "2- للرجلِ بيتان اثنانِ / هاتان الوردتان جميلتانِ"
+            }
+          ]
+        },
+        {
+          "statement": "س3/ب) بيّن سبب جمع الأسماء جمع مؤنث سالم (الإجابة عن ستّ فقط) (6):",
+          "points": [
+            {
+              "text": "1- تلفونات"
+            },
+            {
+              "text": "2- شامخات"
+            },
+            {
+              "text": "3- خديجات"
+            },
+            {
+              "text": "4- صمّامات"
+            },
+            {
+              "text": "5- حمزات"
+            },
+            {
+              "text": "6- خطوات"
+            },
+            {
+              "text": "7- أولات"
+            },
+            {
+              "text": "8- العراقيات"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arabic-middle2-final-2025-q3",
+      "paperId": "arabic-middle2-final-2025",
+      "order": 3,
+      "statement": "الإملاء:",
+      "marks": 15,
+      "branches": [
+        {
+          "statement": "س1/ استخرج الهمزة المتطرّفة (7):",
+          "points": [
+            {
+              "text": "1- ليس التباطؤُ في الوعد من صفات الأوفياء"
+            },
+            {
+              "text": "2- تبدأ الأزهار تتفتح في بدء الربيع"
+            },
+            {
+              "text": "3- تجنّب الفحشاء"
+            },
+            {
+              "text": "4- والسماءَ رفعَها ووضعَ الميزانَ"
+            }
+          ]
+        },
+        {
+          "statement": "س2/ اكتب الكلمات التي تحتها خطّ بخطٍّ قياسي مع ترك واحدة (8):",
+          "points": [
+            {
+              "text": "1- (فلما رءا قميصه)"
+            },
+            {
+              "text": "2- (واقيمو الصلوة وعاتوا الزكوة)"
+            },
+            {
+              "text": "3- (بسم الله الرحمن الرحيم)"
+            },
+            {
+              "text": "4- (الحمد لله رب العلمين)"
+            },
+            {
+              "text": "5- (وقال يأسفي على يوسف)"
+            },
+            {
+              "text": "6- (اصحب المشئمة)"
+            },
+            {
+              "text": "7- (وما هذه الحيوة)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english-middle2-final-2025-q1",
+      "paperId": "english-middle2-final-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "Q1-A (10M)",
+          "body": "Peter was eight years old, and he went to a school near his house. He always went to school by bus and came home on foot, and he usually got back on time, but last Friday he came home from school late. His mother was in the kitchen, and she saw him and said to him, 'Why are you late today, Peter?' My teacher was angry with me and sent me to the headmaster because I put glue on my friend's chair.",
+          "points": [
+            {
+              "text": "1. Why was the teacher angry with Peter?"
+            },
+            {
+              "text": "2. Where was Peter's school?"
+            },
+            {
+              "text": "3. Peter always comes home late. (True/False)"
+            },
+            {
+              "text": "4. How did he go to school?"
+            },
+            {
+              "text": "5. How old is Peter?"
+            },
+            {
+              "text": "6. Where was Peter's mother?"
+            }
+          ]
+        },
+        {
+          "statement": "Q1-B (10M)",
+          "points": [
+            {
+              "text": "1. A landline sends and receives signals through radio waves. (True/False)"
+            },
+            {
+              "text": "2. The snow leopard is hunted for its ......... (Complete)"
+            },
+            {
+              "text": "3. Why does Mr. James like the programme 'A Taste of the Sea'?"
+            },
+            {
+              "text": "4. Name two activities people can enjoy in clean rivers?"
+            },
+            {
+              "text": "5. The athlete who comes second wins a bronze medal. (True/False)"
+            },
+            {
+              "text": "6. What things are very good for our health?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english-middle2-final-2025-q2",
+      "paperId": "english-middle2-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "Q2-A Do as required (5) (5M)",
+          "points": [
+            {
+              "text": "1. Define a pilot. (Use: 'flies a plane and takes people to different countries')"
+            },
+            {
+              "text": "2. I was tired, so I walked home slowly. (Name the parts of speech of the underlined word)"
+            },
+            {
+              "text": "3. She can read English. (Change into passive)"
+            },
+            {
+              "text": "4. She (not finish) her exams yet. (Present perfect simple)"
+            },
+            {
+              "text": "5. We (watch) a film tonight with my family. (Future: 'going to')"
+            },
+            {
+              "text": "6. I have a stomach ache. (Use should or shouldn't to give advice. 'eat too many sweets')"
+            }
+          ]
+        },
+        {
+          "statement": "Q2-B Choose (5 only) (5M)",
+          "points": [
+            {
+              "text": "1. I'm very good at (painting/paint)."
+            },
+            {
+              "text": "2. He plays football. Football (was played/is played)."
+            },
+            {
+              "text": "3. (Why don't/Let's) you go to the dentist?"
+            },
+            {
+              "text": "4. Don't eat (too many/too much) chocolate bars. You'll feel ill."
+            },
+            {
+              "text": "5. I'll (pay/paying) the bill for you."
+            },
+            {
+              "text": "6. Are you going (travel/to travel) to England next week?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english-middle2-final-2025-q3",
+      "paperId": "english-middle2-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "Q3-A Alphabetical (5M)",
+          "points": [
+            {
+              "text": "(jokes puzzles poetry juice sport)"
+            }
+          ]
+        },
+        {
+          "statement": "Q3-B Complete from box (5 only) (5M)",
+          "points": [
+            {
+              "text": "(article upset wetlands pigeons desert repair)"
+            },
+            {
+              "text": "1. ......... can fly from Cairo to Damascus."
+            },
+            {
+              "text": "2. My car is not working, so I will ask the mechanic to ......... it."
+            },
+            {
+              "text": "3. Noora has written an ............ for the school magazine."
+            },
+            {
+              "text": "4. Arguing with my sister makes me feel ........."
+            },
+            {
+              "text": "5. I think golden toads live in the ........."
+            },
+            {
+              "text": "6. A ......... is an area of land where nothing grows."
+            }
+          ]
+        },
+        {
+          "statement": "Q3-C Missing words (Answer 2 only) (5M)",
+          "points": [
+            {
+              "text": "1. C__st, Coast ; Tr__k, ........."
+            },
+            {
+              "text": "2. Agree X disagree ; Male, ........."
+            },
+            {
+              "text": "3. wash, washed ; send, ........."
+            },
+            {
+              "text": "4. Famous = well-known ; frightened = ........."
+            },
+            {
+              "text": "5. study, studying ; live, ........."
+            },
+            {
+              "text": "6. N. = Noun ; Adv. = ........."
+            }
+          ]
+        },
+        {
+          "statement": "Q3-D Punctuation (5M)",
+          "points": [
+            {
+              "text": "geography isnt my favourite school subject. i prefer physics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english-middle2-final-2025-q4",
+      "paperId": "english-middle2-final-2025",
+      "order": 4,
+      "statement": "Q4 Story (10M)",
+      "points": [
+        {
+          "text": "1. The boys decided to have a video call every week. (True/False)"
+        },
+        {
+          "text": "2. Why doesn't Jad get off the ski lift?"
+        },
+        {
+          "text": "3. Why can't the friends take a bus tour in Venice?"
+        },
+        {
+          "text": "4. The boys are disappointed about losing the match. (True/False)"
+        },
+        {
+          "text": "5. Why were Johnny and Aziz afraid of a sheep?"
+        },
+        {
+          "text": "6. Why is the DUCK tour special?"
+        }
+      ]
+    },
+    {
+      "id": "english-middle2-final-2025-q5",
+      "paperId": "english-middle2-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "Q5-A Writing (10M): Write a short paragraph about your own career."
+        },
+        {
+          "statement": "Q5-B Writing (10M): Write a short article about your most embarrassing moment."
+        }
+      ]
+    },
+    {
+      "id": "social-middle2-final-2025-q1",
+      "paperId": "social-middle2-final-2025",
+      "order": 1,
+      "statement": "س1/ عرّف ما يأتي (خمسة فقط):",
+      "points": [
+        {
+          "text": "1. المياه الجوفية"
+        },
+        {
+          "text": "2. الصناعة التحويلية"
+        },
+        {
+          "text": "3. الادريسي"
+        },
+        {
+          "text": "4. المدى الحراري"
+        },
+        {
+          "text": "5. التجارة الخارجية"
+        },
+        {
+          "text": "6. الاسراء والمعراج"
+        }
+      ]
+    },
+    {
+      "id": "social-middle2-final-2025-q2",
+      "paperId": "social-middle2-final-2025",
+      "order": 2,
+      "statement": "س2/ علل ما يأتي (خمسة فقط):",
+      "points": [
+        {
+          "text": "1. تعد الثروة السمكية من اهم الموارد البشرية؟"
+        },
+        {
+          "text": "2. زيادة عدد سكان العالم العربي؟"
+        },
+        {
+          "text": "3. لقد كان المجتمع العربي قبل الاسلام مجتمعاً ذكورياً؟"
+        },
+        {
+          "text": "4. سمي اهل يثرب بالانصار؟"
+        },
+        {
+          "text": "5. اختار الرسول (ص) الحبشة في هجرة المسلمين؟"
+        },
+        {
+          "text": "6. سميت حجة الرسول (ص) في السنة العاشرة للهجرة بحجة الوداع؟"
+        }
+      ]
+    },
+    {
+      "id": "social-middle2-final-2025-q3",
+      "paperId": "social-middle2-final-2025",
+      "order": 3,
+      "statement": "س3/املأ الفراغات الآتية بما يناسبها (خمسة فقط):",
+      "points": [
+        {
+          "text": "1. اهم نباتات اقليم البحر المتوسط هي اشجار ................"
+        },
+        {
+          "text": "2. يقع العالم العربي في القسم الجنوبي من ................"
+        },
+        {
+          "text": "3. تزوج الرسول (ص) في سن ................"
+        },
+        {
+          "text": "4. اقدم من حكم مكة هم قبيلة ................"
+        },
+        {
+          "text": "5. كان عدد المسلمين في غزوة احد ................"
+        },
+        {
+          "text": "6. ولد الرسول (ص) بمكة سنة ............ عام الفيل"
+        }
+      ]
+    },
+    {
+      "id": "social-middle2-final-2025-q4",
+      "paperId": "social-middle2-final-2025",
+      "order": 4,
+      "statement": "س4/ ضع كلمة (صح) امام العبارة الصحيحة وكلمة (خطأ) امام العبارة الخاطئة (خمسة فقط):",
+      "points": [
+        {
+          "text": "1. تتميز تضاريس العالم العربي بكونها طبيعية لا تمنع او تعرقل الاتصال بين اجزائه؟"
+        },
+        {
+          "text": "2. تعد المناطق الجبلية اكثر الاماكن للتركز السكاني؟"
+        },
+        {
+          "text": "3. استمرت الدعوة العلنية (جهراً) للاسلام عشر سنوات؟"
+        },
+        {
+          "text": "4. هاشم بن عبد مناف جد الرسول (ص) هو اول من سن رحلة الشتاء والصيف؟"
+        },
+        {
+          "text": "5. الصناعة الاستخراجية هي عملية تحويل المواد الخام الى مواد صناعية جديدة؟"
+        },
+        {
+          "text": "6. نزل الوحي على سيدنا محمد (ص) وهو يتعبد في غار حراء؟"
+        }
+      ]
+    },
+    {
+      "id": "social-middle2-final-2025-q5",
+      "paperId": "social-middle2-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "س5/أ) ينقسم اصل سكان العالم العربي الى مجموعتين اذكرهما بالتفصيل؟"
+        },
+        {
+          "statement": "س5/ب) تقسّم الكثافة السكانية في العالم العربي الى ثلاث مجموعات عدّدهما مع الشرح؟"
+        }
+      ]
+    },
+    {
+      "id": "social-middle2-final-2025-q6",
+      "paperId": "social-middle2-final-2025",
+      "order": 6,
+      "statement": "س6/ اجب عن احد الفرعين:",
+      "branches": [
+        {
+          "statement": "أ) عدد اهم الوظائف في مكة مع توضيح معنى وظيفة اللواء؟"
+        },
+        {
+          "statement": "ب) تضمن صلح الحديبية عدة بنود عدّدها؟"
+        }
+      ]
+    },
+    {
+      "id": "chem-middle2-final-2025-q1",
+      "paperId": "chem-middle2-final-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "س1/أ) عرّف ثلاثاً مما يأتي:",
+          "points": [
+            {
+              "text": "1- قوى فاندر فالز"
+            },
+            {
+              "text": "2- البروتونات"
+            },
+            {
+              "text": "3- الحوامض"
+            },
+            {
+              "text": "4- المخلوط"
+            },
+            {
+              "text": "5- عدد التأكسد"
+            }
+          ]
+        },
+        {
+          "statement": "س1/ب) وضح بالرسم الترابط التساهمي بين ذرتي فلور (العدد الذري للفلور = 9)"
+        }
+      ]
+    },
+    {
+      "id": "chem-middle2-final-2025-q2",
+      "paperId": "chem-middle2-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "س2/أ) قارن بين المركبات الايونية و المركبات التساهمية من حيث الخواص؟"
+        },
+        {
+          "statement": "س2/ب) للمحاليل انواع عددها فقط؟"
+        }
+      ]
+    },
+    {
+      "id": "chem-middle2-final-2025-q3",
+      "paperId": "chem-middle2-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "س3/أ) املأ الفراغات بما يناسبها:",
+          "points": [
+            {
+              "text": "1- الكترونات ............ هي المسؤولة عن تكوين الروابط"
+            },
+            {
+              "text": "2- انواع المخاليط المتجانسة هي ............ و ............"
+            },
+            {
+              "text": "3- يعد ............ مذيباً عاماً لقدرته على اذابة العديد من المواد"
+            },
+            {
+              "text": "4- الحامض المستعمل في بطارية السيارات هو ............"
+            }
+          ]
+        },
+        {
+          "statement": "س3/ب) يتحد الكبريت مع برادة الحديد بالحرارة فينتج عن ذلك كبريتيد الحديد عبّر عن ذلك بمعادلة كيميائية موزونه؟"
+        }
+      ]
+    },
+    {
+      "id": "chem-middle2-final-2025-q4",
+      "paperId": "chem-middle2-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "س4/أ) هل الصيغ الآتية خاطئة او صحيحة وضح ذلك:",
+          "points": [
+            {
+              "text": "1_ NaCl"
+            },
+            {
+              "text": "2_ BaoH"
+            }
+          ]
+        },
+        {
+          "statement": "س4/ب) اكتب الصيغ الكيميائية للقواعد الآتية:",
+          "points": [
+            {
+              "text": "1_ هيدروكسيد الالمنيوم"
+            },
+            {
+              "text": "2_ هيدروكسيد الليثيوم"
+            },
+            {
+              "text": "3_ هيدروكسيد الحديد الثلاثي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-middle2-final-2025-q5",
+      "paperId": "chem-middle2-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "س5/أ) اعط مثال لكل نوع من انواع المحاليل التالية:",
+          "points": [
+            {
+              "text": "1_ صلب – صلب"
+            },
+            {
+              "text": "2_ صلب – غاز"
+            },
+            {
+              "text": "3_ غاز – غاز"
+            },
+            {
+              "text": "4_ سائل – صلب"
+            },
+            {
+              "text": "5_ سائل – سائل"
+            }
+          ]
+        },
+        {
+          "statement": "س5/ب) علل ما يأتي:",
+          "points": [
+            {
+              "text": "1- عند اذابة السكر في الماء فأن جزيئاته تنفصل عن البلورة وتختلط بجزيئات الماء"
+            },
+            {
+              "text": "2- تكون الذرة متعادلة الشحنة كهربائيا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-middle2-final-2025-q6",
+      "paperId": "chem-middle2-final-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "س6/أ) عدد انواع القواعد مع ذكر مثال لواحد فقط؟"
+        },
+        {
+          "statement": "س6/ب) ماذا تعني الارقام المبينة في المركب 5H₃PO₄؟"
+        }
+      ]
+    },
+    {
+      "id": "physics-middle2-final-2025-q1",
+      "paperId": "physics-middle2-final-2025",
+      "order": 1,
+      "statement": "س1/ عرّف ما يأتي:",
+      "points": [
+        {
+          "text": "1. القياس"
+        },
+        {
+          "text": "2. العدسة"
+        },
+        {
+          "text": "3. الزاوية الحرجة"
+        },
+        {
+          "text": "4. الضوء"
+        },
+        {
+          "text": "5. الموجة"
+        },
+        {
+          "text": "6. البكرة"
+        }
+      ]
+    },
+    {
+      "id": "physics-middle2-final-2025-q2",
+      "paperId": "physics-middle2-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "س2/ منحدر طوله 20m وارتفاعه 2m ما الفائدة الميكانيكية للمنحدر؟"
+        },
+        {
+          "statement": "س2/ب) للقياس ثلاث عناصر عددها؟"
+        }
+      ]
+    },
+    {
+      "id": "physics-middle2-final-2025-q3",
+      "paperId": "physics-middle2-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "س3/أ) مثّل الازاحات التالية بالرسم: X₁=300m جنوبا و X₂=500 باتجاه الشمال"
+        },
+        {
+          "statement": "س3/ب) عدد تطبيقات ظاهرة انكسار الضوء"
+        }
+      ]
+    },
+    {
+      "id": "physics-middle2-final-2025-q4",
+      "paperId": "physics-middle2-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "س4/أ) احسب مقدار انطلاق الصوت عند درجة حرارة 30°C"
+        },
+        {
+          "statement": "س4/ب) بماذا نقصد بالقصور الذاتي؟ وعلى ماذا يعتمد؟"
+        }
+      ]
+    },
+    {
+      "id": "physics-middle2-final-2025-q5",
+      "paperId": "physics-middle2-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "س5/أ) يقوم رجل بنقل صندوق كتلته 20kg من اسفل سلم ارتفاعه 2.5m الى نهايته احسب الطاقة الكامنة للصندوق؟"
+        },
+        {
+          "statement": "س5/ب) بماذا يحدث:",
+          "points": [
+            {
+              "text": "1. الطاقة الكامنة اذا قل ارتفاع الجسم الى النصف"
+            },
+            {
+              "text": "2. الطاقة الحركية اذا تضاعف مقدار الكتلة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-middle2-final-2025-q6",
+      "paperId": "physics-middle2-final-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "س6/أ) ما القوة اللازمة لتحريك صندوق كتلته (50kg) بتعجيل خطي مقداره (2m/s²)؟"
+        },
+        {
+          "statement": "س6/ب) أي الحالات التالية تنجز شغلاً؟ وايهما لا تنجز شغلاً:",
+          "points": [
+            {
+              "text": "1. طرق مسمار بمطرقة لادخاله في قطعة خشب"
+            },
+            {
+              "text": "2. طفل يدفع خزانة مدة عشرة دقائق من دون ان يحركها"
+            },
+            {
+              "text": "3. حجر يسقط باتجاه الارض"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "islamic-middle2-final-2025-q1",
+      "paperId": "islamic-middle2-final-2025",
+      "order": 1,
+      "statement": "القرآن الكريم — س1/ أحكام التلاوة (10 درجات):",
+      "marks": 10,
+      "points": [
+        {
+          "text": "عرف المد العارض للسكون، وما حروف المد؟ مع ذكر مثال لكل حرف."
+        }
+      ]
+    },
+    {
+      "id": "islamic-middle2-final-2025-q2",
+      "paperId": "islamic-middle2-final-2025",
+      "order": 2,
+      "statement": "القرآن الكريم — س2/ الحفظ (20 درجة): أجب عن أحد الفرعين:",
+      "marks": 20,
+      "branches": [
+        {
+          "statement": "أ) اكتب ما تحفظ من سورة النبأ من قوله تعالى: (عمّ يتساءلون...... إلى قوله تعالى:.... وجنات ألفافا)."
+        },
+        {
+          "statement": "ب) اكتب ما تحفظ من سورة الجمعة من قوله تعالى: (يا أيها الذين آمنوا...... إلى قوله تعالى:.... والله خير الرازقين)."
+        }
+      ]
+    },
+    {
+      "id": "islamic-middle2-final-2025-q3",
+      "paperId": "islamic-middle2-final-2025",
+      "order": 3,
+      "statement": "القرآن الكريم — س3/ الفهم والتفسير (10 درجات). (لكل فرع خمس درجات):",
+      "marks": 10,
+      "branches": [
+        {
+          "statement": "أ) قال تعالى في سورة المزمل: (إنّا سنُلقي عليكَ قولاً ثقيلاً). ماذا يقصد بالقول الثقيل؟ وما تأثير العبادة في جوف الليل.",
+          "marks": 5
+        },
+        {
+          "statement": "ب) اعط معاني الكلمات لخمس فقط:",
+          "marks": 5,
+          "points": [
+            {
+              "text": "1- تفلحون"
+            },
+            {
+              "text": "2- عمّ"
+            },
+            {
+              "text": "3- الثرثارون"
+            },
+            {
+              "text": "4- ليوشكن"
+            },
+            {
+              "text": "5- بنانه"
+            },
+            {
+              "text": "6- وجنات ألفافا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "islamic-middle2-final-2025-q4",
+      "paperId": "islamic-middle2-final-2025",
+      "order": 4,
+      "statement": "التربية الإسلامية — س4/ أجب عن أحد الفرعين (10 درجات):",
+      "marks": 10,
+      "branches": [
+        {
+          "statement": "1- اكتب الحديث النبوي الشريف (في الأخلاق)."
+        },
+        {
+          "statement": "2- اكتب الحديث النبوي الشريف (في علامات المنافق)."
+        }
+      ]
+    },
+    {
+      "id": "islamic-middle2-final-2025-q5",
+      "paperId": "islamic-middle2-final-2025",
+      "order": 5,
+      "statement": "التربية الإسلامية — س5/ أجب عما يأتي: (لكل فرع 10 درجات):",
+      "branches": [
+        {
+          "statement": "أ) ما مبطلات الصلاة؟ عدد خمس فقط."
+        },
+        {
+          "statement": "ب) ما الدروس والعبر التي تستنتجها من فتح مكة؟"
+        }
+      ]
+    },
+    {
+      "id": "islamic-middle2-final-2025-q6",
+      "paperId": "islamic-middle2-final-2025",
+      "order": 6,
+      "statement": "التربية الإسلامية — س6/ أجب عن فرعين فقط (لكل فرع 10 درجات):",
+      "branches": [
+        {
+          "statement": "أ) للإسراف والتبذير أسباب. عدد خمس فقط."
+        },
+        {
+          "statement": "ب) عرف السجود، وما أنواعه؟ مع الشرح."
+        },
+        {
+          "statement": "ت) ما معجزات سيدنا عيسى (ﷺ)."
+        }
+      ]
+    },
+    {
+      "id": "math-middle3-final-2025-q1",
+      "paperId": "math-middle3-final-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "أ) جد ناتج الضرب لأبسط صورة: (√5 h − 4)(h − 6)"
+        },
+        {
+          "statement": "ب) بسّط الجملة العددية باستعمال ترتيب العمليات على الأعداد الحقيقية: (6√50)/(3∛8−8) ÷ (2√14/√7)"
+        }
+      ]
+    },
+    {
+      "id": "math-middle3-final-2025-q2",
+      "paperId": "math-middle3-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "أ) ورقة أسئلة تحتوي على (10) أسئلة، والمطلوب الإجابة على (8) أسئلة، بكم طريقة يمكن اختيار الأسئلة؟"
+        },
+        {
+          "statement": "ب) حلّل (اثنين) مما يأتي:",
+          "points": [
+            {
+              "text": "1) 35 + 3y − 2y²"
+            },
+            {
+              "text": "2) 2x² − y²"
+            },
+            {
+              "text": "3) 4x³ − 1/2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-middle3-final-2025-q3",
+      "paperId": "math-middle3-final-2025",
+      "order": 3,
+      "statement": "أجب عن فرعين فقط:",
+      "branches": [
+        {
+          "statement": "أ) جد مجموعة حل النظام في R بطريقة التعويض:",
+          "points": [
+            {
+              "text": "(1) x + 2y = 1"
+            },
+            {
+              "text": "(2) x − y = 4"
+            }
+          ]
+        },
+        {
+          "statement": "ب) جد قيمة (a) التي تجعل ميل المستقيم المار بالنقطتين (a,−5) و (6,1) يساوي (1/2)"
+        },
+        {
+          "statement": "ج) في الشكل المجاور برهن أن: MK ∥ NJ"
+        }
+      ]
+    },
+    {
+      "id": "math-middle3-final-2025-q4",
+      "paperId": "math-middle3-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "أ) اكتب الحد الثالث والعشرون من المتتابعة الحسابية: {3, −1, −5, −9, ...}"
+        },
+        {
+          "statement": "ب) جد مجموعة حل المعادلة 2y² − 3 = −5y باستعمال القانون العام"
+        }
+      ]
+    },
+    {
+      "id": "math-middle3-final-2025-q5",
+      "paperId": "math-middle3-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "أ) مستطيل يزيد طوله على عرضه بمقدار (2cm)، فما طول المستطيل وعرضه إذا كانت مساحته (120cm²)؟"
+        },
+        {
+          "statement": "ب) اختر الإجابة الصحيحة (لاثنين) مما يأتي:",
+          "points": [
+            {
+              "text": "1) ليكن f: A→B و A={2,3,4,5} و B={4,6,8} وأن f={(2,4),(3,6),(4,8),(5,8)} فإن f يمثل تطبيقاً شاملاً لأن: a) المدى ≠ المجال المقابل b) f تطبيق غير متباين c) المدى هو مجموعة A d) المدى = المجال المقابل"
+            },
+            {
+              "text": "2) مجموعة حل المتباينة −4 < y−1 < 3 هي: a) S={y: −4≤y<3} b) S={y: −3≤y<4} c) S={y: −5≤y<4} d) S={y: −5≤y<2}"
+            },
+            {
+              "text": "3) قيمة المقدار ∛64 هي: a) 4 b) 5 c) 1 d) ليس أيّاً منها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-middle3-final-2025-q6",
+      "paperId": "math-middle3-final-2025",
+      "order": 6,
+      "statement": "أجب عن فرعين فقط:",
+      "branches": [
+        {
+          "statement": "أ) في المثلث ABC القائم الزاوية في B، إذا كان sinA=1/2 فإن:",
+          "points": [
+            {
+              "text": "1) cosA"
+            },
+            {
+              "text": "2) tanC (ابحث)"
+            }
+          ]
+        },
+        {
+          "statement": "ب) جد الحجم والمساحة الكلية لهرم قاعدته مربعة الشكل طول ضلعها (6cm) وارتفاعه الجانبي (8cm)"
+        },
+        {
+          "statement": "ج) رُمي حجري النرد مرة واحدة، ما احتمال ظهور عدد يقبل القسمة على (3) على الحجر الأول، وعدد يقبل القسمة على (5) على الحجر الثاني؟"
+        }
+      ]
+    },
+    {
+      "id": "islamic-middle3-final-2025-q1",
+      "paperId": "islamic-middle3-final-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "س1/أ) أجب عن نقطة واحدة (10 درجات):",
+          "marks": 10,
+          "points": [
+            {
+              "text": "1) اكتب ما تحفظه من سورة (الرحمن) من قوله تعالى: (الرَّحْمَٰنُ ... عَلَّمَ الْقُرْآنَ ... وَبِهَا الْأَنَامُ)، واضبط أواخر ما تكتبه"
+            },
+            {
+              "text": "2) اكتب ما تحفظه من سورة (الفتح) من قوله تعالى: (إِنَّا فَتَحْنَا ... عَلَيْتًا مُحْكَمًا)، واضبط أواخر ما تكتبه"
+            }
+          ]
+        },
+        {
+          "statement": "س1/ب) أعط معاني (خمس) من المفردات الآتية (5 درجات):",
+          "marks": 5,
+          "points": [
+            {
+              "text": "السكينة"
+            },
+            {
+              "text": "لَا تَلْمِزُوا أَنفُسَكُمْ"
+            },
+            {
+              "text": "إِنَّ بَعْضَ الظَّنِّ إِثْمٌ"
+            },
+            {
+              "text": "آية"
+            },
+            {
+              "text": "فما تُغنِ النُّذُرُ"
+            },
+            {
+              "text": "هذا يومُ عسر"
+            },
+            {
+              "text": "من خشية الله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "islamic-middle3-final-2025-q2",
+      "paperId": "islamic-middle3-final-2025",
+      "order": 2,
+      "statement": "س2/ أجب عن فرعين مما يأتي (10 درجات):",
+      "marks": 10,
+      "branches": [
+        {
+          "statement": "أ) اكتب حديثاً نبوياً شريفاً في (آداب الطريق)"
+        },
+        {
+          "statement": "ب) كيف كان رسول الله (ص) يُراجع القرآن الكريم؟"
+        },
+        {
+          "statement": "ج) بماذا أخبر رسول الله (ص) ابنته فاطمة الزهراء البتول (عليها السلام)؟ وما الذي أبكاها؟ ومن ثم أسرّها؟"
+        }
+      ]
+    },
+    {
+      "id": "arabic-middle3-final-2025-q1",
+      "paperId": "arabic-middle3-final-2025",
+      "order": 1,
+      "statement": "قواعد اللغة العربية:",
+      "branches": [
+        {
+          "statement": "س3/أ) 1) زن (ثلاثاً) مما يأتي: قُلْ، اسْتَعْ، لا ترضَ، قاضٍ. (3 درجات)",
+          "points": [
+            {
+              "text": "2) اذكر أبواب (ثلاثة) أفعال من بين القوسين: (جَلَسَ، حَزِنَ، تُرِكَ، هُجِّجَ). (3 درجات)"
+            }
+          ]
+        },
+        {
+          "statement": "س3/ب) (استمتع العراقيون من أجل وطنهم فدافعوا عنه، وضحكوا ليناته فانتصروا وانحر الإرهاب مذعوراً، ورفع العراق لأهله لكل محبّي السلام):",
+          "points": [
+            {
+              "text": "1) ما تحته خطّ أفعال، اذكر مصادر (خمسة) منها. (5 درجات)"
+            },
+            {
+              "text": "2) في العبارة أعلاه مشتقتان هما (مذعوراً) و(محبّي)، بيّن نوعيهما واذكر فعليهما. (4 درجات)"
+            }
+          ]
+        },
+        {
+          "statement": "س4/أ) 1) صُغ من الفعل (سَادَ) صفة مشبهة مرة، واسم تفضيل مرة ثانية، ثم ضع أحدهما في جملة تامة. (4 درجات)"
+        },
+        {
+          "statement": "س4/ب) اكتب الأعداد بالكلمات واضبط قاعدة العدد والمعدود: {في مباراة كرة القدم يتبارى (2 فريق) كل فريق يتألف من (11 لاعب) يتوسطهم (1 حكم) للمباراة مدة المباراة (90 دقيقة) بشوطين وقت كل شوط (45 دقيقة)}. (5 درجات)"
+        },
+        {
+          "statement": "س4/ج) أجب عن (نقطتين) فقط (6 درجات):",
+          "points": [
+            {
+              "text": "1) عيّن اسم التفضيل، وبيّن حالته في قوله تعالى: (وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ مِنَ الْأُولَىٰ)"
+            },
+            {
+              "text": "2) صُغ من الفعل (طرقَ) اسم آلة، ثم ضعه في جملة مفيدة"
+            },
+            {
+              "text": "3) (البِحْرُ بَعيدٌ غَوْرُهُ)، اجعل معمول الصفة المشبهة منصوباً وأعربه"
+            }
+          ]
+        },
+        {
+          "statement": "س5/أ) 1) هات مصدرين مختلفين على وزن (فعيل) مع ذكر السبب. (4 درجات)"
+        },
+        {
+          "statement": "س5/ب) قال تعالى: (إِن تَنصُرُوا اللَّهَ يَنصُرْكُمْ وَيُثَبِّتْ أَقْدَامَكُمْ):",
+          "points": [
+            {
+              "text": "1) استخرج أداة الشرط، وبيّن نوعها، ثم اذكر فعل الشرط وجوابه. (4 درجات)"
+            },
+            {
+              "text": "2) استخرج حرف العطف، وبيّن معناه، ثم بيّن نوع العطف. (3 درجات)"
+            }
+          ]
+        },
+        {
+          "statement": "س5/ج) أجب عن نقطتين فقط:",
+          "points": [
+            {
+              "text": "1) استخرج النعت، وبيّن نوعه في العبارة الآتية: (احترمُ رجلاً باذلاً ماله في عمل الخير)"
+            },
+            {
+              "text": "2) شارك نفسُ الشعراء في المهرجان، اجعل الجملة مؤكدة"
+            },
+            {
+              "text": "3) (لولا الكتابة لضاعت الأفكار)، أعرب ما تحته خط"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arabic-middle3-final-2025-q2",
+      "paperId": "arabic-middle3-final-2025",
+      "order": 2,
+      "statement": "الأدب والنصوص:",
+      "branches": [
+        {
+          "statement": "س6/أ) 1) عرّف (اثنين) مما يأتي: النثر العلمي، حسّان بن ثابت، شمسو. (4 درجات)"
+        },
+        {
+          "statement": "س6/ب) ماذا تُعدّ قصيدة الأرملة المرضعة؟ وما الذي يهدف إليه الشاعر فيها؟ ثم اكتب (أربعة) أبيات منها مضبوطة بالشكل. (6 درجات)"
+        },
+        {
+          "statement": "س7/أ) ما هي سمات الشعر الملحمي؟ (3 درجات)"
+        },
+        {
+          "statement": "س7/ب) ماذا يُعدّ العصر العباسي؟ وما الفنون الشعرية الجديدة التي ظهرت فيه؟ (3 درجات)"
+        },
+        {
+          "statement": "س7/ج) علل (اثنين) مما يأتي (4 درجات):",
+          "points": [
+            {
+              "text": "1) اتّفق الباحثون على أن حملة نابليون على مصر هي الفاصل بين العصور المتأخرة والعصر الحديث"
+            },
+            {
+              "text": "2) تُعدّ قصيدة (رحلة الخير) واحدة من أهم القصائد في الشعر العربي الحديث"
+            },
+            {
+              "text": "3) على الرغم من تقدّم العراقي (سليمان غزالة) في كتابة المسرحية الشعرية إلا أن الريادة بقيت في هذا الفن لـ (أحمد شوقي)"
+            }
+          ]
+        },
+        {
+          "statement": "س8/أ) انسب (ثلاثة) من المؤلفات لأصحابها: (أساطير، جدارية، اللفحات، المتنبي). (3 درجات)"
+        },
+        {
+          "statement": "س8/ب) اختلف الدارسون في نشأة القصة في الأدب العربي، وضّح ذلك. (درجتان)"
+        },
+        {
+          "statement": "س8/ج) لمن قصيدة (إرادة الحياة)؟ وعن تتحدث؟ ثم اكتب ثلاثة أبيات منها مضبوطة بالشكل. (5 درجات)"
+        }
+      ]
+    },
+    {
+      "id": "arabic-middle3-final-2025-q3",
+      "paperId": "arabic-middle3-final-2025",
+      "order": 3,
+      "statement": "الإملاء والإنشاء:",
+      "branches": [
+        {
+          "statement": "س9/أولاً الإملاء: بيّن نوع الهمزة لخمس من الكلمات الآتية (5 درجات):",
+          "points": [
+            {
+              "text": "(العراق، أسعد، أرى، امرؤ، اعتمد، اللتان)"
+            }
+          ]
+        },
+        {
+          "statement": "س9/ثانياً الإنشاء: اكتب في أحد الموضوعين:",
+          "points": [
+            {
+              "text": "1) قال الشاعر: يا عذُ الشمس لكنّي لن أساوم، وإلى آخر نبضٍ من عروقي سأقاوم، هذه صرخة عزّة فليسمعها كل الأحرار في العالم"
+            },
+            {
+              "text": "2) إذا كان الحقُّ يغضب صاحبي فلا خير في صاحبيته"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english-middle3-final-2025-q1",
+      "paperId": "english-middle3-final-2025",
+      "order": 1,
+      "statement": "Q1 Reading Comprehension (25 Marks)",
+      "branches": [
+        {
+          "statement": "A) Now answer (5) of the following questions. (10 M.)",
+          "body": "Mary worked in an office in London, and she usually went out to have lunch in a restaurant. She liked foreign food and often looked in the newspapers for the names of new restaurants because she enjoyed trying them and eating new dishes. Sometimes she said, \"I don't like this restaurant. I'm not going to come here again,\" but often she said, \"I like this one. I'm going to have my lunch here often.\" One day she read the name of a new Greek restaurant in the newspaper and decided to go there for lunch. It was very small, but it was clean and nice, and the food was good. However, as Mary was eating, she suddenly found something hard in her mouth. She took it out. It was a button. \"Look here, waiter!\" she said. \"I've found this button in my food.\" \"Thank you, thank you!\" the waiter answered happily. \"I've been looking everywhere for it.\"",
+          "points": [
+            {
+              "text": "1. Where did Mary find the names of the restaurants?"
+            },
+            {
+              "text": "2. What kind of food did she like?"
+            },
+            {
+              "text": "3. Where did she usually have lunch? (a. at home b. in a restaurant)"
+            },
+            {
+              "text": "4. Why did the waiter thank Mary?"
+            },
+            {
+              "text": "5. What did she find in her food? (a. a coin b. a button)"
+            },
+            {
+              "text": "6. Give the passage a suitable title."
+            }
+          ]
+        },
+        {
+          "statement": "B) Describe whether the following sentences are (True) or (False): (Choose 5 only) (5 M.)",
+          "points": [
+            {
+              "text": "1. Mary worked in an office in London."
+            },
+            {
+              "text": "2. One day, she went to an Indian restaurant."
+            },
+            {
+              "text": "3. She enjoyed eating new dishes."
+            },
+            {
+              "text": "4. The waiter in the restaurant was grateful."
+            },
+            {
+              "text": "5. The Greek restaurant was big and dirty."
+            },
+            {
+              "text": "6. She found new restaurants by watching Tv."
+            }
+          ]
+        },
+        {
+          "statement": "C) Answer (Five) of the following questions using the information from your text book: (10 M.)",
+          "points": [
+            {
+              "text": "1. Whose idea was it to hold the Asian Games?"
+            },
+            {
+              "text": "2. What was Salma doing at the start of the story?"
+            },
+            {
+              "text": "3. Why do the brothers want to save the leopards?"
+            },
+            {
+              "text": "4. Ali's parents decided to come back to the farm every summer. (True / False)"
+            },
+            {
+              "text": "5. Can you pray at the Cevahir Mall?"
+            },
+            {
+              "text": "6. Who asked Ibn al-Haitham to regulate the River Nile?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english-middle3-final-2025-q2",
+      "paperId": "english-middle3-final-2025",
+      "order": 2,
+      "statement": "Q2 Grammar and Functions (20 Marks)",
+      "branches": [
+        {
+          "statement": "A) Do as required: (Choose 5 only) (10 M.)",
+          "points": [
+            {
+              "text": "1. If Sally (not / fall), she wouldn't hurt herself. (Correct the form of the verb)"
+            },
+            {
+              "text": "2. The vet released the hedgehog when it got strong. (Rewrite in the passive)"
+            },
+            {
+              "text": "3. I (see) .......... never .......... a crocodile. (Complete the sentence with the past simple or present perfect form of the verbs in brackets)"
+            },
+            {
+              "text": "4. (16 : 15) (Tell the time)."
+            },
+            {
+              "text": "5. (he / ? / Is / science / good / at / and / maths). (Put in the correct order to make a question)"
+            },
+            {
+              "text": "6. Sara was sure the performance was good. (Negative)"
+            }
+          ]
+        },
+        {
+          "statement": "B) Choose the correct choice: (Do 5 only) (10 M.)",
+          "points": [
+            {
+              "text": "1. A mouse is not as (big / bigger) as a rat."
+            },
+            {
+              "text": "2. My mother is afraid of cats. (So am I / Neither am I)."
+            },
+            {
+              "text": "3. Her bag is made from (blue, strong fabric / strong, blue fabric)."
+            },
+            {
+              "text": "4. There are (any cars / lots of plants)."
+            },
+            {
+              "text": "5. The teachers (who / which) teach at this school have been trained to become teachers at university."
+            },
+            {
+              "text": "6. I think safety is (quite / really) important. It's the only thing I look for!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english-middle3-final-2025-q3",
+      "paperId": "english-middle3-final-2025",
+      "order": 3,
+      "statement": "Q3 Vocabulary and Punctuation: (20 Marks)",
+      "branches": [
+        {
+          "statement": "A) Match the words with their definitions: (5 only) (5 M.)",
+          "points": [
+            {
+              "text": "(horror, show, weather, advertisement, optics, profit)"
+            },
+            {
+              "text": "1. to exhibit or display."
+            },
+            {
+              "text": "2. words and pictures to help sell things."
+            },
+            {
+              "text": "3. a scary book, film or play."
+            },
+            {
+              "text": "4. information about sun, rain, and temperature."
+            },
+            {
+              "text": "5. the science of light and how it moves."
+            },
+            {
+              "text": "6. a business's money after expenses."
+            }
+          ]
+        },
+        {
+          "statement": "B) Complete the sentences with the words in the box: (5 M.)",
+          "points": [
+            {
+              "text": "(difficult, Bahraini, airbags, quietly, park)"
+            },
+            {
+              "text": "1. Traditional .......... foods include machboos and muhammar."
+            },
+            {
+              "text": "2. How about going to the ..........?"
+            },
+            {
+              "text": "3. At university, some courses are very .........."
+            },
+            {
+              "text": "4. Cars have .......... so you can be safe in a crash."
+            },
+            {
+              "text": "5. When I speak .........., my teachers says, “Speak up!”"
+            }
+          ]
+        },
+        {
+          "statement": "C) Write the following words under the correct headings: (5 only) (5 M.)",
+          "points": [
+            {
+              "text": "{journey, pharmacist, swimming, vegetables, friendly, desert}"
+            },
+            {
+              "text": "1. Describing people"
+            },
+            {
+              "text": "2. Geography"
+            },
+            {
+              "text": "3. Sports"
+            },
+            {
+              "text": "4. Jobs"
+            },
+            {
+              "text": "5. Agriculture"
+            },
+            {
+              "text": "6. Travel"
+            }
+          ]
+        },
+        {
+          "statement": "D) Punctuation: (5 M.)",
+          "points": [
+            {
+              "text": "Re-write the sentence below using correct capital letters and punctuation marks.: was he happy yes he was"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english-middle3-final-2025-q4",
+      "paperId": "english-middle3-final-2025",
+      "order": 4,
+      "statement": "Q4 Story time and Spelling: (20 Marks)",
+      "branches": [
+        {
+          "statement": "A) Storytime: (10 Marks) Answer or complete the following sentences: (5 only) (10 M.)",
+          "points": [
+            {
+              "text": "1. What two things did Salam take with him?"
+            },
+            {
+              "text": "2. Why was Kareem so happy with the prize?"
+            },
+            {
+              "text": "3. Hamad bought .......... (a. a candle b. feathers)"
+            },
+            {
+              "text": "4. What happened to the students when the term began?"
+            },
+            {
+              "text": "5. The farmer (paid Dalia a good salary / started a new business) when the farm started to turn a profit."
+            },
+            {
+              "text": "6. Karam ran into the road to save his mother. (True / False)"
+            }
+          ]
+        },
+        {
+          "statement": "B) Spelling: (10 Marks) Fill in the blanks with the missing words: (5 only) (10 M)",
+          "points": [
+            {
+              "text": "1. expensive, cheap; uncomfortable, .........."
+            },
+            {
+              "text": "2. is, was; fly, .........."
+            },
+            {
+              "text": "3. fast, fastest; useful, .........."
+            },
+            {
+              "text": "4. bus, by bus; foot, .........."
+            },
+            {
+              "text": "5. he, him; we, .........."
+            },
+            {
+              "text": "6. views, sights; exhausted, .........."
+            },
+            {
+              "text": "7. do not, don't; will not, .........."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english-middle3-final-2025-q5",
+      "paperId": "english-middle3-final-2025",
+      "order": 5,
+      "statement": "Q5 Written Component: (15 Marks) Choose either A or B:",
+      "branches": [
+        {
+          "statement": "A) Write about a simple event that happened to you."
+        },
+        {
+          "statement": "B) Write a fact file on wildlife. Your fact file should include information about: Way of life / Wild life / What has changed in recent years and why?"
+        }
+      ]
+    },
+    {
+      "id": "social-middle3-final-2025-q1",
+      "paperId": "social-middle3-final-2025",
+      "order": 1,
+      "statement": "س1: عرّف (خمساً) مما يأتي:",
+      "points": [
+        {
+          "text": "المنطقة الجبلية"
+        },
+        {
+          "text": "الطقس"
+        },
+        {
+          "text": "المحاصيل الغذائية"
+        },
+        {
+          "text": "التوعية المرورية"
+        },
+        {
+          "text": "مدحت باشا"
+        },
+        {
+          "text": "العداء الأربعة"
+        },
+        {
+          "text": "المواطنة"
+        }
+      ]
+    },
+    {
+      "id": "social-middle3-final-2025-q2",
+      "paperId": "social-middle3-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "س2/أ) ضع كلمة (صح) أمام العبارة الصحيحة وكلمة (خطأ) أمام العبارة الخاطئة لكل من العبارات الآتية:",
+          "points": [
+            {
+              "text": "(1) الأسباب الاقتصادية هي من أهم أسباب الهجرة نظراً لارتفاع نسبة البطالة وقلة فرص العمل"
+            },
+            {
+              "text": "(2) تُطلق تسمية الذهب الأسود على النفط الخام لأنه يُعدّ من أهم الثروات الطبيعية في العالم"
+            },
+            {
+              "text": "(3) يُقصد بالتركيب البيئي للسكان هو تقسيم السكان إلى ذكور وإناث وإيجاد النسبة بينهما"
+            },
+            {
+              "text": "(4) تنتشر زراعة النخيل في العراق في المنطقة الجبلية"
+            },
+            {
+              "text": "(5) احتل السلطان (سليمان القانوني) بغداد عام 1534 بعد انتصاره على الصفويين"
+            }
+          ]
+        },
+        {
+          "statement": "س2/ب) ارسم خريطة العراق موضحاً عليها نهري دجلة والفرات، وثلاثاً من المواقع الآتية:",
+          "points": [
+            {
+              "text": "سهل السندي، شط العرب، مصفى الدورة، سد وبحيرة الموصل، زراعة فسق الحل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-middle3-final-2025-q3",
+      "paperId": "social-middle3-final-2025",
+      "order": 3,
+      "statement": "س3: علل (خمساً) مما يأتي:",
+      "points": [
+        {
+          "text": "(1) تتعرض الهضبة الصحراوية الغربية لعوامل التعرية الشديدة"
+        },
+        {
+          "text": "(2) يفضل السكان عادة سكن المناطق السهلية"
+        },
+        {
+          "text": "(3) بالرغم من وجود العديد من المسطحات المائية التي تحيط بوطننا العراق إلا أن تأثيرها يكاد يكون محدوداً"
+        },
+        {
+          "text": "(4) تُعد ثورة العشرين في العراق حدثاً مهماً في تأريخه المعاصر"
+        },
+        {
+          "text": "(5) دعت بريطانيا عام 1857 إلى مذكرة حديث الفرات في العراق"
+        },
+        {
+          "text": "(6) فكرت بريطانيا من خلال شركة الهند الشرقية الاستفادة من نهري دجلة والفرات في النقل المائي في القرن التاسع عشر"
+        }
+      ]
+    },
+    {
+      "id": "social-middle3-final-2025-q4",
+      "paperId": "social-middle3-final-2025",
+      "order": 4,
+      "statement": "س4: أجب عن فرعين مما يأتي:",
+      "branches": [
+        {
+          "statement": "أ) ما اهم صفات درجات الحرارة في العراق؟"
+        },
+        {
+          "statement": "ب) ماذا تضمنت معاهدة السلم في مضيق الدردنيل عام 1809 بين بريطانيا والدولة العثمانية؟"
+        },
+        {
+          "statement": "ج) عرّف (السياحة)، وتكلم بإيجاز عن السياحة الأثرية في العراق"
+        }
+      ]
+    },
+    {
+      "id": "social-middle3-final-2025-q5",
+      "paperId": "social-middle3-final-2025",
+      "order": 5,
+      "statement": "س5: أكمل (خمساً) من العبارات الآتية بما يناسبها:",
+      "points": [
+        {
+          "text": "(1) العلاقات الاجتماعية تقسم إلى .......... و .........."
+        },
+        {
+          "text": "(2) اقترح الجنرال (سمطس) من اتحاد جنوب أفريقيا نظام .........."
+        },
+        {
+          "text": "(3) تقرر في الاجتماع وقتاً للقانون الأساسي العراقي إعلان فيصل ملكاً على العراق باسم الملك .......... ووضعه تحت وصاية خاله الأمير .........."
+        },
+        {
+          "text": "(4) .......... هي الأشكال السطحية التي تتكون منها القشرة الأرضية من جبال وتلال وهضاب وسهول ووديان"
+        },
+        {
+          "text": "(5) الأقاليم المناخية في العراق هي إقليم مناخ البحر المتوسط وإقليم .......... و .........."
+        },
+        {
+          "text": "(6) الأهوار الكبيرة في جنوب العراق هي الأهوار الوسطى وهور .......... و .........."
+        }
+      ]
+    },
+    {
+      "id": "social-middle3-final-2025-q6",
+      "paperId": "social-middle3-final-2025",
+      "order": 6,
+      "statement": "س6: أجب عن فرعين مما يأتي:",
+      "branches": [
+        {
+          "statement": "أ) معركة الرارنجية من اهم المعارك التي شهدتها ثورة العشرين، تكلم عنها بإيجاز"
+        },
+        {
+          "statement": "ب) عدّد فقط اهم مشاريع السيطرة والخزن المقامة على نهر الفرات"
+        },
+        {
+          "statement": "ج) إن شبكة الإنترنت عالم مفتوح واسع لا تحكمه أي قيود ولا شروط، ما هي سلبيات الإنترنت؟ عددها فقط"
+        }
+      ]
+    },
+    {
+      "id": "bio-middle3-final-2025-q1",
+      "paperId": "bio-middle3-final-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "س1/أ) عرّف (أربعة) من المفاهيم الآتية (12 درجة):",
+          "points": [
+            {
+              "text": "عظم القص"
+            },
+            {
+              "text": "الإعياء العضلي"
+            },
+            {
+              "text": "كيس الصفراء"
+            },
+            {
+              "text": "قناتا البيض"
+            },
+            {
+              "text": "اللقاح الثلاثي"
+            }
+          ]
+        },
+        {
+          "statement": "س1/ب) ارسم (الزغابة) مع التأشير. (8 درجات)"
+        }
+      ]
+    },
+    {
+      "id": "bio-middle3-final-2025-q2",
+      "paperId": "bio-middle3-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "س2/أ) ماذا نسمي (أربعة) من المفاهيم الآتية؟ (8 درجات)",
+          "points": [
+            {
+              "text": "1) الجزء القرصي المسطح من الفقرة"
+            },
+            {
+              "text": "2) العضلة التي تدير الوجه"
+            },
+            {
+              "text": "3) شرايين تأتي من الشريان الأبهر لتغذي عضلة القلب"
+            },
+            {
+              "text": "4) أكبر جزء بالدماغ"
+            },
+            {
+              "text": "5) مستودعان يحتفظان بالخلايا التناسلية الذكرية بعد نضجها"
+            }
+          ]
+        },
+        {
+          "statement": "س2/ب) أجب عما يأتي:",
+          "points": [
+            {
+              "text": "1) عدد (أربعة) من العوامل التي تؤثر على إلتئام الكسور. (4 درجات)"
+            },
+            {
+              "text": "2) وضح آلية عملية الشهيق بنقاط. (8 درجات)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-middle3-final-2025-q3",
+      "paperId": "bio-middle3-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "س3/أ) من المسؤول أو المسبب (لأربعة) مما يأتي؟ (8 درجات)",
+          "points": [
+            {
+              "text": "مرونة العظام"
+            },
+            {
+              "text": "يصبح الإنسان قزماً"
+            },
+            {
+              "text": "إفراز حامض الهيدروكلوريك المخفف"
+            },
+            {
+              "text": "فقر الدم"
+            },
+            {
+              "text": "تصنيع إنزيم الهيبارين"
+            }
+          ]
+        },
+        {
+          "statement": "س3/ب) املأ الفراغات بما يناسبها (لاثنين) من العبارات الآتية (12 درجة):",
+          "points": [
+            {
+              "text": "1) الغدد الملحقة بالجهاز التناسلي الذكري هما ............. و ............."
+            },
+            {
+              "text": "2) إنّ الأجزاء الحساسة لاستقبال الأشعة الساقطة على شبكية العين مؤلفة من تراكيب حسية هيئة ............. و ............."
+            },
+            {
+              "text": "3) يفرز الفص الخلفي الأبيض من الغدة النخامية هرمونان هما ............. و ............."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-middle3-final-2025-q4",
+      "paperId": "bio-middle3-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "س4/أ) اذكر موقع (أربعة) مما يأتي (8 درجات):",
+          "points": [
+            {
+              "text": "السحاق"
+            },
+            {
+              "text": "العضلات الملساء"
+            },
+            {
+              "text": "براعم المرارة"
+            },
+            {
+              "text": "اللف الخارجي"
+            },
+            {
+              "text": "الغدتان الكظريتان"
+            }
+          ]
+        },
+        {
+          "statement": "س4/ب) أجب عما يأتي (12 درجة):",
+          "points": [
+            {
+              "text": "1) قارن بين الوصول واللقاحات"
+            },
+            {
+              "text": "2) ارسم مع التأشير على الأجزاء: نطفة الإنسان"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-middle3-final-2025-q5",
+      "paperId": "bio-middle3-final-2025",
+      "order": 5,
+      "statement": "س5: علل (خمس) مما يأتي:",
+      "points": [
+        {
+          "text": "1) اقتصرت أصابع القدم على المشي"
+        },
+        {
+          "text": "2) لا يختلط الدم المؤكسج والدم غير المؤكسج داخل القلب"
+        },
+        {
+          "text": "3) تبطن القصبة الهوائية بغشاء مخاطي مهدب"
+        },
+        {
+          "text": "4) انتشار الغدد الدهنية في أدمة الجلد"
+        },
+        {
+          "text": "5) يجب وضع منديل عند العطاس"
+        },
+        {
+          "text": "6) ضرورة إجراء الفحص الطبي قبل الزواج"
+        }
+      ]
+    },
+    {
+      "id": "bio-middle3-final-2025-q6",
+      "paperId": "bio-middle3-final-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "س6/أ) ما وظيفة او اهمية (أربعة) مما يأتي؟ (8 درجات)",
+          "points": [
+            {
+              "text": "الأقراص الغضروفية"
+            },
+            {
+              "text": "العضلة العاصرة البوابية"
+            },
+            {
+              "text": "إنزيم التبلين"
+            },
+            {
+              "text": "العقد اللمفاوية"
+            },
+            {
+              "text": "البويز"
+            }
+          ]
+        },
+        {
+          "statement": "س6/ب) أجب عما يأتي:",
+          "points": [
+            {
+              "text": "1) ما أعراض الإصابة بالبول الزلالي؟ (4 درجات)"
+            },
+            {
+              "text": "2) ارسم مع التأشير خلية عصبية نموذجية (8 درجات)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-middle3-final-2025-q1",
+      "paperId": "chem-middle3-final-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "س1/أ) وضّح كيف يمكنك تحضير غاز الكلور في المختبر؟ معززاً إجابتك بالمعادلة الكيميائية الموزونة مع رسم الجهاز والتأشير على الأجزاء. (12 درجة)"
+        },
+        {
+          "statement": "س1/ب) أجب عما يأتي (8 درجات):",
+          "points": [
+            {
+              "text": "1) ما الفرق بين الجبس الاعتيادي وجبس باريس؟"
+            },
+            {
+              "text": "2) للسيليكون استخدامات واسعة، اذكر (اثنين) من هذه الاستخدامات"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-middle3-final-2025-q2",
+      "paperId": "chem-middle3-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "س2/أ) عنصر عدده الذري (6)، أجب عما يأتي (12 درجة):",
+          "points": [
+            {
+              "text": "1) اكتب الترتيب الإلكتروني له"
+            },
+            {
+              "text": "2) بيّن التدرج في الطاقة حسب مستويات الطاقة الثانوية"
+            },
+            {
+              "text": "3) اكتب عدد الإلكترونات في كل مستوى رئيسي من الطاقة حول نواة العنصر"
+            },
+            {
+              "text": "4) اكتب رمز لويس لهذه الذرة"
+            }
+          ]
+        },
+        {
+          "statement": "س2/ب) أكمل (اثنتين) من العبارات الآتية بما يناسبها (8 درجات):",
+          "points": [
+            {
+              "text": "1) جميع الكلوريدات قابلة للذوبان في الماء عدا .......... و .........."
+            },
+            {
+              "text": "2) سبب تميّز ملح الطعام العادي يُعزى إلى إحتوائه على شوائب من .......... أو .......... او كليهما"
+            },
+            {
+              "text": "3) كحول الأثيل يشتعل بلهب أزرق باهت مكوّناً .......... و .........."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-middle3-final-2025-q3",
+      "paperId": "chem-middle3-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "س3/أ) كيف يمكنك الكشف عن غاز كبريتيد الهيدروجين H₂S؟ معززاً إجابتك بمعادلة كيميائية موزونة. (10 درجات)"
+        },
+        {
+          "statement": "س3/ب) ضع كلمة (صح) أمام العبارة الصحيحة وكلمة (خطأ) أمام العبارة غير الصحيحة، ثم صحح الخطأ إن وجد: (لاثنتين فقط) (10 درجات)",
+          "points": [
+            {
+              "text": "1) يميل الفسفور إلى تكوين مركبات تساهمية"
+            },
+            {
+              "text": "2) عندما يكون الغاز النبيل مركبات فيكون ذا كهرسلبية واطئة جداً"
+            },
+            {
+              "text": "3) يُستخدم مصطلحي مشبع وغير مشبع لوصف تركيز المحلول"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-middle3-final-2025-q4",
+      "paperId": "chem-middle3-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "س4/أ) علل (ثلاث) مما يأتي (12 درجة):",
+          "points": [
+            {
+              "text": "1) يُعدّ الفسفور الأبيض مادة سامة بالنسبة لخلايا الكائنات الحية"
+            },
+            {
+              "text": "2) المحلول فوق المشبع محلول غير ثابت"
+            },
+            {
+              "text": "3) البنزين أو البنزول C₆H₆ يشتعل بلهب داخن جداً"
+            },
+            {
+              "text": "4) يستعمل حجر الصوّان والكوارتز في قطع الزجاج وتخديش الحديد الصلب"
+            }
+          ]
+        },
+        {
+          "statement": "س4/ب) ما كتلة هيدروكسيد الصوديوم اللازم إذابتها في (0.5 L) من الماء المقطر للحصول على تركيز منها في المحلول بمقدار (10 g/L)؟ (8 درجات)"
+        }
+      ]
+    },
+    {
+      "id": "chem-middle3-final-2025-q5",
+      "paperId": "chem-middle3-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "س5/أ) أكمل ووازن (اثنتين) من المعادلات الآتية؟ (10 درجات)",
+          "points": [
+            {
+              "text": "1) SiO₂ + C ⟶Δ"
+            },
+            {
+              "text": "2) Al + Fe₂O₃ ⟶"
+            },
+            {
+              "text": "3) NH₃ + O₂ ⟶"
+            }
+          ]
+        },
+        {
+          "statement": "س5/ب) اختر من بين القوسين ما يناسب التعابير الآتية (10 درجات):",
+          "points": [
+            {
+              "text": "1) يستعمل (كلوريد البوتاسيوم، كلوريد الصوديوم، كلوريد الألمنيوم) في دباغة الجلود"
+            },
+            {
+              "text": "2) غاز (الميثان، الأمونيا، ثنائي أوكسيد الكبريت) من أكثر مسببات الأمطار الحامضية"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-middle3-final-2025-q6",
+      "paperId": "chem-middle3-final-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "س6/أ) عرّف (اثنين) مما يأتي: (السلوك الأمفوتري، إطفاء الجير، الألكانات). (10 درجات)"
+        },
+        {
+          "statement": "س6/ب) أجب عما يأتي:",
+          "points": [
+            {
+              "text": "1) قارن بين سبائك الألمنيوم من حيث نسب مكوناتها فقط. (6 درجات)"
+            },
+            {
+              "text": "2) ما هي اهم فروض النظرية الذرية الحديثة؟ (4 درجات)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-middle3-final-2025-q1",
+      "paperId": "physics-middle3-final-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "س1/أ) شحنة كهربائية مقدارها (+3 μC) وضعت عند نقطة P في مجال كهربائي، وكان مقدار المجال الكهربائي 4×10⁶ N/C. احسب مقدار القوة الكهربائية المؤثرة فيها"
+        },
+        {
+          "statement": "س1/ب) عرّف (اثنين) مما يأتي:",
+          "points": [
+            {
+              "text": "(1) الموجات الأرضية"
+            },
+            {
+              "text": "(2) المحولة الكهربائية"
+            },
+            {
+              "text": "(3) المرحل الكهربائي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-middle3-final-2025-q2",
+      "paperId": "physics-middle3-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "س2/أ) المقاومتان (R, 4Ω) ربطتا على التوالي مع بعضهما، ثم ربطتا على طرفي مصدر فرق جهده (18V) فانساب تيار كهربائي في الدائرة مقداره (3A)، احسب مقدار:",
+          "points": [
+            {
+              "text": "(1) المقاومة المجهولة R"
+            },
+            {
+              "text": "(2) فرق الجهد الكهربائي على طرفي كل مقاومة"
+            }
+          ]
+        },
+        {
+          "statement": "س2/ب) علل (اثنين) مما يأتي:",
+          "points": [
+            {
+              "text": "(1) تتعادل شحنة الجسم المشحون بالشحنة الموجبة أو السالبة عند إيصاله بالأرض"
+            },
+            {
+              "text": "(2) تُؤرّض الأجهزة الكهربائية وبالخصوص ذات الغلاف المعدني"
+            },
+            {
+              "text": "(3) يزداد المجال المغناطيسي لملف ينساب فيه تيار كهربائي مستمر عند وضع قطعة حديد في جوفه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-middle3-final-2025-q3",
+      "paperId": "physics-middle3-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "س3/أ) إبريق شاي كهربائي يعمل على فرق جهد (240V) وينساب في ملف الإبريق تيار مقداره (10A). احسب مقدار:",
+          "points": [
+            {
+              "text": "(1) قدرة الإبريق"
+            },
+            {
+              "text": "(2) الطاقة الكهربائية المستمرة (المستهلكة) خلال (20s)"
+            }
+          ]
+        },
+        {
+          "statement": "س3/ب) اختر الجواب الصحيح (لاثنين) مما يأتي:",
+          "points": [
+            {
+              "text": "(1) الوقود المستعمل في المفاعلات النووية هو (الكادميوم، الراديوم، الثوريوم، اليورانيوم)"
+            },
+            {
+              "text": "(2) الذرة المتعادلة هي ذرة: (لا تحمل مكوناتها أي شحنة، عدد الإلكترونات فيها يساوي عدد البروتونات، عدد الإلكترونات فيها أكبر من عدد البروتونات، عدد الإلكترونات فيها يساوي عدد النيوترونات)"
+            },
+            {
+              "text": "(3) الغاية من الأقمار الصناعية العلمية: (تصوير المواقع الأرضية، مراقبة الطقس والأنواء الجوية، لأغراض الاتصالات، للأغراض العسكرية)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-middle3-final-2025-q4",
+      "paperId": "physics-middle3-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "س4/أ) اشرح نشاطاً توضح فيه بأن المجال المغناطيسي يمكنه النفاذ خلال جسم الإنسان"
+        },
+        {
+          "statement": "س4/ب) ما مكونات كل من؟ (لاثنين فقط):",
+          "points": [
+            {
+              "text": "الخلية الجافة"
+            },
+            {
+              "text": "الجرس الكهربائي"
+            },
+            {
+              "text": "الدائرة الكهربائية البسيطة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-middle3-final-2025-q5",
+      "paperId": "physics-middle3-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "س5/أ) محولة كهربائية كفاءتها (80%) وكانت القدرة الخارجة منها (4.8kW)، فما مقدار القدرة الداخلة في المحولة؟ (8 درجات)"
+        },
+        {
+          "statement": "س5/ب) املأ الفراغات الآتية بما يناسبها (12 درجة):",
+          "points": [
+            {
+              "text": "(1) ينتج الوقود الحيوي السائل بنوعين هما .......... و .........."
+            },
+            {
+              "text": "(2) خلية وقود الهيدروجين تعمل على تحويل الطاقة .......... إلى طاقة .........."
+            },
+            {
+              "text": "(3) يفقد المغناطيس مغناطيسيته بطرائق عدة منها .......... و .........."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-middle3-final-2025-q6",
+      "paperId": "physics-middle3-final-2025",
+      "order": 6,
+      "statement": "س6: أجب عن (خمسة) مما يأتي:",
+      "points": [
+        {
+          "text": "(1) ما البطارية الثانوية؟ اذكر مثالاً لها"
+        },
+        {
+          "text": "(2) وضح الفائدة الاقتصادية من نقل القدرة الكهربائية إلى مسافات بعيدة بفولطية عالية وتيار واطي"
+        },
+        {
+          "text": "(3) عدد فقط أهم مصادر الطاقة المتجددة (البديلة)"
+        },
+        {
+          "text": "(4) ما المقصود بالتيار المستمر؟ وما هي مصادر توليده؟"
+        },
+        {
+          "text": "(5) اذكر (أربعة) غازات من مكونات الغلاف الجوي"
+        },
+        {
+          "text": "(6) عدد فقط العوامل التي يتوقف عليها مقدار مقاومة الموصل"
         }
       ]
     }
