@@ -704,6 +704,127 @@
       "source": "ثانوية الأحرار للبنين (امتحانات نصف السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
       "sourceUrl": "https://www.amsebehm2017.com/2025/01/2025_0.html",
       "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط ولكل سؤال 20 درجة."
+    },
+    {
+      "id": "islamic-prep4sci-final-2025",
+      "grade": "prep4sci",
+      "subject": "التربية الإسلامية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة التربية الإسلامية نهاية السنة — الرابع العلمي 2024/2025 (ثانوية الأحرار للبنين)",
+      "source": "ثانوية الأحرار للبنين (امتحانات نهاية السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_11.html",
+      "instruction": "أحكام التلاوة (10 درجات)؛ الحفظ (20 درجة)؛ المعاني (10 درجات)؛ الأحاديث والأبحاث (30 درجة)؛ القصص (20 درجة)."
+    },
+    {
+      "id": "islamic-prep4lit-final-2025",
+      "grade": "prep4lit",
+      "subject": "التربية الإسلامية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة التربية الإسلامية نهاية السنة — الرابع الأدبي 2024/2025 (ثانوية الأحرار للبنين)",
+      "source": "ثانوية الأحرار للبنين (امتحانات نهاية السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_11.html",
+      "instruction": "أحكام التلاوة (10 درجات)؛ الحفظ (20 درجة)؛ المعاني (10 درجات)؛ الأحاديث والأبحاث (30 درجة)؛ القصص (20 درجة)."
+    },
+    {
+      "id": "english-prep4sci-final-2025",
+      "grade": "prep4sci",
+      "subject": "اللغة الإنكليزية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة اللغة الإنكليزية نهاية السنة — الرابع العلمي 2024/2025 (الدور الأول، الصفحتان: Q1–Q7)",
+      "source": "4TH Preparatory, Final–Exam, 1st attempt 2024/2025 — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_49.html",
+      "instruction": "ورقة كاملة من صفحتين (Q1–Q7) كما وردت في صورة المصدر."
+    },
+    {
+      "id": "english-prep4lit-final-2025",
+      "grade": "prep4lit",
+      "subject": "اللغة الإنكليزية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة اللغة الإنكليزية نهاية السنة — الرابع الأدبي 2024/2025 (الدور الأول، الصفحتان: Q1–Q7)",
+      "source": "4TH Preparatory, Final–Exam, 1st attempt 2024/2025 — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_49.html",
+      "instruction": "ورقة كاملة من صفحتين (Q1–Q7) كما وردت في صورة المصدر."
+    },
+    {
+      "id": "physics-prep4sci-final-2025",
+      "grade": "prep4sci",
+      "subject": "الفيزياء",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الفيزياء نهاية السنة — الرابع العلمي 2024/2025 (ثانوية الأحرار للبنين)",
+      "source": "ثانوية الأحرار للبنين (امتحانات نهاية السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_19.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط لكل سؤال 20 درجة."
+    },
+    {
+      "id": "biology-prep4sci-final-2025",
+      "grade": "prep4sci",
+      "subject": "الأحياء",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الأحياء نهاية السنة — الرابع العلمي 2024/2025 (ثانوية الأحرار للبنين)",
+      "source": "ثانوية الأحرار للبنين (امتحانات نهاية السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_70.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط لكل سؤال 20 درجة."
+    },
+    {
+      "id": "math-prep4sci-final-2025",
+      "grade": "prep4sci",
+      "subject": "الرياضيات",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الرياضيات نهاية السنة — الرابع العلمي 2024/2025 (ثانوية الأحرار للبنين)",
+      "source": "ثانوية الأحرار للبنين (امتحانات نهاية السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_81.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط لكل سؤال 20 درجة."
+    },
+    {
+      "id": "math-prep4lit-final-2025",
+      "grade": "prep4lit",
+      "subject": "الرياضيات",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الرياضيات نهاية السنة — الرابع الأدبي 2024/2025 (ثانوية الأحرار)",
+      "source": "ثانوية الأحرار للبنين (امتحانات نهاية السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_91.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط لكل سؤال 20 درجة."
+    },
+    {
+      "id": "geography-prep4lit-final-2025",
+      "grade": "prep4lit",
+      "subject": "الجغرافية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الجغرافية نهاية السنة — الرابع الأدبي 2024/2025 (إدارة مدرسة)",
+      "source": "ورقة مدرسية مصوّرة (إدارة مدرسة) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_21.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط لكل سؤال 20 درجة."
+    },
+    {
+      "id": "computer-prep4sci-mid-2025",
+      "grade": "prep4sci",
+      "subject": "الحاسوب",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة الحاسوب نصف السنة — الرابع العلمي 2024/2025 (الدور الأول)",
+      "source": "ورقة مدرسية مصوّرة — موقع الأستاذ أحمد الداودي",
+      "sourceUrl": "https://www.ahmed-aldaoody.com/2025/01/2025_17.html",
+      "instruction": "ملاحظة: الإجابة عن أربعة أسئلة فقط لكل سؤال 15 درجة."
+    },
+    {
+      "id": "computer-prep4lit-mid-2025",
+      "grade": "prep4lit",
+      "subject": "الحاسوب",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة الحاسوب نصف السنة — الرابع الأدبي 2024/2025 (الدور الأول)",
+      "source": "ورقة مدرسية مصوّرة — موقع الأستاذ أحمد الداودي",
+      "sourceUrl": "https://www.ahmed-aldaoody.com/2025/01/2025_17.html",
+      "instruction": "ملاحظة: الإجابة عن أربعة أسئلة فقط لكل سؤال 15 درجة."
     }
   ],
   "questions": [
@@ -9843,6 +9964,1283 @@
           "statement": "ج) يمكن تصنيف ما يحصل عليه الباحث أو الدارس من الحقل الميداني بعدة أمور، اشرح طريقة جمع العينات على اختلاف أنواعها؟"
         }
       ]
+    },
+    {
+      "id": "is4fs-q1",
+      "paperId": "islamic-prep4sci-final-2025",
+      "order": 1,
+      "statement": "أحكام التلاوة (10 درجات): س1/ بيّن حكم الراء من حيث التفخيم والترقيق في الآيات القرآنية الكريمة:",
+      "points": [
+        {
+          "text": "1- قال تعالى: ﴿إِنَّ اللَّهَ لَطِيفٌ خَبِيرٌ﴾"
+        },
+        {
+          "text": "2- قال تعالى: ﴿رُبَمَا يَوَدُّ الَّذِينَ كَفَرُوا لَوْ كَانُوا مُسْلِمِينَ﴾"
+        },
+        {
+          "text": "3- قال تعالى: ﴿ص ۚ وَالْقُرْآنِ ذِي الذِّكْرِ﴾"
+        }
+      ]
+    },
+    {
+      "id": "is4fs-q2",
+      "paperId": "islamic-prep4sci-final-2025",
+      "order": 2,
+      "statement": "الحفظ (20 درجة): س2/ أجب عن أحد الفرعين:",
+      "branches": [
+        {
+          "statement": "أ- اكتب ما تحفظ من سورة (فاطر) من قوله تعالى: ﴿الحمدُ لله ... إلى قوله تعالى .... ترجع الأمور﴾"
+        },
+        {
+          "statement": "ب- اكتب ما تحفظ من سورة (يس) من قوله تعالى: ﴿يس(1) .... إلى قوله تعالى ... وأجرٍ كريم﴾"
+        }
+      ]
+    },
+    {
+      "id": "is4fs-q3",
+      "paperId": "islamic-prep4sci-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "أ/ أعطِ معاني الكلمات الآتية: خمس فقط (10 درجات):",
+          "points": [
+            {
+              "text": "1_ الحسد"
+            },
+            {
+              "text": "2_ سدّاً"
+            },
+            {
+              "text": "3_ الأرض الميتة"
+            },
+            {
+              "text": "4_ معاجزين"
+            },
+            {
+              "text": "5_ الكبائر"
+            },
+            {
+              "text": "6_ فاطر"
+            },
+            {
+              "text": "7_ كافل اليتيم"
+            }
+          ]
+        },
+        {
+          "statement": "ب/ ما الذي سخّره الله تعالى لنبي الله داود والنبي سليمان (عليهما السلام)؟ (5 درجات)"
+        }
+      ]
+    },
+    {
+      "id": "is4fs-q4",
+      "paperId": "islamic-prep4sci-final-2025",
+      "order": 4,
+      "statement": "الأحاديث والأبحاث (30 درجة):",
+      "branches": [
+        {
+          "statement": "أ- الحديث (أجب عن حديث واحد فقط) (15 درجة):",
+          "points": [
+            {
+              "text": "1- اكتب حديثاً نبوياً شريفاً في (أكبر الكبائر)"
+            },
+            {
+              "text": "2- اكتب حديثاً نبوياً شريفاً في (رعاية اليتيم)"
+            }
+          ]
+        },
+        {
+          "statement": "ب- الأبحاث (15 درجة):",
+          "points": [
+            {
+              "text": "1- عرّف كلاً من البلوغ والطهارة اصطلاحاً؟"
+            },
+            {
+              "text": "2- ما معنى الرياء؟ وما هي أقسام الرياء؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "is4fs-q5",
+      "paperId": "islamic-prep4sci-final-2025",
+      "order": 5,
+      "statement": "القصص (20 درجة):",
+      "branches": [
+        {
+          "statement": "أ- اذكر أهم ما ترشد إليه سيرة نبي الله هود (عليه السلام) (10 درجات)"
+        },
+        {
+          "statement": "ب- لماذا سُمّي النبي إدريس (عليه السلام) بهذا الاسم؟ وما كانت مهمته؟ من الذي طلب إلى الملك اغتصاب البستان؟ (10 درجات)"
+        }
+      ]
+    },
+    {
+      "id": "is4fl-q1",
+      "paperId": "islamic-prep4lit-final-2025",
+      "order": 1,
+      "statement": "أحكام التلاوة (10 درجات): س1/ بيّن حكم الراء من حيث التفخيم والترقيق في الآيات القرآنية الكريمة:",
+      "points": [
+        {
+          "text": "1- قال تعالى: ﴿إِنَّ اللَّهَ لَطِيفٌ خَبِيرٌ﴾"
+        },
+        {
+          "text": "2- قال تعالى: ﴿رُبَمَا يَوَدُّ الَّذِينَ كَفَرُوا لَوْ كَانُوا مُسْلِمِينَ﴾"
+        },
+        {
+          "text": "3- قال تعالى: ﴿ص ۚ وَالْقُرْآنِ ذِي الذِّكْرِ﴾"
+        }
+      ]
+    },
+    {
+      "id": "is4fl-q2",
+      "paperId": "islamic-prep4lit-final-2025",
+      "order": 2,
+      "statement": "الحفظ (20 درجة): س2/ أجب عن أحد الفرعين:",
+      "branches": [
+        {
+          "statement": "أ- اكتب ما تحفظ من سورة (فاطر) من قوله تعالى: ﴿الحمدُ لله ... إلى قوله تعالى .... ترجع الأمور﴾"
+        },
+        {
+          "statement": "ب- اكتب ما تحفظ من سورة (يس) من قوله تعالى: ﴿يس(1) .... إلى قوله تعالى ... وأجرٍ كريم﴾"
+        }
+      ]
+    },
+    {
+      "id": "is4fl-q3",
+      "paperId": "islamic-prep4lit-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "أ/ أعطِ معاني الكلمات الآتية: خمس فقط (10 درجات):",
+          "points": [
+            {
+              "text": "1_ الحسد"
+            },
+            {
+              "text": "2_ سدّاً"
+            },
+            {
+              "text": "3_ الأرض الميتة"
+            },
+            {
+              "text": "4_ معاجزين"
+            },
+            {
+              "text": "5_ الكبائر"
+            },
+            {
+              "text": "6_ فاطر"
+            },
+            {
+              "text": "7_ كافل اليتيم"
+            }
+          ]
+        },
+        {
+          "statement": "ب/ ما الذي سخّره الله تعالى لنبي الله داود والنبي سليمان (عليهما السلام)؟ (5 درجات)"
+        }
+      ]
+    },
+    {
+      "id": "is4fl-q4",
+      "paperId": "islamic-prep4lit-final-2025",
+      "order": 4,
+      "statement": "الأحاديث والأبحاث (30 درجة):",
+      "branches": [
+        {
+          "statement": "أ- الحديث (أجب عن حديث واحد فقط) (15 درجة):",
+          "points": [
+            {
+              "text": "1- اكتب حديثاً نبوياً شريفاً في (أكبر الكبائر)"
+            },
+            {
+              "text": "2- اكتب حديثاً نبوياً شريفاً في (رعاية اليتيم)"
+            }
+          ]
+        },
+        {
+          "statement": "ب- الأبحاث (15 درجة):",
+          "points": [
+            {
+              "text": "1- عرّف كلاً من البلوغ والطهارة اصطلاحاً؟"
+            },
+            {
+              "text": "2- ما معنى الرياء؟ وما هي أقسام الرياء؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "is4fl-q5",
+      "paperId": "islamic-prep4lit-final-2025",
+      "order": 5,
+      "statement": "القصص (20 درجة):",
+      "branches": [
+        {
+          "statement": "أ- اذكر أهم ما ترشد إليه سيرة نبي الله هود (عليه السلام) (10 درجات)"
+        },
+        {
+          "statement": "ب- لماذا سُمّي النبي إدريس (عليه السلام) بهذا الاسم؟ وما كانت مهمته؟ من الذي طلب إلى الملك اغتصاب البستان؟ (10 درجات)"
+        }
+      ]
+    },
+    {
+      "id": "en4fs-q1",
+      "paperId": "english-prep4sci-final-2025",
+      "order": 1,
+      "statement": "Q-1) Read this text carefully. Now answer the following (5 only):",
+      "body": "Jack worked in an office in a small town. One day his boss said to him, Jack, I want you to go to Manchester to an office there. I want you to see Mr. Brown. Here is the address. Jack went to Manchester by train. He left the station and thought, \"the office isn't far from the station\". I will find it easily. But after an hour he was still looking for it, so he stopped and asked an old lady, she said \"Go straight along the street, turn to the left at the end it is the second building on the right\". Jack went and found it. A few days later he went to the same city. But again he didn't find the office so he asked someone the way. It was the same old lady! She was astonished and said \"Are you still looking for that place?\"",
+      "points": [
+        {
+          "text": "1. Where did Jack work?"
+        },
+        {
+          "text": "2. Who want from Jack to go to Manchester?"
+        },
+        {
+          "text": "3. Jack went to Manchester by (a-his car  b-train  c-plane)"
+        },
+        {
+          "text": "4. Jack thought the office isn't far from the station (true / false)"
+        },
+        {
+          "text": "5. Jack stopped and asked an old (a-man  b-lady)"
+        },
+        {
+          "text": "6. Where did Jack go after a few days?"
+        }
+      ]
+    },
+    {
+      "id": "en4fs-q2",
+      "paperId": "english-prep4sci-final-2025",
+      "order": 2,
+      "statement": "Q-2) Textbook passage (5 only):",
+      "points": [
+        {
+          "text": "1. The official languages of Canada are ...................... and ......................"
+        },
+        {
+          "text": "2. People first write in English in 9th century. (true / false)"
+        },
+        {
+          "text": "3. Where does UNICEF organize emergency classes?"
+        },
+        {
+          "text": "4. In Morocco groom's friend take him to barber shop (true / false)"
+        },
+        {
+          "text": "5. The bride's hand and feet often decorated with ......................"
+        },
+        {
+          "text": "6. In which stage do you dream?"
+        }
+      ]
+    },
+    {
+      "id": "en4fs-q3",
+      "paperId": "english-prep4sci-final-2025",
+      "order": 3,
+      "statement": "Q-3) Grammar and Function:",
+      "branches": [
+        {
+          "statement": "A) Do as required (5 only):",
+          "points": [
+            {
+              "text": "1. The sun (rise) from the east every morning. (correct the verb)"
+            },
+            {
+              "text": "2. The team watched a great match last night. (Make sentence negative)"
+            },
+            {
+              "text": "3. Where is the book? she asked ... (reported question)"
+            },
+            {
+              "text": "4. I buy cinema ticket. (offer)"
+            },
+            {
+              "text": "5. Ali: \"I am tired\" (reported statement)"
+            },
+            {
+              "text": "6. What time is it? he asked me ....... (reported question)"
+            }
+          ]
+        },
+        {
+          "statement": "B) Choose the correct option (5 only):",
+          "points": [
+            {
+              "text": "1. I haven't finished my shift (yet / ever / just)"
+            },
+            {
+              "text": "2. She is (interesting / interested) in history."
+            },
+            {
+              "text": "3. Ahmed enjoys (eating / eat / eats) ice-cream."
+            },
+            {
+              "text": "4. (Both / all) Ali and Ahmed arrived."
+            },
+            {
+              "text": "5. (Many / Much) teenagers don't eat enough fruit."
+            },
+            {
+              "text": "6. There are (too many / too much) cars stopped there."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en4fs-q4",
+      "paperId": "english-prep4sci-final-2025",
+      "order": 4,
+      "statement": "Q-4) Vocabulary: Complete the sentences with the correct word from the box (5 only):",
+      "body": "[Boring, Glacier, Border, Bride, Groom, Calcium]",
+      "points": [
+        {
+          "text": "1. .................... The separation between two countries."
+        },
+        {
+          "text": "2. .................... a large area of slowly moving ice."
+        },
+        {
+          "text": "3. I don't like reading history books. They are ......................"
+        },
+        {
+          "text": "4. .................... needed for healthy teeth and bones."
+        },
+        {
+          "text": "5. The man who is getting married ......................"
+        },
+        {
+          "text": "6. The woman who is getting married ......................"
+        }
+      ]
+    },
+    {
+      "id": "en4fs-q5",
+      "paperId": "english-prep4sci-final-2025",
+      "order": 5,
+      "statement": "Q-5) Spelling: Write the missing words (5 only):",
+      "points": [
+        {
+          "text": "1. Official x unofficial / old x .................."
+        },
+        {
+          "text": "2. Pure x impure / dead x .................."
+        },
+        {
+          "text": "3. Eat - eaten / wash .................."
+        },
+        {
+          "text": "4. Take - taking / stop .................."
+        },
+        {
+          "text": "5. Cold - colder / attractive .................."
+        },
+        {
+          "text": "6. Hot - hottest / useful .................."
+        }
+      ]
+    },
+    {
+      "id": "en4fs-q6",
+      "paperId": "english-prep4sci-final-2025",
+      "order": 6,
+      "statement": "Q-6) Literature (5 only):",
+      "points": [
+        {
+          "text": "1. Who suspects Fogg is a thief?"
+        },
+        {
+          "text": "2. What causes a delay in Fogg's journey?"
+        },
+        {
+          "text": "3. What did Tom Morgan pick up?"
+        },
+        {
+          "text": "4. How did the pirates react to seeing only one gold coin?"
+        },
+        {
+          "text": "5. Why did Dr. Livesey prefer Ben Gunn's cave?"
+        },
+        {
+          "text": "6. How did Passe-partout describe Fogg?"
+        }
+      ]
+    },
+    {
+      "id": "en4fs-q7",
+      "paperId": "english-prep4sci-final-2025",
+      "order": 7,
+      "statement": "Q-7) Writing: Choose 1 or 2:",
+      "branches": [
+        {
+          "statement": "1. Write an application form ........."
+        },
+        {
+          "statement": "2. Write about wedding customs .............."
+        }
+      ]
+    },
+    {
+      "id": "en4fl-q1",
+      "paperId": "english-prep4lit-final-2025",
+      "order": 1,
+      "statement": "Q-1) Read this text carefully. Now answer the following (5 only):",
+      "body": "Jack worked in an office in a small town. One day his boss said to him, Jack, I want you to go to Manchester to an office there. I want you to see Mr. Brown. Here is the address. Jack went to Manchester by train. He left the station and thought, \"the office isn't far from the station\". I will find it easily. But after an hour he was still looking for it, so he stopped and asked an old lady, she said \"Go straight along the street, turn to the left at the end it is the second building on the right\". Jack went and found it. A few days later he went to the same city. But again he didn't find the office so he asked someone the way. It was the same old lady! She was astonished and said \"Are you still looking for that place?\"",
+      "points": [
+        {
+          "text": "1. Where did Jack work?"
+        },
+        {
+          "text": "2. Who want from Jack to go to Manchester?"
+        },
+        {
+          "text": "3. Jack went to Manchester by (a-his car  b-train  c-plane)"
+        },
+        {
+          "text": "4. Jack thought the office isn't far from the station (true / false)"
+        },
+        {
+          "text": "5. Jack stopped and asked an old (a-man  b-lady)"
+        },
+        {
+          "text": "6. Where did Jack go after a few days?"
+        }
+      ]
+    },
+    {
+      "id": "en4fl-q2",
+      "paperId": "english-prep4lit-final-2025",
+      "order": 2,
+      "statement": "Q-2) Textbook passage (5 only):",
+      "points": [
+        {
+          "text": "1. The official languages of Canada are ...................... and ......................"
+        },
+        {
+          "text": "2. People first write in English in 9th century. (true / false)"
+        },
+        {
+          "text": "3. Where does UNICEF organize emergency classes?"
+        },
+        {
+          "text": "4. In Morocco groom's friend take him to barber shop (true / false)"
+        },
+        {
+          "text": "5. The bride's hand and feet often decorated with ......................"
+        },
+        {
+          "text": "6. In which stage do you dream?"
+        }
+      ]
+    },
+    {
+      "id": "en4fl-q3",
+      "paperId": "english-prep4lit-final-2025",
+      "order": 3,
+      "statement": "Q-3) Grammar and Function:",
+      "branches": [
+        {
+          "statement": "A) Do as required (5 only):",
+          "points": [
+            {
+              "text": "1. The sun (rise) from the east every morning. (correct the verb)"
+            },
+            {
+              "text": "2. The team watched a great match last night. (Make sentence negative)"
+            },
+            {
+              "text": "3. Where is the book? she asked ... (reported question)"
+            },
+            {
+              "text": "4. I buy cinema ticket. (offer)"
+            },
+            {
+              "text": "5. Ali: \"I am tired\" (reported statement)"
+            },
+            {
+              "text": "6. What time is it? he asked me ....... (reported question)"
+            }
+          ]
+        },
+        {
+          "statement": "B) Choose the correct option (5 only):",
+          "points": [
+            {
+              "text": "1. I haven't finished my shift (yet / ever / just)"
+            },
+            {
+              "text": "2. She is (interesting / interested) in history."
+            },
+            {
+              "text": "3. Ahmed enjoys (eating / eat / eats) ice-cream."
+            },
+            {
+              "text": "4. (Both / all) Ali and Ahmed arrived."
+            },
+            {
+              "text": "5. (Many / Much) teenagers don't eat enough fruit."
+            },
+            {
+              "text": "6. There are (too many / too much) cars stopped there."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en4fl-q4",
+      "paperId": "english-prep4lit-final-2025",
+      "order": 4,
+      "statement": "Q-4) Vocabulary: Complete the sentences with the correct word from the box (5 only):",
+      "body": "[Boring, Glacier, Border, Bride, Groom, Calcium]",
+      "points": [
+        {
+          "text": "1. .................... The separation between two countries."
+        },
+        {
+          "text": "2. .................... a large area of slowly moving ice."
+        },
+        {
+          "text": "3. I don't like reading history books. They are ......................"
+        },
+        {
+          "text": "4. .................... needed for healthy teeth and bones."
+        },
+        {
+          "text": "5. The man who is getting married ......................"
+        },
+        {
+          "text": "6. The woman who is getting married ......................"
+        }
+      ]
+    },
+    {
+      "id": "en4fl-q5",
+      "paperId": "english-prep4lit-final-2025",
+      "order": 5,
+      "statement": "Q-5) Spelling: Write the missing words (5 only):",
+      "points": [
+        {
+          "text": "1. Official x unofficial / old x .................."
+        },
+        {
+          "text": "2. Pure x impure / dead x .................."
+        },
+        {
+          "text": "3. Eat - eaten / wash .................."
+        },
+        {
+          "text": "4. Take - taking / stop .................."
+        },
+        {
+          "text": "5. Cold - colder / attractive .................."
+        },
+        {
+          "text": "6. Hot - hottest / useful .................."
+        }
+      ]
+    },
+    {
+      "id": "en4fl-q6",
+      "paperId": "english-prep4lit-final-2025",
+      "order": 6,
+      "statement": "Q-6) Literature (5 only):",
+      "points": [
+        {
+          "text": "1. Who suspects Fogg is a thief?"
+        },
+        {
+          "text": "2. What causes a delay in Fogg's journey?"
+        },
+        {
+          "text": "3. What did Tom Morgan pick up?"
+        },
+        {
+          "text": "4. How did the pirates react to seeing only one gold coin?"
+        },
+        {
+          "text": "5. Why did Dr. Livesey prefer Ben Gunn's cave?"
+        },
+        {
+          "text": "6. How did Passe-partout describe Fogg?"
+        }
+      ]
+    },
+    {
+      "id": "en4fl-q7",
+      "paperId": "english-prep4lit-final-2025",
+      "order": 7,
+      "statement": "Q-7) Writing: Choose 1 or 2:",
+      "branches": [
+        {
+          "statement": "1. Write an application form ........."
+        },
+        {
+          "statement": "2. Write about wedding customs .............."
+        }
+      ]
+    },
+    {
+      "id": "ph4-q1",
+      "paperId": "physics-prep4sci-final-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "أ) أولاً- اذكر اسم ووحدات قياس الكميات الفيزيائية ورموزها وفق النظام الدولي للوحدات المدرجة في أدناه؟ 1. الزاوية المستوية .......... 2. المقاومة .......... ثانياً- يُستخدم الزئبق في أنبوبة تورشلي لأسباب عدة اذكرها؟"
+        },
+        {
+          "statement": "ب) جد معامل المرونة لسلك من الفولاذ طوله (2m) وقطره (1mm) عُلّقت في نهايته كتلة مقدارها (8kg) تسببت في زيادة طوله بمقدار (1mm)"
+        }
+      ]
+    },
+    {
+      "id": "ph4-q2",
+      "paperId": "physics-prep4sci-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "أ) اختر الإجابة الصحيحة من بين الأقواس:",
+          "points": [
+            {
+              "text": "1. إجهاد القص العامل على جسم يؤثر في (طوله، عرضه، حجمه، شكله)"
+            },
+            {
+              "text": "2. يستند مبدأ برنولي على (قانون حفظ الطاقة، مبدأ أرخميدس، مبدأ باسكال، الأنابيب الشعرية)"
+            }
+          ]
+        },
+        {
+          "statement": "ب) ما درجة الحرارة النهائية لكمية من الماء كتلتها 3kg ودرجة حرارتها 20C° عندما تكتسب كمية من الطاقة الحرارية مقدارها 37800j؟"
+        }
+      ]
+    },
+    {
+      "id": "ph4-q3",
+      "paperId": "physics-prep4sci-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "أ)",
+          "points": [
+            {
+              "text": "1. على ماذا تعتمد شدة الاستضاءة في حالة السقوط العمودي؟"
+            },
+            {
+              "text": "2. هل يمكن في المرايا المحدبة الحصول على صورة تقديرية أكبر من الجسم؟ فسّر إجابتك"
+            }
+          ]
+        },
+        {
+          "statement": "ب) وُضع جسم أمام مرآة كروية فتكوّنت له صورة معتدلة طولها ضعف طول الجسم وعلى بعد 6cm من المرآة، ما نوع المرآة وما بعدها البؤري؟ وما بعد الجسم عنها؟"
+        }
+      ]
+    },
+    {
+      "id": "ph4-q4",
+      "paperId": "physics-prep4sci-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "أ) قارن بين الصورة التي تكوّنها المرآة المقعرة والصورة التي تكوّنها المرآة المحدبة؟"
+        },
+        {
+          "statement": "ب) وُضعت شحنة مقدارها (6μc) على بعد (1.2m) من شحنة أخرى مقدارها (5μc) في الفراغ، احسب الشغل المبذول لتحريك الشحنة الثانية لتصبح على بعد (0.9m) عن الشحنة الأولى؟"
+        }
+      ]
+    },
+    {
+      "id": "ph4-q5",
+      "paperId": "physics-prep4sci-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "أ) ضع علامة صح أمام العبارة الصحيحة وعلامة خطأ أمام العبارة الخاطئة مع تصحيح الخطأ إن وجد دون تغيير ما تحته خط:",
+          "points": [
+            {
+              "text": "1. إذا وُضعت شحنة كهربائية معينة في مجال كهربائي منتظم فإن القوة الكهربائية التي تؤثر عليها تكون متغيرة المقدار والاتجاه"
+            },
+            {
+              "text": "2. جميع نقاط الكرة الموصلة المشحونة المعزولة تكون بجهد متغير (ما تحته خط: بجهد متغير)"
+            }
+          ]
+        },
+        {
+          "statement": "ب) استُعملت عارضة سلايدات (شرائح) للحصول على صورة على حاجز يبعد (6m) عن العارضة، فإذا كان ارتفاع الصورة (1.5m) وكان ارتفاع السلايد (5cm)، ما البعد البؤري لعدسة العارض؟"
+        }
+      ]
+    },
+    {
+      "id": "ph4-q6",
+      "paperId": "physics-prep4sci-final-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "أ) املأ الفراغات التالية بما يناسبها:",
+          "points": [
+            {
+              "text": "1. الخواص ............... للمادة ترتبط بسلوكها عند تعرّضها لقوى خارجية الحالة (صلبة وسائلة وغازية) على وفق ............... و.............. و .............. وحالة رابعة تُسمى البلازما"
+            },
+            {
+              "text": "2. ................. خاصية المادة لمقاومة القوة القاطعة لها ................/................ = ............ ووحداتها ............/............"
+            }
+          ]
+        },
+        {
+          "statement": "ب) يتدفق الماء عبر المقطع الكبير لأنبوبة بسرعة 1.2m/s وعندما يصل إلى المقطع الصغير تصبح سرعته 6m/s، احسب النسبة بين قطري المقطعين؟"
+        }
+      ]
+    },
+    {
+      "id": "bio4f-q1",
+      "paperId": "biology-prep4sci-final-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "أ) عرّف خمساً مما يأتي:",
+          "points": [
+            {
+              "text": "1_ المحيط البيني"
+            },
+            {
+              "text": "2_ الفسفته"
+            },
+            {
+              "text": "3_ المثانة الهوائية"
+            },
+            {
+              "text": "4_ القير"
+            },
+            {
+              "text": "5_ القلنسوة"
+            },
+            {
+              "text": "6_ السوبرين"
+            }
+          ]
+        },
+        {
+          "statement": "ب) عدّد حلقات الزهرة النموذجية"
+        }
+      ]
+    },
+    {
+      "id": "bio4f-q2",
+      "paperId": "biology-prep4sci-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "أ) ما هي أهمية الأكياس الهوائية؟"
+        },
+        {
+          "statement": "ب) ارسم مع التأشير الكامل الجهاز التناسلي والبولي في ذكر الحمامة"
+        }
+      ]
+    },
+    {
+      "id": "bio4f-q3",
+      "paperId": "biology-prep4sci-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "أ) علّل ما يأتي (خمساً فقط):",
+          "points": [
+            {
+              "text": "1- وجود الغرف الهوائية في جذور نبات البردي؟"
+            },
+            {
+              "text": "2- تطرح الطيور فضلاتها النتروجينية بشكل حامض اليوريك؟"
+            },
+            {
+              "text": "3- تبتلع الحمامة بعض الحصى عند تناولها الحبوب؟"
+            },
+            {
+              "text": "4- تتميز مياه البحار والمحيطات بطعمها الملحي؟"
+            },
+            {
+              "text": "5- تُعد بعض أنواع البكتيريا من المنتجات؟"
+            },
+            {
+              "text": "6- تكون أشجار الخشب الأحمر مقاومة للحرائق؟"
+            }
+          ]
+        },
+        {
+          "statement": "ب) ارسم مع التأشير الكامل الدماغ في السمكة العظمية؟"
+        }
+      ]
+    },
+    {
+      "id": "bio4f-q4",
+      "paperId": "biology-prep4sci-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "أ) ما هو تأثير الفترة الضوئية على الطيور؟"
+        },
+        {
+          "statement": "ب) عدّد فقط أنواع الريش؟"
+        }
+      ]
+    },
+    {
+      "id": "bio4f-q5",
+      "paperId": "biology-prep4sci-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "أ) عدّد وظائف مثانة السباحة؟"
+        },
+        {
+          "statement": "ب) أجب عن أحد الفرعين:",
+          "points": [
+            {
+              "text": "1_ تُقسّم النباتات بحسب حاجتها للمدة الضوئية لعملية التزهير اذكر ذلك"
+            },
+            {
+              "text": "2_ للفسفور عدة مصادر وضّح ذلك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio4f-q6",
+      "paperId": "biology-prep4sci-final-2025",
+      "order": 6,
+      "statement": "اختر أحد الفرعين:",
+      "points": [
+        {
+          "text": "1- الصفات العامة للأسماك (خمس فقط)"
+        },
+        {
+          "text": "2- الصفات العامة للطيور (خمس فقط)"
+        }
+      ]
+    },
+    {
+      "id": "math4s-q1",
+      "paperId": "math-prep4sci-final-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "أ) حل المعادلة الآتية: $|2x+1|=x$"
+        },
+        {
+          "statement": "ب) رتّب الجذور الصماء الآتية تصاعدياً: $\\sqrt[6]{147}$ ، $\\sqrt{5}$ ، $\\sqrt[3]{15}$"
+        }
+      ]
+    },
+    {
+      "id": "math4s-q2",
+      "paperId": "math-prep4sci-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "أ) إذا كانت $A=(-2,5)$ ، $B=\\{x:x\\leq 1\\}$ أوجد $A\\cap B$ ، $A-B$ ، $B-A$"
+        },
+        {
+          "statement": "ب) أوجد معادلة المستقيم الموازي لمحور السينات ويمر بالنقطة (-1 ، 2)"
+        }
+      ]
+    },
+    {
+      "id": "math4s-q3",
+      "paperId": "math-prep4sci-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "أ) جد أوسع مجال للدوال الآتية: $F(X)=\\frac{1}{\\sqrt{X-7}}$ ، $F(X)=\\frac{2X-1}{X^2-9}$"
+        },
+        {
+          "statement": "ب) إذا كانت $A(2,3)$ ، $B(-3,b)$ جد قيمة $b$ إذا كان $M_{AB}=\\frac{1}{2}$"
+        }
+      ]
+    },
+    {
+      "id": "math4s-q4",
+      "paperId": "math-prep4sci-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "أ) طائرة ورقية طول خيطها 20m وارتفاعها عن الأرض $10\\sqrt{3}$ m، أوجد الزاوية التي يصنعها الخيط مع الأرض"
+        },
+        {
+          "statement": "ب) أوجد الميل والجزء المقطوع من محور السينات للمستقيم الذي معادلته $8y=4x+16$"
+        }
+      ]
+    },
+    {
+      "id": "math4s-q5",
+      "paperId": "math-prep4sci-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "أ) أوجد مساحة قطاع دائري طول قوسه 8cm وطول نصف قطر دائرته 3cm ثم أوجد محيطه"
+        },
+        {
+          "statement": "ب) حل المعادلة: $\\frac{x^2+5x+4}{3}=27$"
+        }
+      ]
+    },
+    {
+      "id": "math4s-q6",
+      "paperId": "math-prep4sci-final-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "أ) برهن باستخدام الميل أن المثلث الذي رؤوسه $A(3,-1)$ هو قائم الزاوية في B ، $B(10,4)$ ، $C(5,11)$"
+        },
+        {
+          "statement": "ب) وجد راصد أن زاوية ارتفاع قمة مئذنة من نقطة تبعد 8m عن قاعدتها تساوي 30° فما ارتفاع المئذنة"
+        }
+      ]
+    },
+    {
+      "id": "math4l-q1",
+      "paperId": "math-prep4lit-final-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "(A) إذا كان Y يتغير طردياً تبعاً لـ X وكان Y=15 و X=7 فجد قيمة X عندما يكون Y=30 (10 درجة)"
+        },
+        {
+          "statement": "(B) زاوية مركزية قياسها 60° فما طول القوس الذي تقابله إذا كان طول نصف قطر دائرتها 9 سم؟ (10 درجة)"
+        }
+      ]
+    },
+    {
+      "id": "math4l-q2",
+      "paperId": "math-prep4lit-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "(A) جد مجموعة حل متراجحة القيمة المطلقة ثم ارسمها في مستقيم الأعداد: $|X-2|>5$ (10 درجة)"
+        },
+        {
+          "statement": "(B) جد الوسط الحسابي والوسيط والمنوال للبيانات التالية: 5 ، 8 ، 9 ، 11 ، 12 (10 درجة)"
+        }
+      ]
+    },
+    {
+      "id": "math4l-q3",
+      "paperId": "math-prep4lit-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "(A) جد قيمة: $\\frac{3}{4}tan^2 30° + 2sin60° + 3tan45° + cos^2 30° - tan60°$ (10 درجة)"
+        },
+        {
+          "statement": "(B) احسب الانحراف المعياري للقيم الآتية: 23 ، 28 ، 24 ، 32 ، 21 ، 25 ، 34 ، 29 (10 درجة)"
+        }
+      ]
+    },
+    {
+      "id": "math4l-q4",
+      "paperId": "math-prep4lit-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "(A) إذا علمت أن $cosC=\\frac{5}{13}$ في المثلث ABC القائم الزاوية في B جد $cosA$ ، $sinA$ ، $tanC$ (10 درجة)"
+        },
+        {
+          "statement": "(B) بيّن نوع جذري المعادلة الآتية ثم جد مجموعة الحل إن أمكن: $3X^2-7X+2=0$ (10 درجة)"
+        }
+      ]
+    },
+    {
+      "id": "math4l-q5",
+      "paperId": "math-prep4lit-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "(A) جد معادلة المستقيم الذي يمر من النقطة (1 ، -2) ويوازي المستقيم $3y-2x+7=0$ (10 درجة)"
+        },
+        {
+          "statement": "(B) جد مجموعة حل النظام في R: (1) $X^2+y^2=25$ (2) $X^2+y^2+2x+2y=39$ (10 درجة)"
+        }
+      ]
+    },
+    {
+      "id": "math4l-q6",
+      "paperId": "math-prep4lit-final-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "(A) حوّل إلى التقدير الستيني أو التقدير الدائري (أ) 40° ، (ب) 75° ، (ج) 2.6π (10 درجة)"
+        },
+        {
+          "statement": "(B) جد قيمة ما يأتي، مع الرسم على مستقيم الأعداد: (1) $[3,8]\\cap[1,6]$ (2) $\\{x:x>-3\\}\\cup[-5,2)$ (10 درجة)"
+        }
+      ]
+    },
+    {
+      "id": "geo4f-q1",
+      "paperId": "geography-prep4lit-final-2025",
+      "order": 1,
+      "statement": "س1 (20 درجة): عرّف خمساً مما يأتي:",
+      "points": [
+        {
+          "text": "1- الفكر الجغرافي"
+        },
+        {
+          "text": "2- الفينيقيون"
+        },
+        {
+          "text": "3- الاستشعار عن بعد"
+        },
+        {
+          "text": "4- نظم المعلومات الجغرافية"
+        },
+        {
+          "text": "5- مقياس الرسم"
+        },
+        {
+          "text": "6- الإسقاط"
+        }
+      ]
+    },
+    {
+      "id": "geo4f-q2",
+      "paperId": "geography-prep4lit-final-2025",
+      "order": 2,
+      "statement": "س2 (20 درجة): اذكر خصائص التبويب {التصنيف الجيد} مع الشرح بالتفصيل"
+    },
+    {
+      "id": "geo4f-q3",
+      "paperId": "geography-prep4lit-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "أ/ ما هي الأسس التي من خلالها يمكن تصنيف البيانات المتصلة عن البيانات الغير متصلة"
+        },
+        {
+          "statement": "ب/ اشرح بشكل مفصل بداعة العراقيون القدماء في جمال {الخرائط}"
+        }
+      ]
+    },
+    {
+      "id": "geo4f-q4",
+      "paperId": "geography-prep4lit-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "أ/ اذكر إنجازات المصريين القدماء على صعيد الظواهر الفلكية ومحاولة تفسيرها"
+        },
+        {
+          "statement": "ب/ عدّد فقط العوامل التي أسهمت في ظهور وتطور علم الجغرافية عند العرب المسلمين"
+        }
+      ]
+    },
+    {
+      "id": "geo4f-q5",
+      "paperId": "geography-prep4lit-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "أ/ يمكن تصنيف ما يحصل عليه الباحث أو الدارس من الحقل الميداني بعدة خطوات اشرح طريقة [جمع العينات على اختلاف أنواعها]"
+        },
+        {
+          "statement": "ب/ عدّد مع الشرح الألوان الأساسية المستخدمة في رسم الخرائط"
+        }
+      ]
+    },
+    {
+      "id": "geo4f-q6",
+      "paperId": "geography-prep4lit-final-2025",
+      "order": 6,
+      "statement": "س6 (20 درجة): أجب عن فرعين فقط:",
+      "branches": [
+        {
+          "statement": "أ/ هنالك بعض التعاريف بعلم الجغرافية اذكرها بالتفصيل"
+        },
+        {
+          "statement": "ب/ عدّد خمساً فقط من خطوات البحث العلمي الجغرافي"
+        },
+        {
+          "statement": "ج/ تُقسّم المساقط من حيث المساحة المراد تمثيلها إلى ثلاثة أقسام اذكرها مع الشرح"
+        }
+      ]
+    },
+    {
+      "id": "comp4s-q1",
+      "paperId": "computer-prep4sci-mid-2025",
+      "order": 1,
+      "statement": "س1 (15 درجة): عرّف ما يأتي (الإجابة عن 3 فقط):",
+      "points": [
+        {
+          "text": "1- الصيانة التكيفية"
+        },
+        {
+          "text": "2- شريط العنوان"
+        },
+        {
+          "text": "3- صيانة الحاسوب"
+        },
+        {
+          "text": "4- برنامج ms power point"
+        },
+        {
+          "text": "5- إدارة القرص الصلب"
+        }
+      ]
+    },
+    {
+      "id": "comp4s-q2",
+      "paperId": "computer-prep4sci-mid-2025",
+      "order": 2,
+      "statement": "س2 (15 درجة): ما تبويب home في برنامج العروض التقديمية ms power point؟ وما المجموعات التي يحتويها؟"
+    },
+    {
+      "id": "comp4s-q3",
+      "paperId": "computer-prep4sci-mid-2025",
+      "order": 3,
+      "statement": "س3 (15 درجة): املأ الفراغات التالية بما يناسبها (5 فقط):",
+      "points": [
+        {
+          "text": "1- لإزالة ملفات نظام التشغيل القديمة من الحاسوب نستخدم الأمر..........."
+        },
+        {
+          "text": "2- ............ هي العناية بالمكونات المادية للحاسوب تجنباً لحدوث أي خلل في عمل الحاسوب"
+        },
+        {
+          "text": "3- إن جفاف معجون التبريد الذي يوضع فوق المبرد الحراري للمعالج في بعض أنواع الحواسيب يسبب ......"
+        },
+        {
+          "text": "4- المنطقة التي تتيح بناء الشريحة الظاهرة غالباً تسمى ..............."
+        },
+        {
+          "text": "5- يُستخدم الأمر new slide لـ..........."
+        },
+        {
+          "text": "6- عند عدم التحكم بمؤشر الفأرة بسهولة فإنه يدل على وجود عطل في ..............."
+        }
+      ]
+    },
+    {
+      "id": "comp4s-q4",
+      "paperId": "computer-prep4sci-mid-2025",
+      "order": 4,
+      "statement": "س4 (15 درجة): ضع علامة (√) أمام العبارة الصحيحة وعلامة (X) أمام العبارة الخاطئة (الإجابة عن 5 فقط):",
+      "points": [
+        {
+          "text": "1- العرض الصامت هو العرض الذي يحتوي على صور"
+        },
+        {
+          "text": "2- الإجراءات التي تركز في إزالة الأعطال عن مكونات الحاسوب تمثل صيانة وقائية"
+        },
+        {
+          "text": "3- يُستخدم الأمر copy لقطع نص أو كائن محدد"
+        },
+        {
+          "text": "4- من طرائق صيانة البرمجيات هي تحديث نظام التشغيل windows بشكل منتظم"
+        },
+        {
+          "text": "5- يسبب ارتفاع درجة الحرارة عطلاً في المعالج"
+        },
+        {
+          "text": "6- مجموعة يتم عن طريقها تحديد التوقيتات الخاصة بعرض الحركة للكائنات داخل الشرائح هي مجموعة timing"
+        }
+      ]
+    },
+    {
+      "id": "comp4s-q5",
+      "paperId": "computer-prep4sci-mid-2025",
+      "order": 5,
+      "statement": "س5 (15 درجة): عدّد مكونات الواجهة الرئيسية لنافذة برنامج ms power point؟"
+    },
+    {
+      "id": "comp4l-q1",
+      "paperId": "computer-prep4lit-mid-2025",
+      "order": 1,
+      "statement": "س1 (15 درجة): عرّف ما يأتي (الإجابة عن 3 فقط):",
+      "points": [
+        {
+          "text": "1- الصيانة التكيفية"
+        },
+        {
+          "text": "2- شريط العنوان"
+        },
+        {
+          "text": "3- صيانة الحاسوب"
+        },
+        {
+          "text": "4- برنامج ms power point"
+        },
+        {
+          "text": "5- إدارة القرص الصلب"
+        }
+      ]
+    },
+    {
+      "id": "comp4l-q2",
+      "paperId": "computer-prep4lit-mid-2025",
+      "order": 2,
+      "statement": "س2 (15 درجة): ما تبويب home في برنامج العروض التقديمية ms power point؟ وما المجموعات التي يحتويها؟"
+    },
+    {
+      "id": "comp4l-q3",
+      "paperId": "computer-prep4lit-mid-2025",
+      "order": 3,
+      "statement": "س3 (15 درجة): املأ الفراغات التالية بما يناسبها (5 فقط):",
+      "points": [
+        {
+          "text": "1- لإزالة ملفات نظام التشغيل القديمة من الحاسوب نستخدم الأمر..........."
+        },
+        {
+          "text": "2- ............ هي العناية بالمكونات المادية للحاسوب تجنباً لحدوث أي خلل في عمل الحاسوب"
+        },
+        {
+          "text": "3- إن جفاف معجون التبريد الذي يوضع فوق المبرد الحراري للمعالج في بعض أنواع الحواسيب يسبب ......"
+        },
+        {
+          "text": "4- المنطقة التي تتيح بناء الشريحة الظاهرة غالباً تسمى ..............."
+        },
+        {
+          "text": "5- يُستخدم الأمر new slide لـ..........."
+        },
+        {
+          "text": "6- عند عدم التحكم بمؤشر الفأرة بسهولة فإنه يدل على وجود عطل في ..............."
+        }
+      ]
+    },
+    {
+      "id": "comp4l-q4",
+      "paperId": "computer-prep4lit-mid-2025",
+      "order": 4,
+      "statement": "س4 (15 درجة): ضع علامة (√) أمام العبارة الصحيحة وعلامة (X) أمام العبارة الخاطئة (الإجابة عن 5 فقط):",
+      "points": [
+        {
+          "text": "1- العرض الصامت هو العرض الذي يحتوي على صور"
+        },
+        {
+          "text": "2- الإجراءات التي تركز في إزالة الأعطال عن مكونات الحاسوب تمثل صيانة وقائية"
+        },
+        {
+          "text": "3- يُستخدم الأمر copy لقطع نص أو كائن محدد"
+        },
+        {
+          "text": "4- من طرائق صيانة البرمجيات هي تحديث نظام التشغيل windows بشكل منتظم"
+        },
+        {
+          "text": "5- يسبب ارتفاع درجة الحرارة عطلاً في المعالج"
+        },
+        {
+          "text": "6- مجموعة يتم عن طريقها تحديد التوقيتات الخاصة بعرض الحركة للكائنات داخل الشرائح هي مجموعة timing"
+        }
+      ]
+    },
+    {
+      "id": "comp4l-q5",
+      "paperId": "computer-prep4lit-mid-2025",
+      "order": 5,
+      "statement": "س5 (15 درجة): عدّد مكونات الواجهة الرئيسية لنافذة برنامج ms power point؟"
     }
   ]
 }
