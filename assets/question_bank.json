@@ -143,6 +143,116 @@
       "source": "ورقة مدرسية مصوّرة — موقع الأستاذ أحمد مهدي",
       "sourceUrl": "https://www.amsebehm2017.com/2025/01/2025_96.html",
       "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط، لكل سؤال 20 درجة."
+    },
+    {
+      "id": "math-middle1-final-2025-a",
+      "grade": "middle1",
+      "subject": "الرياضيات",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الرياضيات نهاية السنة — الأول المتوسط 2025 (شعبتا أ-ب)",
+      "source": "ثانوية الأحرار للبنين للعام الدراسي 2024/2025 — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/search/label/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9%20%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%88%D9%84%20%D9%85%D8%AA%D9%88%D8%B3%D8%B7",
+      "instruction": "أجب عن خمسة أسئلة، لكل سؤال 20 درجة."
+    },
+    {
+      "id": "math-middle1-final-2025-c",
+      "grade": "middle1",
+      "subject": "الرياضيات",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الرياضيات نهاية السنة — الأول المتوسط 2025 (شعبة ج)",
+      "source": "ثانوية الأحرار للبنين للعام الدراسي 2024/2025 — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/search/label/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9%20%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%88%D9%84%20%D9%85%D8%AA%D9%88%D8%B3%D8%B7",
+      "instruction": "أجب عن خمسة أسئلة، لكل سؤال 20 درجة."
+    },
+    {
+      "id": "arabic-middle1-final-2025",
+      "grade": "middle1",
+      "subject": "اللغة العربية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة اللغة العربية نهاية السنة — الأول المتوسط 2025",
+      "source": "ثانوية الأحرار للبنين للعام الدراسي 2024/2025 — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/search/label/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9%20%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%88%D9%84%20%D9%85%D8%AA%D9%88%D8%B3%D8%B7",
+      "instruction": "الإنشاء: اكتب في أحد الموضوعين (30 درجة). القواعد (35 درجة). الإملاء (10 درجات)."
+    },
+    {
+      "id": "islamic-middle1-final-2025",
+      "grade": "middle1",
+      "subject": "التربية الإسلامية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة التربية الإسلامية نهاية السنة — الأول المتوسط 2025",
+      "source": "ثانوية الأحرار للبنين للعام الدراسي 2024/2025 — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2026/04/2025.html",
+      "instruction": "أحكام التلاوة (10 درجات)، الحفظ (20 درجة)، التفسير (10 درجات)، الحديث (10 درجات)."
+    },
+    {
+      "id": "english-middle1-final-2025",
+      "grade": "middle1",
+      "subject": "اللغة الإنكليزية",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة اللغة الإنكليزية نهاية السنة — الأول المتوسط 2025",
+      "source": "نموذج امتحان نهاية السنة مع الحلول النموذجية — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/04/english-final-exam-with1th_01889748892.html",
+      "instruction": "Answer 5 only where stated."
+    },
+    {
+      "id": "social-middle1-final-2025",
+      "grade": "middle1",
+      "subject": "الاجتماعيات",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الاجتماعيات نهاية السنة — الأول المتوسط 2025",
+      "source": "ثانوية الأحرار للبنين للعام الدراسي 2024/2025 — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/search/label/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9%20%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%88%D9%84%20%D9%85%D8%AA%D9%88%D8%B3%D8%B7",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط، لكل سؤال 20 درجة."
+    },
+    {
+      "id": "bio-middle1-final-2025",
+      "grade": "middle1",
+      "subject": "الأحياء",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الأحياء نهاية السنة — الأول المتوسط 2025",
+      "source": "ثانوية الأحرار للبنين للعام الدراسي 2024/2025 — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_39.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط، لكل سؤال 20 درجة."
+    },
+    {
+      "id": "chem-middle1-final-2025",
+      "grade": "middle1",
+      "subject": "الكيمياء",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الكيمياء نهاية السنة — الأول المتوسط 2025",
+      "source": "ثانوية الأحرار للبنين للعام الدراسي 2024/2025 — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_54.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط، لكل سؤال 20 درجة."
+    },
+    {
+      "id": "chem-middle1-final-2025-b",
+      "grade": "middle1",
+      "subject": "الكيمياء",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الكيمياء نهاية السنة — الأول المتوسط 2025 (نموذج ثانٍ)",
+      "source": "متوسطة ملاك للبنات — التاريخ: 12/5/2025",
+      "sourceUrl": "https://www.amsebehm2017.com/search/label/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9%20%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%88%D9%84%20%D9%85%D8%AA%D9%88%D8%B3%D8%B7",
+      "instruction": "ملاحظة: الإجابة على أربعة أسئلة."
+    },
+    {
+      "id": "physics-middle1-final-2025",
+      "grade": "middle1",
+      "subject": "الفيزياء",
+      "examType": "finalYear",
+      "year": 2025,
+      "title": "أسئلة الفيزياء نهاية السنة — الأول المتوسط 2025",
+      "source": "ثانوية الأحرار للبنين للعام الدراسي 2024/2025 — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/05/2025_34.html",
+      "instruction": "الإجابة عن خمس أسئلة فقط، لكل سؤال 20 درجة."
     }
   ],
   "questions": [
@@ -2088,6 +2198,1423 @@
         },
         {
           "statement": "حدّد بعض الأدلة التي تشير إلى حدوث تغيّر كيميائي؟"
+        }
+      ]
+    },
+    {
+      "id": "math-middle1-final-2025-a-q1",
+      "paperId": "math-middle1-final-2025-a",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "أ) أوجد المساحة الجانبية والمساحة الكلية لمكعب طول حرفه 12cm."
+        },
+        {
+          "statement": "ب) أوجد حجم متوازي سطوح قاعدته مربعة الشكل طول ضلعها 8cm وارتفاعه 10cm."
+        }
+      ]
+    },
+    {
+      "id": "math-middle1-final-2025-a-q2",
+      "paperId": "math-middle1-final-2025-a",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "أ) أوجد مجموع قياس الزوايا الداخلية في مضلّع سداسي منتظم."
+        },
+        {
+          "statement": "ب) أوجد المساحة الكلية لمتوازي مستطيلات أبعاده 8cm و4cm و3cm."
+        }
+      ]
+    },
+    {
+      "id": "math-middle1-final-2025-a-q3",
+      "paperId": "math-middle1-final-2025-a",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "أ) أوجد مساحة مثلث قاعدته 4x وارتفاعه 8y."
+        },
+        {
+          "statement": "ب) أوجد حاصل ضرب (6xy)(3zw)."
+        }
+      ]
+    },
+    {
+      "id": "math-middle1-final-2025-a-q4",
+      "paperId": "math-middle1-final-2025-a",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "أ) اطرح 15xwz من 15xyz."
+        },
+        {
+          "statement": "ب) أوجد ناتج جمع الحدود المتشابهة {18WZ²، 24WZ²، 6WZ²}."
+        }
+      ]
+    },
+    {
+      "id": "math-middle1-final-2025-a-q5",
+      "paperId": "math-middle1-final-2025-a",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "أ) أوجد قيمة العبارة |-8| + X² − 99 عند X = 9."
+        },
+        {
+          "statement": "ب) أوجد طول وتر مثلث قائم الزاوية ضلعاه القائمان 12cm و5cm."
+        }
+      ]
+    },
+    {
+      "id": "math-middle1-final-2025-a-q6",
+      "paperId": "math-middle1-final-2025-a",
+      "order": 6,
+      "statement": "جد ناتج ما يأتي:",
+      "points": [
+        {
+          "text": "أ) (-4.5) + (-2.9)"
+        },
+        {
+          "text": "ب) 5/4 − 11/6"
+        },
+        {
+          "text": "ج) 4.25 × (-3)"
+        },
+        {
+          "text": "د) (−9/4) ÷ (−12/5)"
+        }
+      ]
+    },
+    {
+      "id": "math-middle1-final-2025-c-q1",
+      "paperId": "math-middle1-final-2025-c",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "أ) اكتب الأعداد الآتية بالصورة العلمية أو الرقمية:",
+          "marks": 10,
+          "points": [
+            {
+              "text": "3 × 10⁹"
+            },
+            {
+              "text": "160000"
+            },
+            {
+              "text": "52 × 10⁵"
+            },
+            {
+              "text": "2000000000"
+            }
+          ]
+        },
+        {
+          "statement": "ب) لتكن الدالة: ص = س² + 4س + 1. أكمل جدول المدخلات والمخرجات للمدخلات {2، 4، 6، 8}."
+        }
+      ]
+    },
+    {
+      "id": "math-middle1-final-2025-c-q2",
+      "paperId": "math-middle1-final-2025-c",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "أ) حل المعادلة: 7X − 2 = 2X + √64."
+        },
+        {
+          "statement": "ب) سيارة ثمنها 10 ملايين دينار، بيعت بزيادة ربح 10%، فما مقدار الربح؟"
+        }
+      ]
+    },
+    {
+      "id": "math-middle1-final-2025-c-q3",
+      "paperId": "math-middle1-final-2025-c",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "أ) اكتب كلّاً مما يأتي عبارة جبرية:",
+          "points": [
+            {
+              "text": "أكثر من M بستة عشر"
+            },
+            {
+              "text": "أقل من L بعشرة"
+            },
+            {
+              "text": "أربعة أمثال (F + 6)"
+            },
+            {
+              "text": "K − 3 مقسوم على 8"
+            }
+          ]
+        },
+        {
+          "statement": "ب) ثمن 15 كرسياً 105,000 دينار، فكم كرسياً نحصل عليه بمبلغ 140,000 دينار؟"
+        }
+      ]
+    },
+    {
+      "id": "math-middle1-final-2025-c-q4",
+      "paperId": "math-middle1-final-2025-c",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "أ) اكتب الأعداد الآتية بالصيغة النسبية:",
+          "points": [
+            {
+              "text": "0.3"
+            },
+            {
+              "text": "4⅔"
+            },
+            {
+              "text": "7.45"
+            },
+            {
+              "text": "6"
+            },
+            {
+              "text": "17%"
+            }
+          ]
+        },
+        {
+          "statement": "ب) ربحٌ قدره 150,000 دينار قُسّم بين سامر وعمار بنسبة 4:6، فما حصة كلٍّ منهما؟"
+        }
+      ]
+    },
+    {
+      "id": "math-middle1-final-2025-c-q5",
+      "paperId": "math-middle1-final-2025-c",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "أ) أوجد مجموعة حل المتباينة: 7(2y + 6) < √35."
+        },
+        {
+          "statement": "ب) مثّل على المستوى الإحداثي:",
+          "points": [
+            {
+              "text": "X > −2"
+            },
+            {
+              "text": "X < 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-middle1-final-2025-c-q6",
+      "paperId": "math-middle1-final-2025-c",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "أ) سعر ساعة 50,000 دينار وعُمل بتخفيض 20%، أوجد السعر بعد التخفيض."
+        },
+        {
+          "statement": "ب) أوجد ناتج: 56 ÷ 7 + 3 × (−8) − 2 × 13."
+        }
+      ]
+    },
+    {
+      "id": "arabic-middle1-final-2025-q1",
+      "paperId": "arabic-middle1-final-2025",
+      "order": 1,
+      "statement": "الإنشاء: اكتب في أحد الموضوعين الآتيين:",
+      "marks": 30,
+      "points": [
+        {
+          "text": "1- قال تعالى: ﴿وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ﴾ تكلّم عن أخلاق النبي (ﷺ) وصفاته منطلقاً من الآية الكريمة."
+        },
+        {
+          "text": "2- قال الشاعر: الأمُّ مدرسةٌ إذا أعددتَها أعددتَ شعباً طيّبَ الأعراقِ — ما دور الأم في المجتمع من الناحية التربوية والتعليمية؟"
+        }
+      ]
+    },
+    {
+      "id": "arabic-middle1-final-2025-q2",
+      "paperId": "arabic-middle1-final-2025",
+      "order": 2,
+      "statement": "القواعد:",
+      "marks": 35,
+      "branches": [
+        {
+          "statement": "س1/ استخرج الأعلام وبيّن نوعها:",
+          "marks": 10,
+          "points": [
+            {
+              "text": "قال تعالى: ﴿وَوَهَبْنَا لَهُ إِسْحَاقَ وَيَعْقُوبَ نَافِلَةً وَكُلًّا جَعَلْنَا صَالِحِينَ﴾"
+            },
+            {
+              "text": "في مسلة حمورابي وُضعت أقدَمُ القوانين"
+            },
+            {
+              "text": "زها حديد معمارية عراقية مشهورة"
+            },
+            {
+              "text": "حضر أبو طالب الاجتماع"
+            },
+            {
+              "text": "جنائن بابل المعلقة إحدى عجائب الدنيا"
+            }
+          ]
+        },
+        {
+          "statement": "س2/أ) أعرب ما تحته خطّ لإحدى الجملتين:",
+          "marks": 4,
+          "points": [
+            {
+              "text": "إن تدرسْ خيرٌ لك"
+            },
+            {
+              "text": "وأحسنُ منك لم ترَ قطُّ عيني وأجملَ منك لم تلدِ النساءُ"
+            }
+          ]
+        },
+        {
+          "statement": "س2/ب) أدخل أحد أدوات الجزم على الكلمات الآتية وغيّر ما يلزم تغييره:",
+          "marks": 4,
+          "points": [
+            {
+              "text": "{يدعو – يسعى – يرمي – يكتب}"
+            },
+            {
+              "text": "{لا تقل كلمة سوء}"
+            },
+            {
+              "text": "{لنقل كلمة خير}"
+            }
+          ]
+        },
+        {
+          "statement": "س3/أ) ما الفرق بين الجملتين الآتيتين من حيث المعنى؟",
+          "marks": 5
+        },
+        {
+          "statement": "س3/ب) حوّل الأفعال الآتية إلى أفعال أمر مبيّنةً علامةَ بنائها:",
+          "marks": 6,
+          "points": [
+            {
+              "text": "{تفهم – ينتهج – ينتظر}"
+            }
+          ]
+        },
+        {
+          "statement": "س3/ج) حوّل الفاعل في الجمل الآتية بحسب المطلوب:",
+          "marks": 6,
+          "points": [
+            {
+              "text": "خدم الجنديُّ وطنه (مثنى مذكر)"
+            },
+            {
+              "text": "الصادقون ينصرون الفضيلة (مفرد مذكر)"
+            },
+            {
+              "text": "يحرص العراقيُّ على حفظ تراثه (مفرد مؤنث)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arabic-middle1-final-2025-q3",
+      "paperId": "arabic-middle1-final-2025",
+      "order": 3,
+      "statement": "الإملاء: أجب عما يأتي:",
+      "marks": 10,
+      "branches": [
+        {
+          "statement": "عرّف التاء المربوطة والتاء المبسوطة مع ذكر مثال لكل واحدة."
+        },
+        {
+          "statement": "لماذا لم تلحق ألف التفريق الكلمات الآتية؟",
+          "marks": 5,
+          "points": [
+            {
+              "text": "{ينمو – العفو – يرجو}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "islamic-middle1-final-2025-q1",
+      "paperId": "islamic-middle1-final-2025",
+      "order": 1,
+      "statement": "أحكام التلاوة:",
+      "marks": 10,
+      "points": [
+        {
+          "text": "أعرِف المدَّ، وما هي حروفه؟"
+        }
+      ]
+    },
+    {
+      "id": "islamic-middle1-final-2025-q2",
+      "paperId": "islamic-middle1-final-2025",
+      "order": 2,
+      "statement": "الحفظ: أجب عن أحد الفرعين:",
+      "marks": 20,
+      "branches": [
+        {
+          "statement": "أ) اكتب ما تحفظ من سورة الانفطار من قوله تعالى: ﴿إذا السماء انفطرت........ ما شاء ركبك﴾"
+        },
+        {
+          "statement": "ب) اكتب ما تحفظ من سورة الفجر من قوله تعالى: ﴿والفجر........ إن ربك لبالمرصاد﴾"
+        }
+      ]
+    },
+    {
+      "id": "islamic-middle1-final-2025-q3",
+      "paperId": "islamic-middle1-final-2025",
+      "order": 3,
+      "statement": "التفسير:",
+      "marks": 10,
+      "branches": [
+        {
+          "statement": "أ) أعطِ معاني خمسٍ من الكلمات الآتية (خمس فقط):",
+          "points": [
+            {
+              "text": "وليالٍ عشر"
+            },
+            {
+              "text": "الوزر"
+            },
+            {
+              "text": "قتل"
+            },
+            {
+              "text": "ويل"
+            },
+            {
+              "text": "انفطرت"
+            },
+            {
+              "text": "حيثما كنت"
+            },
+            {
+              "text": "الحسد"
+            }
+          ]
+        },
+        {
+          "statement": "ب) من هم أصحاب الأخدود؟ وماذا أعدّ الله لهم؟"
+        }
+      ]
+    },
+    {
+      "id": "islamic-middle1-final-2025-q4",
+      "paperId": "islamic-middle1-final-2025",
+      "order": 4,
+      "statement": "الحديث: أجب عن أحد الفرعين:",
+      "marks": 10,
+      "branches": [
+        {
+          "statement": "أ) اكتب حديثاً نبوياً شريفاً في (النهي عن الحسد)."
+        },
+        {
+          "statement": "ب) اكتب حديثاً نبوياً شريفاً في (تقوى الله وحسن معاملة الناس)."
+        }
+      ]
+    },
+    {
+      "id": "islamic-middle1-final-2025-q5",
+      "paperId": "islamic-middle1-final-2025",
+      "order": 5,
+      "statement": "أجب عن فرعين فقط:",
+      "marks": 20,
+      "branches": [
+        {
+          "statement": "أ) ما أنواع العبادات؟ اذكرها مع الأمثلة."
+        },
+        {
+          "statement": "ب) عدّد النجاسات (5 فقط)."
+        },
+        {
+          "statement": "ج) ما شروط الوضوء؟"
+        }
+      ]
+    },
+    {
+      "id": "islamic-middle1-final-2025-q6",
+      "paperId": "islamic-middle1-final-2025",
+      "order": 6,
+      "statement": "أجب عن فرعين فقط:",
+      "marks": 20,
+      "branches": [
+        {
+          "statement": "أ) عرّف السخرية."
+        },
+        {
+          "statement": "ب) من أول شهيد في الإسلام؟"
+        },
+        {
+          "statement": "ج) اذكر آية قرآنية تأمرنا بطاعة الوالدين."
+        }
+      ]
+    },
+    {
+      "id": "english-middle1-final-2025-q1",
+      "paperId": "english-middle1-final-2025",
+      "order": 1,
+      "statement": "Q1-A) Read the following passage carefully and answer any (5) of the questions below:",
+      "body": "Molly was the only little girl on her street, but when she was eight years old, another girl came to live in the house opposite to hers. The new girl was eight years old too, and her name was Joan. Joan had two brothers. She didn’t go to the same school as Molly, but they soon began to play together after school. One day Joan came home, had her milk and cookies, and then went to Molly’s house. She said to her, “Hi, Molly. Will you come to my house to play? I’ve got a nice new game.” Molly answered, “I’m sorry Joan, but my mother won’t let me play with you today, because your brother Jim has a bad cold, and she doesn’t want me to get it, too.”",
+      "marks": 10,
+      "points": [
+        {
+          "text": "1. Molly and Joan play together at school. (True / False)"
+        },
+        {
+          "text": "2. Who was Jim?"
+        },
+        {
+          "text": "3. How many brothers does Joan have?"
+        },
+        {
+          "text": "4. Why didn’t Molly’s mother want her to play with Joan one day?"
+        },
+        {
+          "text": "5. Joan’s house is ……… to Molly’s. (Complete)"
+        },
+        {
+          "text": "6. When Molly was eight years old, she was the only girl on her street. (True / False)"
+        }
+      ]
+    },
+    {
+      "id": "english-middle1-final-2025-q2",
+      "paperId": "english-middle1-final-2025",
+      "order": 2,
+      "statement": "Q1-B) Answer (5) of the following questions using information from your textbook:",
+      "marks": 10,
+      "points": [
+        {
+          "text": "1. How many times has the writer been to Duhok?"
+        },
+        {
+          "text": "2. How did Ahmed get back to his hotel?"
+        },
+        {
+          "text": "3. In Spain, it is warm and dry in spring and autumn, hot in summer and cold and snowy in winter. (True / False)"
+        },
+        {
+          "text": "4. Yuki lives in a small town called … (Complete)"
+        },
+        {
+          "text": "5. How did the driver feel when he hit the boy?"
+        },
+        {
+          "text": "6. Where do these chopsticks come from? (Brazil / Canada / Singapore)"
+        }
+      ]
+    },
+    {
+      "id": "english-middle1-final-2025-q3",
+      "paperId": "english-middle1-final-2025",
+      "order": 3,
+      "statement": "Grammar and Functions",
+      "branches": [
+        {
+          "statement": "Q2-A) Do as required (Answer 5 only)",
+          "marks": 5,
+          "points": [
+            {
+              "text": "1. He goes to school on foot. (Question)"
+            },
+            {
+              "text": "2. Laith painted the house blue and white. (Make a question)"
+            },
+            {
+              "text": "3. Do you want to buy a computer? Do you want to buy a CD player? (Join use ‘or’)"
+            },
+            {
+              "text": "4. I (write) this letter five times and it’s still not right. (Present perfect)"
+            },
+            {
+              "text": "5. If Sami has enough money, he (buy) a new car. (Correct the verb)"
+            },
+            {
+              "text": "6. Suha (cook) dinner for us tonight. (Future continuous)"
+            }
+          ]
+        },
+        {
+          "statement": "Q2-B) Choose the correct answer. (Choose 5 only)",
+          "marks": 5,
+          "points": [
+            {
+              "text": "1. I don’t want to go to Syria. I have (gone / been) there twice so far."
+            },
+            {
+              "text": "2. Sumaia will go to England (next week / last week)"
+            },
+            {
+              "text": "3. Are you (study / studying) for the Geography exam?"
+            },
+            {
+              "text": "4. (Childrens’ / Children’s) clothes are more expensive than adult’s."
+            },
+            {
+              "text": "5. Russia is the (bigger / biggest) country in the world."
+            },
+            {
+              "text": "6. I gave this book to Layla, so the book is (his / hers)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english-middle1-final-2025-q4",
+      "paperId": "english-middle1-final-2025",
+      "order": 4,
+      "statement": "Vocabulary, Matching, Spelling and Punctuation",
+      "branches": [
+        {
+          "statement": "Q3-A) Complete the following sentences with the suitable words (5 only)",
+          "marks": 5,
+          "body": "(starving  fast  temples  horse  engine  police)",
+          "points": [
+            {
+              "text": "1. If a boat doesn’t have an ………., you can use these oars."
+            },
+            {
+              "text": "2. You can visit old ……… and pray at one of the biggest mosques in the world."
+            },
+            {
+              "text": "3. The ……… shouted at my father loudly when he drove too fast."
+            },
+            {
+              "text": "4. I haven’t eaten anything all day and now I’m ………"
+            },
+            {
+              "text": "5. The Arabian ……… is a lovely animal."
+            },
+            {
+              "text": "6. At the end of Ramadan, we break our ………"
+            }
+          ]
+        },
+        {
+          "statement": "Q3-B) Match the following (5 only)",
+          "marks": 5,
+          "points": [
+            {
+              "text": "1. Make — a) the floor"
+            },
+            {
+              "text": "2. Pick up — b) your room"
+            },
+            {
+              "text": "3. Help — c) in the kitchen"
+            },
+            {
+              "text": "4. Sweep — d) the table"
+            },
+            {
+              "text": "5. Tidy — e) the rubbish"
+            },
+            {
+              "text": "6. Lay — f) your bed"
+            }
+          ]
+        },
+        {
+          "statement": "Q3-C) Write the missing words or letters (5 only)",
+          "marks": 5,
+          "points": [
+            {
+              "text": "1. Try, trying ; cut, ………"
+            },
+            {
+              "text": "2. Wet X dry ; never X ………"
+            },
+            {
+              "text": "3. English, England ; Italian, ………"
+            },
+            {
+              "text": "4. 2nd, second ; 3rd, ………"
+            },
+            {
+              "text": "5. Bad, badly ; easy, ………"
+            },
+            {
+              "text": "6. Do, done ; give, ………"
+            }
+          ]
+        },
+        {
+          "statement": "Q3-D) Punctuation",
+          "marks": 5,
+          "points": [
+            {
+              "text": "(noora mother hasnt gone to turkey on an aeroplane)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english-middle1-final-2025-q5",
+      "paperId": "english-middle1-final-2025",
+      "order": 5,
+      "statement": "Q4) Story Time — Answer (5) of the following questions:",
+      "marks": 10,
+      "points": [
+        {
+          "text": "1. Swifts can fly for almost a year. (True / False)"
+        },
+        {
+          "text": "2. Why did Tom say, ‘But next time you come in my boat, you’ll wear a life jacket,’?"
+        },
+        {
+          "text": "3. Was Yassir happy that he went on the London eye?"
+        },
+        {
+          "text": "4. What happened to John Harper and his family?"
+        },
+        {
+          "text": "5. Rachel, Molly and Helen were nervous because they were …… (excited / scared / sad)"
+        },
+        {
+          "text": "6. Carrie found the key up on a tree branch. (True / False)"
+        }
+      ]
+    },
+    {
+      "id": "english-middle1-final-2025-q6",
+      "paperId": "english-middle1-final-2025",
+      "order": 6,
+      "statement": "Q5) Writing — Choose either A or B:",
+      "marks": 10,
+      "points": [
+        {
+          "text": "A. Write a short paragraph about Iraq. Write about the population, the industry, the agriculture and places to visit"
+        },
+        {
+          "text": "B. Write a story about a boy who tells lies."
+        }
+      ]
+    },
+    {
+      "id": "social-middle1-final-2025-q1",
+      "paperId": "social-middle1-final-2025",
+      "order": 1,
+      "statement": "س1/ عرّف مما يأتي (خمس فقط):",
+      "points": [
+        {
+          "text": "الحضارة"
+        },
+        {
+          "text": "لوكال"
+        },
+        {
+          "text": "سرجون الأكدي"
+        },
+        {
+          "text": "الكتابة المسمارية"
+        },
+        {
+          "text": "سيف بن ذي يزن"
+        },
+        {
+          "text": "الغساسنة"
+        }
+      ]
+    },
+    {
+      "id": "social-middle1-final-2025-q2",
+      "paperId": "social-middle1-final-2025",
+      "order": 2,
+      "statement": "س2/ املأ الفراغات الآتية (خمس فقط):",
+      "branches": [
+        {
+          "statement": "",
+          "points": [
+            {
+              "text": "1- سُميّ العصر الحجري القديم بعصر ........."
+            },
+            {
+              "text": "2- تعدّ ......... أقدم المستوطنات الزراعية في العراق والشرق الأدنى."
+            },
+            {
+              "text": "3- من أهم القوانين في حضارة بلاد الرافدين ......... و ........."
+            },
+            {
+              "text": "4- تم تحرير تدمر من حكم الروم سنة ......... على يد القائد ........."
+            },
+            {
+              "text": "5- يُعدّ ......... مؤسس الإمبراطورية المصرية ومحرّرها من الهكسوس."
+            },
+            {
+              "text": "6- ......... هي عملية معقدة يقوم بها الكهنة للمحافظة على جثة المتوفى من التلف."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-middle1-final-2025-q3",
+      "paperId": "social-middle1-final-2025",
+      "order": 3,
+      "statement": "س3/ علّل مما يأتي (خمس فقط):",
+      "points": [
+        {
+          "text": "1- تسمية العصور الحجرية بهذا الاسم."
+        },
+        {
+          "text": "2- قيام الحضارات بالقرب من ضفاف الأنهار."
+        },
+        {
+          "text": "3- إطلاق تسمية أرض السواد على العراق."
+        },
+        {
+          "text": "4- قيام ملوك بلاد الرافدين بتشريع القوانين قديماً."
+        },
+        {
+          "text": "5- بناء سدّ مأرب."
+        },
+        {
+          "text": "6- تمثّل البتراء موقعاً استراتيجياً مهماً."
+        }
+      ]
+    },
+    {
+      "id": "social-middle1-final-2025-q4",
+      "paperId": "social-middle1-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "س4/أ) عدّد أبرز الإبداعات القديمة التي أسهمت في نشوء وتطوّر الحضارات؟"
+        },
+        {
+          "statement": "س4/ب) ما هي أبرز نتائج العصر البابلي القديم؟"
+        }
+      ]
+    },
+    {
+      "id": "social-middle1-final-2025-q5",
+      "paperId": "social-middle1-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "س5/أ) مما يتألف المجتمع العراقي القديم؟ عدّدها مع الشرح."
+        },
+        {
+          "statement": "س5/ب) بماذا امتاز عصر المملكة الوسطى؟"
+        }
+      ]
+    },
+    {
+      "id": "social-middle1-final-2025-q6",
+      "paperId": "social-middle1-final-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "س6/أ) ما أهمية قيام دولة كندة في وسط الجزيرة العربية؟"
+        },
+        {
+          "statement": "س6/ب) ما هي مجالس الحكم في دولة تدمر؟ عدّدها مع الشرح."
+        }
+      ]
+    },
+    {
+      "id": "bio-middle1-final-2025-q1",
+      "paperId": "bio-middle1-final-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "س1/أ) من المسؤول عن (خمسة فقط):",
+          "points": [
+            {
+              "text": "1- التكاثر والنمو"
+            },
+            {
+              "text": "2- هضم الدهون"
+            },
+            {
+              "text": "3- سرعة تخثّر الدم"
+            },
+            {
+              "text": "4- انقسام الخلية"
+            },
+            {
+              "text": "5- إفراز الثايروكسين"
+            },
+            {
+              "text": "6- ربط ذراعي الكروماتيد"
+            }
+          ]
+        },
+        {
+          "statement": "س1/ب) ارسم مع التأشير مراحل الانقسام الخيطي في الخلية؟"
+        }
+      ]
+    },
+    {
+      "id": "bio-middle1-final-2025-q2",
+      "paperId": "bio-middle1-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "س2/أ) ضع كلمة صحّ أمام العبارة الصحيحة وكلمة خطأ أمام العبارة الخاطئة (خمسة فقط):",
+          "points": [
+            {
+              "text": "1- قُسّمت الكائنات الحية إلى خمس ممالك."
+            },
+            {
+              "text": "2- يبلغ عدد الكروموسومات في الخلايا الجنسية 46."
+            },
+            {
+              "text": "3- تفرز الغدة الكظرية هرمون الأدرينالين."
+            },
+            {
+              "text": "4- يبلغ عدد القواعد النيتروجينية أربعة فقط."
+            },
+            {
+              "text": "5- التراكيب المسؤولة عن المناعة هي الهرمونات."
+            },
+            {
+              "text": "6- أول من اخترع المجهر زاكارياس جانسن."
+            }
+          ]
+        },
+        {
+          "statement": "س2/ب) أجب عما يأتي:",
+          "points": [
+            {
+              "text": "1- على ماذا تنص نظرية الخلية؟"
+            },
+            {
+              "text": "2- عدّد الأجزاء الميكانيكية للمجهر الضوئي المركّب؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-middle1-final-2025-q3",
+      "paperId": "bio-middle1-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "س3/أ) عرّف أربعة مما يأتي:",
+          "points": [
+            {
+              "text": "1- المجهر"
+            },
+            {
+              "text": "2- الخلية"
+            },
+            {
+              "text": "3- اللانزيمات"
+            },
+            {
+              "text": "4- علم الوراثة"
+            },
+            {
+              "text": "5- الحامض الوراثي (DNA)"
+            }
+          ]
+        },
+        {
+          "statement": "س3/ب) تكلّم عن المبادئ الأساسية في علم التصنيف؟"
+        }
+      ]
+    },
+    {
+      "id": "bio-middle1-final-2025-q4",
+      "paperId": "bio-middle1-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "س4/أ) ارسم مع التأشير المكوّنات الرئيسة للخلية؟"
+        },
+        {
+          "statement": "س4/ب) املأ الفراغات الآتية (خمسة فقط):",
+          "points": [
+            {
+              "text": "1- البلاستيدات التي تعطي الأزهار والثمار ألوانها تسمى....."
+            },
+            {
+              "text": "2- أكثر المجاهر دقة....."
+            },
+            {
+              "text": "3- اللقاح الذي اكتشفه لويس باستور....."
+            },
+            {
+              "text": "4- ....... غشاء حيّ رقيق يتحكم بدخول المواد وخروجها."
+            },
+            {
+              "text": "5- خلايا جزر لانكرهانتز تفرز هرمون....."
+            },
+            {
+              "text": "6- سيدة الغدد في جسم الإنسان هي......"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-middle1-final-2025-q5",
+      "paperId": "bio-middle1-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "س5/أ) أجب عما يأتي:",
+          "points": [
+            {
+              "text": "1- على ماذا تنص نظرية الخلية؟"
+            },
+            {
+              "text": "2- عدّد الأجزاء الميكانيكية للمجهر الضوئي المركّب؟"
+            }
+          ]
+        },
+        {
+          "statement": "س5/ب) ما هي مساهمات لويس باستور في المجال الطبي؟"
+        }
+      ]
+    },
+    {
+      "id": "bio-middle1-final-2025-q6",
+      "paperId": "bio-middle1-final-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "س6/أ) لماذا اختار العالم مندل نبات البازلاء لإجراء تجاربه؟"
+        },
+        {
+          "statement": "س6/ب) قارن بين الغشاء البلازمي والنواة؟"
+        }
+      ]
+    },
+    {
+      "id": "chem-middle1-final-2025-q1",
+      "paperId": "chem-middle1-final-2025",
+      "order": 1,
+      "statement": "س1/ ما المقصود بكل مما يأتي (لخمس فقط):",
+      "points": [
+        {
+          "text": "1- الجدول الدوري"
+        },
+        {
+          "text": "2- الأيون"
+        },
+        {
+          "text": "3- النفط الخام"
+        },
+        {
+          "text": "4- تفاعل الاتحاد"
+        },
+        {
+          "text": "5- المعادلة الكيميائية"
+        },
+        {
+          "text": "6- الرابطة الأيونية"
+        }
+      ]
+    },
+    {
+      "id": "chem-middle1-final-2025-q2",
+      "paperId": "chem-middle1-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "س2/أ) أكمل العبارات التالية بما يناسبها (خمسة فقط):",
+          "marks": 10,
+          "points": [
+            {
+              "text": "1- ......... كل شيء في الكون له كتلة ويشغل مساحة."
+            },
+            {
+              "text": "2- مركّب صيغته الكيميائية تتألف من ذرّتي هيدروجين وذرة أكسجين هو ........."
+            },
+            {
+              "text": "3- بعض التفاعلات الكيميائية تنتج طاقة كهربائية مثل ........."
+            },
+            {
+              "text": "4- عنصر ......... يُستخدم في صناعة الخلايا الشمسية ورقائق الحاسبات."
+            },
+            {
+              "text": "5- ترتيب العناصر في الجدول الدوري بشكل أفقي يُدعى ........."
+            },
+            {
+              "text": "6- قد تؤدي التفاعلات الكيميائية إلى بعض الأضرار مثل ........."
+            }
+          ]
+        },
+        {
+          "statement": "س2/ب) بيّن بتجربة بسيطة تستدلّ بها على حدوث تفاعل كيميائي من تحرّر غاز:",
+          "marks": 10
+        }
+      ]
+    },
+    {
+      "id": "chem-middle1-final-2025-q3",
+      "paperId": "chem-middle1-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "س3/أ) علّل مما يأتي (ثلاث فقط):",
+          "marks": 12,
+          "points": [
+            {
+              "text": "1- سميّت عناصر الزمرة الثامنة بالعناصر الخاملة؟"
+            },
+            {
+              "text": "2- تمتاز المركّبات الأيونية بأن درجة انصهارها عالية؟"
+            },
+            {
+              "text": "3- تتشابه خواص الفلزات الموجودة في الزمرة الواحدة."
+            },
+            {
+              "text": "4- إهمال كتلة الإلكترون عند حساب كتلة الذرة."
+            }
+          ]
+        },
+        {
+          "statement": "س3/ب) ماذا نقصد بالتفاعل الكيميائي؟ ثم اذكر أهم الطرائق التي نستدلّ بها على حدوث تفاعل كيميائي (خمس فقط)."
+        }
+      ]
+    },
+    {
+      "id": "chem-middle1-final-2025-q4",
+      "paperId": "chem-middle1-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "س4/أ) ما الفرق بين الفلزات واللافلزات؟",
+          "marks": 12
+        },
+        {
+          "statement": "س4/ب) عبّر عن كلٍّ مما يأتي بمعادلات كيميائية موزونة (اثنان فقط):",
+          "marks": 8,
+          "points": [
+            {
+              "text": "كلور + صوديوم ← كلوريد الصوديوم"
+            },
+            {
+              "text": "كبريت + حديد ← كبريتيد الحديد"
+            },
+            {
+              "text": "يود + نحاس ← يوديد النحاس"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-middle1-final-2025-q5",
+      "paperId": "chem-middle1-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "س5/أ) اختر الإجابة الصحيحة لكلٍّ مما يأتي:",
+          "marks": 10,
+          "points": [
+            {
+              "text": "1- عدد ذرات الهيدروجين في مركّب NH₃ مساوٍ إلى {9 ذرات – 6 ذرات – 3 ذرات}"
+            },
+            {
+              "text": "2- عنصرٌ من العناصر التالية لا يُعتبر لافلزّاً {كبريت – نتروجين – حديد}"
+            },
+            {
+              "text": "3- نظير العنصر نوعٌ من العناصر الكيميائية التي {تتشابه في صفاتها – تتشابه في العدد الذري وتختلف في العدد الكتلي – تختلف في عدد المدارات}"
+            },
+            {
+              "text": "4- تكون المسافة البينية بين الجزيئات في الحالة الغازية {صغيرة جداً – لا توجد مسافات – كبيرة جداً}"
+            },
+            {
+              "text": "5- طريقة الفصل للمخاليط المحتوية على مادة صلبة ذائبة هي {الترشيح – التبخير – الطرد المركزي}"
+            }
+          ]
+        },
+        {
+          "statement": "س5/ب) ما أهمية العناصر التالية:",
+          "marks": 10,
+          "points": [
+            {
+              "text": "1- الألمنيوم"
+            },
+            {
+              "text": "2- الحديد"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-middle1-final-2025-q6",
+      "paperId": "chem-middle1-final-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "س6/أ) ذرة عنصرٍ عددها الذري = 13 وعددها الكتلي = 27: ما عدد الإلكترونات والبروتونات والنيوترونات في ذرته؟ وارسم ذرة/أيون هذا العنصر.",
+          "marks": 12
+        },
+        {
+          "statement": "س6/ب) اكتب الصيغة الكيميائية لكلٍّ مما يأتي (أربع فقط):",
+          "marks": 8,
+          "points": [
+            {
+              "text": "{بروميد البوتاسيوم – أوكسيد الفضة – فلوريد الألمنيوم – كلوريد الهيدروجين – هيدروكسيد الباريوم – كلوريد المغنيسيوم}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-middle1-final-2025-b-q1",
+      "paperId": "chem-middle1-final-2025-b",
+      "order": 1,
+      "statement": "س1/ عرّفي مما يأتي (خمس فقط):",
+      "marks": 25,
+      "points": [
+        {
+          "text": "1- علم الكيمياء"
+        },
+        {
+          "text": "2- المادة"
+        },
+        {
+          "text": "3- الجزيء"
+        },
+        {
+          "text": "4- الجدول الدوري"
+        },
+        {
+          "text": "5- الفلزات"
+        },
+        {
+          "text": "6- التفاعل الكيميائي"
+        }
+      ]
+    },
+    {
+      "id": "chem-middle1-final-2025-b-q2",
+      "paperId": "chem-middle1-final-2025-b",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "س2/أ) املئي الفراغات التالية (خمس فقط):",
+          "marks": 15,
+          "points": [
+            {
+              "text": "1- تسمّى المواد التي تذوب في الماء بالمواد الذائبة مثل ........."
+            },
+            {
+              "text": "2- أبسط ذرّة في الكون هي ........."
+            },
+            {
+              "text": "3- ......... هي كل مادة توجد في الطبيعة ولم يتدخل الإنسان في وجودها."
+            },
+            {
+              "text": "4- جميع الفلزات صلبة ما عدا ........."
+            },
+            {
+              "text": "5- رمز عنصر الكبريت ........."
+            },
+            {
+              "text": "6- من أضرار التفاعلات الكيميائية ........."
+            }
+          ]
+        },
+        {
+          "statement": "س2/ب) كيف نستدلّ على حدوث تفاعل كيميائي؟ عدّدي خمساً فقط.",
+          "marks": 10
+        }
+      ]
+    },
+    {
+      "id": "chem-middle1-final-2025-b-q3",
+      "paperId": "chem-middle1-final-2025-b",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "س3/أ) اختاري الإجابة الصحيحة (خمس مما يأتي):",
+          "marks": 15,
+          "points": [
+            {
+              "text": "1- يحمل شحنة متعادلة (البروتون، الذرة، النيترون)"
+            },
+            {
+              "text": "2- يمثّل خطّ متعرّج في الجدول الدوري (اللافلزات، الفلزات، وأشباه الفلزات)"
+            },
+            {
+              "text": "3- طريقة شائعة لفصل الملح من مياه البحر (التبخير، الترشيح، قمع فصل)"
+            },
+            {
+              "text": "4- الصيغة الكيميائية لبروميد البوتاسيوم (KBr، NH₃، AlF₃)"
+            },
+            {
+              "text": "5- تكون المسافة البينية في الحالة الغازية (كبيرة جدّاً، صغيرة جدّاً، لا يوجد مسافة)"
+            },
+            {
+              "text": "6- ⁴He العدد الذري للهيليوم (2، 4، 6)"
+            }
+          ]
+        },
+        {
+          "statement": "س3/ب) قارني بين الأيون الموجب والأيون السالب؟",
+          "marks": 10
+        }
+      ]
+    },
+    {
+      "id": "chem-middle1-final-2025-b-q4",
+      "paperId": "chem-middle1-final-2025-b",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "س4/أ) ارسمي التوزيع الإلكتروني لذرة عنصر البورون B مع الجدول، علماً أن العدد الذري للعنصر البورون = 5."
+        },
+        {
+          "statement": "س4/ب) ما هي العناصر من اللافلزات التي لها أهمية في حياتنا؟"
+        }
+      ]
+    },
+    {
+      "id": "chem-middle1-final-2025-b-q5",
+      "paperId": "chem-middle1-final-2025-b",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "س5/أ) أجيبي عما يأتي:",
+          "marks": 15,
+          "points": [
+            {
+              "text": "1- عبّري عن التفاعل الكيميائي بالرموز الكيميائية الآتية: فلوريد الهيدروجين ← فلور + الهيدروجين"
+            },
+            {
+              "text": "2- أكملي التفاعل الكيميائي الآتي: ......... + I₂ ← 2HI"
+            },
+            {
+              "text": "3- زني المعادلة الآتية: Ca + Cl₂ ← ........."
+            }
+          ]
+        },
+        {
+          "statement": "س5/ب) ما الزمرة التي تحتوي على العناصر النبيلة؟ ولماذا سُمّيت بهذا الاسم؟",
+          "marks": 10
+        }
+      ]
+    },
+    {
+      "id": "physics-middle1-final-2025-q1",
+      "paperId": "physics-middle1-final-2025",
+      "order": 1,
+      "statement": "عرّف خمساً مما يأتي:",
+      "points": [
+        {
+          "text": "1. الحجم"
+        },
+        {
+          "text": "2. الكتلة"
+        },
+        {
+          "text": "3. القوة"
+        },
+        {
+          "text": "4. الاتزان الحراري"
+        },
+        {
+          "text": "5. التسامي"
+        },
+        {
+          "text": "6. الانصهار"
+        },
+        {
+          "text": "7. التكاثف"
+        }
+      ]
+    },
+    {
+      "id": "physics-middle1-final-2025-q2",
+      "paperId": "physics-middle1-final-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "س2/أ) عدّد العوامل المؤثرة في كمية تبخّر السائل."
+        },
+        {
+          "statement": "س2/ب) جسمٌ وزنه 200N يستند إلى سطح أفقيّ مساحته 0.01 m²: احسب الضغط؟"
+        }
+      ]
+    },
+    {
+      "id": "physics-middle1-final-2025-q3",
+      "paperId": "physics-middle1-final-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "س3/أ) 1. عدّد العوامل المؤثرة في الضغط (المواد الصلبة)؟ 2. عدّد العوامل المؤثرة على ضغط السائل الساكن؟"
+        },
+        {
+          "statement": "س3/ب) حوّل درجات الحرارة الآتية إلى ما يناسبها في مقياس كلفن؟",
+          "points": [
+            {
+              "text": "1. 86°C = ......... K"
+            },
+            {
+              "text": "2. 273°C = ......... K"
+            },
+            {
+              "text": "3. 750°C = ......... K"
+            },
+            {
+              "text": "4. 400°C = ......... K"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-middle1-final-2025-q4",
+      "paperId": "physics-middle1-final-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "س4/أ) قوّتان تؤثران في آنٍ واحد ومن نقطة واحدة: الأولى 200N شمالاً والثانية 200N جنوباً:",
+          "points": [
+            {
+              "text": "1. مثّل القوى بالرسم على وفق مقياس رسم مناسب."
+            },
+            {
+              "text": "2. جد مقدار القوة المحصّلة."
+            }
+          ]
+        },
+        {
+          "statement": "س4/ب) عدّد طرق انتقال الحرارة؟ مع شرح واحدة فقط."
+        }
+      ]
+    },
+    {
+      "id": "physics-middle1-final-2025-q5",
+      "paperId": "physics-middle1-final-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "س5/أ) ما حجم كتابٍ طوله 25cm وعرضه 18cm وارتفاعه 3cm؟"
+        },
+        {
+          "statement": "س5/ب) ما هي التغيرات التي تحدث على المادة؟"
+        }
+      ]
+    },
+    {
+      "id": "physics-middle1-final-2025-q6",
+      "paperId": "physics-middle1-final-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "س6/أ) احسب قوة الجاذبية الأرضية على حقيبتك المدرسية ذات الكتلة (60kg)؟"
+        },
+        {
+          "statement": "س6/ب) 1. ما أنواع المحارير؟ عدّدها. 2. ما العوامل المؤثرة في تمدّد الأجسام؟"
         }
       ]
     }
