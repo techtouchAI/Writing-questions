@@ -583,6 +583,127 @@
       "source": "ثانوية الأحرار للبنين (امتحانات نصف السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
       "sourceUrl": "https://www.amsebehm2017.com/2025/01/2025_38.html",
       "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط لكل سؤال 20 درجة."
+    },
+    {
+      "id": "islamic-prep4sci-mid-2025",
+      "grade": "prep4sci",
+      "subject": "التربية الإسلامية",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة التربية الإسلامية نصف السنة — الرابع العلمي 2024/2025 (ثانوية الأحرار للبنين)",
+      "source": "ثانوية الأحرار للبنين (امتحانات نصف السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/01/2025_46.html",
+      "instruction": "أحكام التلاوة (10 درجات)؛ الحفظ (20 درجة)؛ المعاني (5 درجات)؛ التفسير (5 درجات)؛ التربية الإسلامية (50 درجة): أجب عن خمسة فروع فقط."
+    },
+    {
+      "id": "islamic-prep4lit-mid-2025",
+      "grade": "prep4lit",
+      "subject": "التربية الإسلامية",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة التربية الإسلامية نصف السنة — الرابع الأدبي 2024/2025 (ثانوية الأحرار للبنين)",
+      "source": "ثانوية الأحرار للبنين (امتحانات نصف السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/01/2025_46.html",
+      "instruction": "أحكام التلاوة (10 درجات)؛ الحفظ (20 درجة)؛ المعاني (5 درجات)؛ التفسير (5 درجات)؛ التربية الإسلامية (50 درجة): أجب عن خمسة فروع فقط."
+    },
+    {
+      "id": "arabic-prep4sci-mid-2025",
+      "grade": "prep4sci",
+      "subject": "اللغة العربية",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة اللغة العربية نصف السنة — الرابع العلمي 2024/2025 (ثانوية الأحرار للبنين)",
+      "source": "ثانوية الأحرار للبنين (امتحانات نصف السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/search/label/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9%20%D9%86%D8%B5%D9%81%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%B1%D8%A7%D8%A8%D8%B9%20%D8%B9%D9%84%D9%85%D9%8A",
+      "instruction": "الإنشاء (20 درجة)؛ القواعد (30 درجة)؛ الأدب (30 درجة)."
+    },
+    {
+      "id": "arabic-prep4lit-mid-2025",
+      "grade": "prep4lit",
+      "subject": "اللغة العربية",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة اللغة العربية نصف السنة — الرابع الأدبي 2024/2025 (ثانوية الأحرار للبنين)",
+      "source": "ثانوية الأحرار للبنين (امتحانات نصف السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/01/2025_53.html",
+      "instruction": "الإنشاء (20 درجة)؛ القواعد (25 درجة)؛ الأدب (25 درجة)؛ البلاغة (طلاب الأدبي فقط) (10 درجات)."
+    },
+    {
+      "id": "english-prep4sci-mid-2025",
+      "grade": "prep4sci",
+      "subject": "اللغة الإنكليزية",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة اللغة الإنكليزية نصف السنة — الرابع العلمي 2024/2025 (الصفحة الأولى)",
+      "source": "4th preparatory, Mid-year exam 2024/2025 (Time: 2hrs) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://amsebehm2017.com/search/label/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9%20%D9%86%D8%B5%D9%81%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%B1%D8%A7%D8%A8%D8%B9%20%D8%A7%D8%AF%D8%A8%D9%8A",
+      "instruction": "الصفحة الأولى من الورقة (Q1–Q3) كما وردت في صورة المصدر."
+    },
+    {
+      "id": "english-prep4lit-mid-2025",
+      "grade": "prep4lit",
+      "subject": "اللغة الإنكليزية",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة اللغة الإنكليزية نصف السنة — الرابع الأدبي 2024/2025 (الصفحة الأولى)",
+      "source": "4th preparatory, Mid-year exam 2024/2025 (Time: 2hrs) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://amsebehm2017.com/search/label/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9%20%D9%86%D8%B5%D9%81%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%B1%D8%A7%D8%A8%D8%B9%20%D8%A7%D8%AF%D8%A8%D9%8A",
+      "instruction": "الصفحة الأولى من الورقة (Q1–Q3) كما وردت في صورة المصدر."
+    },
+    {
+      "id": "physics-prep4sci-mid-2025",
+      "grade": "prep4sci",
+      "subject": "الفيزياء",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة الفيزياء نصف السنة — الرابع العلمي 2024/2025 (ثانوية الأحرار للبنين)",
+      "source": "ثانوية الأحرار للبنين (امتحانات نصف السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/01/2025_3.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط ولكل سؤال 20 درجة."
+    },
+    {
+      "id": "chemistry-prep4sci-mid-2025",
+      "grade": "prep4sci",
+      "subject": "الكيمياء",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة الكيمياء نصف السنة — الرابع العلمي 2024/2025 (ثانوية الأحرار للبنين)",
+      "source": "ثانوية الأحرار للبنين (امتحانات نصف السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/01/2025_91.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط ولكل سؤال 20 درجة."
+    },
+    {
+      "id": "biology-prep4sci-mid-2025",
+      "grade": "prep4sci",
+      "subject": "الأحياء",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة الأحياء نصف السنة — الرابع العلمي 2024/2025 (ثانوية الأحرار للبنين)",
+      "source": "ثانوية الأحرار للبنين (امتحانات نصف السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/01/2025_64.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط ولكل سؤال 20 درجة."
+    },
+    {
+      "id": "history-prep4lit-mid-2025",
+      "grade": "prep4lit",
+      "subject": "التاريخ",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة التاريخ نصف السنة — الرابع الأدبي 2024/2025",
+      "source": "ورقة مدرسية مصوّرة — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://amsebehm2017.com/search/label/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9%20%D9%86%D8%B5%D9%81%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%B1%D8%A7%D8%A8%D8%B9%20%D8%A7%D8%AF%D8%A8%D9%8A",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط ولكل سؤال 20 درجة."
+    },
+    {
+      "id": "geography-prep4lit-mid-2025",
+      "grade": "prep4lit",
+      "subject": "الجغرافية",
+      "examType": "midYear",
+      "year": 2025,
+      "title": "أسئلة الجغرافية نصف السنة — الرابع الأدبي 2024/2025 (ثانوية الأحرار للبنين)",
+      "source": "ثانوية الأحرار للبنين (امتحانات نصف السنة / الدور الأول 2024/2025) — موقع الأستاذ أحمد مهدي",
+      "sourceUrl": "https://www.amsebehm2017.com/2025/01/2025_0.html",
+      "instruction": "ملاحظة: الإجابة عن خمسة أسئلة فقط ولكل سؤال 20 درجة."
     }
   ],
   "questions": [
@@ -8372,6 +8493,1354 @@
         },
         {
           "statement": "ب) اذكر مميزات بطارية وقود الهيدروجين."
+        }
+      ]
+    },
+    {
+      "id": "is4s-q1",
+      "paperId": "islamic-prep4sci-mid-2025",
+      "order": 1,
+      "statement": "أحكام التلاوة (10 درجات): س1/ بيّن حكم الراء من حيث التفخيم والترقيق في الآيات القرآنية الكريمة مع ذكر السبب:",
+      "points": [
+        {
+          "text": "1- قال تعالى: ﴿وَللهِ الْمَشْرِقُ وَالْمَغْرِبُ﴾"
+        },
+        {
+          "text": "2- قال تعالى: ﴿وَقُل رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا﴾"
+        },
+        {
+          "text": "3- قال تعالى: ﴿إِنَّ رَبَّكَ لَبِالْمِرْصَادِ﴾"
+        }
+      ]
+    },
+    {
+      "id": "is4s-q2",
+      "paperId": "islamic-prep4sci-mid-2025",
+      "order": 2,
+      "statement": "الحفظ (20 درجة): س2/ أجب عن أحد الفرعين:",
+      "branches": [
+        {
+          "statement": "أ- اكتب ما تحفظ من سورة (يس) من قوله تعالى: ﴿يس ... إلى قوله تعالى .... وأجرٍ كريم﴾"
+        },
+        {
+          "statement": "ب- اكتب ما تحفظ من سورة (يس) من قوله تعالى: ﴿أولم يرَ ... إلى قوله تعالى .... ترجعون﴾"
+        }
+      ]
+    },
+    {
+      "id": "is4s-q3",
+      "paperId": "islamic-prep4sci-mid-2025",
+      "order": 3,
+      "statement": "المعاني (5 درجات): س3/ أعطِ معاني الكلمات الآتية:",
+      "points": [
+        {
+          "text": "1_ سدّاً"
+        },
+        {
+          "text": "2_ النجش"
+        },
+        {
+          "text": "3_ الأرض الميتة"
+        },
+        {
+          "text": "4_ مظلمون"
+        },
+        {
+          "text": "5_ داود"
+        },
+        {
+          "text": "6_ رميم"
+        },
+        {
+          "text": "7_ عقوق الوالدين"
+        }
+      ]
+    },
+    {
+      "id": "is4s-q4",
+      "paperId": "islamic-prep4sci-mid-2025",
+      "order": 4,
+      "statement": "التفسير (5 درجات): س4/ أجب عن أحد الفرعين (5 درجات):",
+      "branches": [
+        {
+          "statement": "أ- اكتب أبرز ما ترشد إليه سورة يس (وآية لهم .... فلك يسبحون)"
+        },
+        {
+          "statement": "ب- تحدّث عن نعيم أهل الجنة الذي يدخل فيه المؤمنين"
+        }
+      ]
+    },
+    {
+      "id": "is4s-q5",
+      "paperId": "islamic-prep4sci-mid-2025",
+      "order": 5,
+      "statement": "التربية الإسلامية (50 درجة): س5/ أجب عن خمسة فروع فقط:",
+      "points": [
+        {
+          "text": "أ- اكتب حديثاً نبوياً في احترام العمل وتقدير اليد العاملة."
+        },
+        {
+          "text": "ب- عرّف الشكر وما أقسام الشكر؟"
+        },
+        {
+          "text": "ت- ما نسب النبي إلياس (عليه السلام)؟ ولماذا أصرّ قوم إلياس (عليه السلام) على عبادة الصنم مع علمهم بأنه لا يضر ولا ينفع؟"
+        },
+        {
+          "text": "ث- ما الغايات التي من أجلها خلق الله سبحانه وتعالى الإنسان؟"
+        },
+        {
+          "text": "ج- أخبرنا نبينا محمد (ﷺ) بأكبر الكبائر عدّها مرتّبة كما وردت في الحديث الشريف."
+        },
+        {
+          "text": "ح- ما معنى الرياء؟ مع ذكر دواعي الرياء؟"
+        }
+      ]
+    },
+    {
+      "id": "is4l-q1",
+      "paperId": "islamic-prep4lit-mid-2025",
+      "order": 1,
+      "statement": "أحكام التلاوة (10 درجات): س1/ بيّن حكم الراء من حيث التفخيم والترقيق في الآيات القرآنية الكريمة مع ذكر السبب:",
+      "points": [
+        {
+          "text": "1- قال تعالى: ﴿وَللهِ الْمَشْرِقُ وَالْمَغْرِبُ﴾"
+        },
+        {
+          "text": "2- قال تعالى: ﴿وَقُل رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا﴾"
+        },
+        {
+          "text": "3- قال تعالى: ﴿إِنَّ رَبَّكَ لَبِالْمِرْصَادِ﴾"
+        }
+      ]
+    },
+    {
+      "id": "is4l-q2",
+      "paperId": "islamic-prep4lit-mid-2025",
+      "order": 2,
+      "statement": "الحفظ (20 درجة): س2/ أجب عن أحد الفرعين:",
+      "branches": [
+        {
+          "statement": "أ- اكتب ما تحفظ من سورة (يس) من قوله تعالى: ﴿يس ... إلى قوله تعالى .... وأجرٍ كريم﴾"
+        },
+        {
+          "statement": "ب- اكتب ما تحفظ من سورة (يس) من قوله تعالى: ﴿أولم يرَ ... إلى قوله تعالى .... ترجعون﴾"
+        }
+      ]
+    },
+    {
+      "id": "is4l-q3",
+      "paperId": "islamic-prep4lit-mid-2025",
+      "order": 3,
+      "statement": "المعاني (5 درجات): س3/ أعطِ معاني الكلمات الآتية:",
+      "points": [
+        {
+          "text": "1_ سدّاً"
+        },
+        {
+          "text": "2_ النجش"
+        },
+        {
+          "text": "3_ الأرض الميتة"
+        },
+        {
+          "text": "4_ مظلمون"
+        },
+        {
+          "text": "5_ داود"
+        },
+        {
+          "text": "6_ رميم"
+        },
+        {
+          "text": "7_ عقوق الوالدين"
+        }
+      ]
+    },
+    {
+      "id": "is4l-q4",
+      "paperId": "islamic-prep4lit-mid-2025",
+      "order": 4,
+      "statement": "التفسير (5 درجات): س4/ أجب عن أحد الفرعين (5 درجات):",
+      "branches": [
+        {
+          "statement": "أ- اكتب أبرز ما ترشد إليه سورة يس (وآية لهم .... فلك يسبحون)"
+        },
+        {
+          "statement": "ب- تحدّث عن نعيم أهل الجنة الذي يدخل فيه المؤمنين"
+        }
+      ]
+    },
+    {
+      "id": "is4l-q5",
+      "paperId": "islamic-prep4lit-mid-2025",
+      "order": 5,
+      "statement": "التربية الإسلامية (50 درجة): س5/ أجب عن خمسة فروع فقط:",
+      "points": [
+        {
+          "text": "أ- اكتب حديثاً نبوياً في احترام العمل وتقدير اليد العاملة."
+        },
+        {
+          "text": "ب- عرّف الشكر وما أقسام الشكر؟"
+        },
+        {
+          "text": "ت- ما نسب النبي إلياس (عليه السلام)؟ ولماذا أصرّ قوم إلياس (عليه السلام) على عبادة الصنم مع علمهم بأنه لا يضر ولا ينفع؟"
+        },
+        {
+          "text": "ث- ما الغايات التي من أجلها خلق الله سبحانه وتعالى الإنسان؟"
+        },
+        {
+          "text": "ج- أخبرنا نبينا محمد (ﷺ) بأكبر الكبائر عدّها مرتّبة كما وردت في الحديث الشريف."
+        },
+        {
+          "text": "ح- ما معنى الرياء؟ مع ذكر دواعي الرياء؟"
+        }
+      ]
+    },
+    {
+      "id": "ar4s-q1",
+      "paperId": "arabic-prep4sci-mid-2025",
+      "order": 1,
+      "statement": "الإنشاء (20 درجة): اكتب معبّراً عن أحد الموضوعين:",
+      "branches": [
+        {
+          "statement": "1- قال الشاعر: العلم يرفع بيتاً لا عماد له والجهل يهدم بيت العز والشرف"
+        },
+        {
+          "statement": "2- ((عندما يعمل الإخوة معاً تتحول الجبال إلى ذهب))"
+        }
+      ]
+    },
+    {
+      "id": "ar4s-q2",
+      "paperId": "arabic-prep4sci-mid-2025",
+      "order": 2,
+      "statement": "القواعد (30 درجة): س1:",
+      "branches": [
+        {
+          "statement": "أ/ استخرج الفعل وبيّن نوعه من حيث التعدية واللزوم ثم عيّن مفعوليه (5 درجة):",
+          "points": [
+            {
+              "text": "1_ حسبتُ السرابَ ماءً"
+            },
+            {
+              "text": "2_ كسا الله الأرضَ خضرةً"
+            },
+            {
+              "text": "3_ ازدهرت المدينة"
+            }
+          ]
+        },
+        {
+          "statement": "ب/ عيّن الفعل المضارع المجزوم وعلامة جزمه والسبب (لاثنين فقط) (5 درجة):",
+          "points": [
+            {
+              "text": "1- ((لم أخشَ إلا الله))"
+            },
+            {
+              "text": "2- ((أفلم يسيروا في الأرض))"
+            },
+            {
+              "text": "3- ((كلا لما يقضِ ما أمره))"
+            }
+          ]
+        },
+        {
+          "statement": "ج/ استخرج فعل الأمر وعلامة بنائه (لواحدة فقط) (4 درجة):",
+          "points": [
+            {
+              "text": "1_ نَمْ مبكراً"
+            },
+            {
+              "text": "2_ ادعُ إلى الخير"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ar4s-q3",
+      "paperId": "arabic-prep4sci-mid-2025",
+      "order": 3,
+      "statement": "القواعد — س2:",
+      "branches": [
+        {
+          "statement": "أ/ أعرب إحدى الجملتين (4 درجة):",
+          "points": [
+            {
+              "text": "1- ((وجدَ سبيلاً إلى ذلك))"
+            },
+            {
+              "text": "2- ((لن نخشى العدوَّ))"
+            }
+          ]
+        },
+        {
+          "statement": "ب/ يؤكَّد الفعل الماضي بطريقتين اذكرها مع الأمثلة (4 درجة)"
+        },
+        {
+          "statement": "ج/ أسند أحد الفعلين (يرمي، ادعُ) إلى الضمائر (ألف الاثنين – نون النسوة) (4 درجة)"
+        },
+        {
+          "statement": "د/ صحّح الجمل الآتية (4 درجة):",
+          "points": [
+            {
+              "text": "1_ كان مسافراً طيلة الشهر"
+            },
+            {
+              "text": "2_ ينبغي علينا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ar4s-q4",
+      "paperId": "arabic-prep4sci-mid-2025",
+      "order": 4,
+      "statement": "الأدب (30 درجة): س1:",
+      "branches": [
+        {
+          "statement": "أ/ ما هي أسباب خلود شعر عصر ما قبل الإسلام؟ (لثلاث فقط) (3 درجة)"
+        },
+        {
+          "statement": "ب/ اكتب ما تحفظ من خطبة (قس بن ساعدة) (6 درجة)"
+        },
+        {
+          "statement": "ج/ عرّف (المثل)؟ واذكر ثلاثاً من الأمثال؟ (6 درجة)"
+        }
+      ]
+    },
+    {
+      "id": "ar4s-q5",
+      "paperId": "arabic-prep4sci-mid-2025",
+      "order": 5,
+      "statement": "الأدب — س2:",
+      "branches": [
+        {
+          "statement": "أ/ ما الدليل على كرم حاتم الطائي؟ اذكر بيتين من قصيدته؟ اذكر صفة من صفاته؟ (5 درجات)"
+        },
+        {
+          "statement": "ب/ املأ الفراغات الآتية (4 درجة):",
+          "points": [
+            {
+              "text": "1- .............. لُقّب بصنّاجة العرب"
+            },
+            {
+              "text": "2- .............. كان سيّد قومه وقائدهم في حروبهم واشتهر بـ.............."
+            },
+            {
+              "text": "3- .............. نشأ عبداً أسود يرعى الإبل"
+            }
+          ]
+        },
+        {
+          "statement": "ج/ ما معنى الكلمات الآتية؟ ثم ردّها إلى البيت الذي يحتويها؟ (لاثنين فقط) (6 درجة):",
+          "points": [
+            {
+              "text": "1_ الفعال"
+            },
+            {
+              "text": "2_ المنجرد"
+            },
+            {
+              "text": "3_ الغنّي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ar4l-q1",
+      "paperId": "arabic-prep4lit-mid-2025",
+      "order": 1,
+      "statement": "الإنشاء (20 درجة): اكتب معبّراً عن أحد الموضوعين:",
+      "branches": [
+        {
+          "statement": "1- قال الشاعر: العلم يرفع بيتاً لا عماد له والجهل يهدم بيت العز والشرف"
+        },
+        {
+          "statement": "2- ((عندما يعمل الإخوة معاً تتحول الجبال إلى ذهب))"
+        }
+      ]
+    },
+    {
+      "id": "ar4l-q2",
+      "paperId": "arabic-prep4lit-mid-2025",
+      "order": 2,
+      "statement": "القواعد (25 درجة): س1:",
+      "branches": [
+        {
+          "statement": "أ/ استخرج الفعل وبيّن نوعه من حيث التعدية واللزوم ثم عيّن مفعوليه (5 درجة):",
+          "points": [
+            {
+              "text": "1_ حسبتُ السرابَ ماءً"
+            },
+            {
+              "text": "2_ كسا الله الأرضَ خضرةً"
+            },
+            {
+              "text": "3_ ازدهرت المدينة"
+            }
+          ]
+        },
+        {
+          "statement": "ب/ عيّن الفعل المضارع المجزوم وعلامة جزمه والسبب (لاثنين فقط) (5 درجة):",
+          "points": [
+            {
+              "text": "1- ((لم أخشَ إلا الله))"
+            },
+            {
+              "text": "2- ((أفلم يسيروا في الأرض))"
+            },
+            {
+              "text": "3- ((كلا لما يقضِ ما أمره))"
+            }
+          ]
+        },
+        {
+          "statement": "ج/ استخرج فعل الأمر وعلامة بنائه (لواحدة فقط) (درجتان):",
+          "points": [
+            {
+              "text": "1_ نَمْ مبكراً"
+            },
+            {
+              "text": "2_ ادعُ إلى الخير"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ar4l-q3",
+      "paperId": "arabic-prep4lit-mid-2025",
+      "order": 3,
+      "statement": "القواعد — س2:",
+      "branches": [
+        {
+          "statement": "أ/ أعرب إحدى الجملتين (5 درجة):",
+          "points": [
+            {
+              "text": "1- ((وجدَ سبيلاً إلى ذلك))"
+            },
+            {
+              "text": "2- ((لن نخشى العدوَّ))"
+            }
+          ]
+        },
+        {
+          "statement": "ب/ يؤكَّد الفعل الماضي بطريقتين اذكرها مع الأمثلة (4 درجة)"
+        },
+        {
+          "statement": "ج/ أسند أحد الفعلين (يرمي، ادعُ) إلى الضمائر (ألف الاثنين – نون النسوة) (درجتان)"
+        },
+        {
+          "statement": "د/ صحّح الجمل الآتية (درجتان):",
+          "points": [
+            {
+              "text": "1_ كان مسافراً طيلة الشهر"
+            },
+            {
+              "text": "2_ ينبغي علينا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ar4l-q4",
+      "paperId": "arabic-prep4lit-mid-2025",
+      "order": 4,
+      "statement": "الأدب (25 درجة): س1:",
+      "branches": [
+        {
+          "statement": "أ/ ما هي أسباب خلود شعر عصر ما قبل الإسلام؟ (لثلاث فقط) (3 درجة)"
+        },
+        {
+          "statement": "ب/ اكتب ما تحفظ من خطبة (قس بن ساعدة) (4 درجة)"
+        },
+        {
+          "statement": "ج/ عرّف (المثل)؟ واذكر ثلاثاً من الأمثال؟ (5 درجة)"
+        }
+      ]
+    },
+    {
+      "id": "ar4l-q5",
+      "paperId": "arabic-prep4lit-mid-2025",
+      "order": 5,
+      "statement": "الأدب — س2:",
+      "branches": [
+        {
+          "statement": "أ/ ما الدليل على كرم حاتم الطائي؟ اذكر بيتين من قصيدته؟ اذكر صفة من صفاته؟ (5 درجات)"
+        },
+        {
+          "statement": "ب/ املأ الفراغات الآتية (4 درجة):",
+          "points": [
+            {
+              "text": "1- .............. لُقّب بصنّاجة العرب"
+            },
+            {
+              "text": "2- .............. كان سيّد قومه وقائدهم في حروبهم واشتهر بـ.............."
+            },
+            {
+              "text": "3- .............. نشأ عبداً أسود يرعى الإبل"
+            }
+          ]
+        },
+        {
+          "statement": "ج/ ما معنى الكلمات الآتية؟ ثم ردّها إلى البيت الذي يحتويها؟ (لاثنين فقط) (4 درجة):",
+          "points": [
+            {
+              "text": "1_ الفعال"
+            },
+            {
+              "text": "2_ المنجرد"
+            },
+            {
+              "text": "3_ الغنّي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ar4l-q6",
+      "paperId": "arabic-prep4lit-mid-2025",
+      "order": 6,
+      "statement": "البلاغة (طلاب الأدبي فقط) (10 درجات):",
+      "points": [
+        {
+          "text": "1- عرّف البلاغة اصطلاحاً وما هي أقسامها؟ (5 درجات)"
+        },
+        {
+          "text": "2- ماذا نقصد بالتشبيه؟ وما هي أركانه؟ (5 درجات)"
+        }
+      ]
+    },
+    {
+      "id": "en4s-q1",
+      "paperId": "english-prep4sci-mid-2025",
+      "order": 1,
+      "statement": "Q-1) Read the following passage carefully (10M). Answer the following questions (5only):",
+      "body": "Mr. Wall is the manager of a big bank. Last Thursday afternoon, Mr. Nelson came to Mr. Wall’s office in the bank and talked to him for a long time. Then Mr. Wall looked at his watch and said, “Look at the Time “The bank closed a quarter of an hour ago! They’ve locked all the Doors now, and there are three of them between us and the street. But I’ve got keys, because I sometimes work late here after everyone else.” He took some keys out of his pocket. Mr. Wall and his visitor went out of his office, and then they saw Mrs. Field. She cleaned the bank every evening after 5.30. Go out through the back door,’ she said to the manager. They Never lock that one.’",
+      "points": [
+        {
+          "text": "1. What was Mr. Wall?"
+        },
+        {
+          "text": "2. Mr. Nelson came to Mr. Wall last Friday (True \\ false)"
+        },
+        {
+          "text": "3. What did Mr. Wall say to Mr. Nelson?"
+        },
+        {
+          "text": "4. Did Mr. Wall take some keys out of his pocket?"
+        },
+        {
+          "text": "5. When Mr. Wall and Mr. Nelson went out, they saw Mrs. Field (True \\ False)"
+        },
+        {
+          "text": "6. Did Mrs. Field clean the bank every evening?"
+        }
+      ]
+    },
+    {
+      "id": "en4s-q2",
+      "paperId": "english-prep4sci-mid-2025",
+      "order": 2,
+      "statement": "Q-2) Textbook passage. Answer the following questions (5only) (10M):",
+      "points": [
+        {
+          "text": "1. The official language of Canada are __________ and ____________"
+        },
+        {
+          "text": "2. English language has changed a lot over time (True \\ False)"
+        },
+        {
+          "text": "3. What does F in UNICEF stand for?"
+        },
+        {
+          "text": "4. How many children don’t study at school today?"
+        },
+        {
+          "text": "5. How did Sandra get to the hanging garden?"
+        },
+        {
+          "text": "6. What was great pyramid made of?"
+        }
+      ]
+    },
+    {
+      "id": "en4s-q3",
+      "paperId": "english-prep4sci-mid-2025",
+      "order": 3,
+      "statement": "Q-3) Grammar and Function:",
+      "branches": [
+        {
+          "statement": "A) Do as required (5only) (10M):",
+          "points": [
+            {
+              "text": "1. She uses her computer to do her homework. (make sentence negative)"
+            },
+            {
+              "text": "2. The chief (cook) the dinner (present perfect continuous)"
+            },
+            {
+              "text": "3. Where are the dictionaries? (indirect questions)"
+            },
+            {
+              "text": "4. The boy likes (read) the toys stories. (correct)"
+            },
+            {
+              "text": "5. While I (have) a shower. Some body knocked at the door. (Correct the verb)"
+            },
+            {
+              "text": "6. Huda (ask) her father for a permission. (past perfect)"
+            }
+          ]
+        },
+        {
+          "statement": "B-) Grammar and function, choose the correct option (5M):",
+          "points": [
+            {
+              "text": "1. We had very (tiring \\ tired) day."
+            },
+            {
+              "text": "2. Have you (ever \\never) visited them?"
+            },
+            {
+              "text": "3. He has lived here (since \\ for) 1989."
+            },
+            {
+              "text": "4. My sister (Lent \\ borrowed) me her headphones."
+            },
+            {
+              "text": "5. All children should get an education (and / because) a good nutrition"
+            },
+            {
+              "text": "6. your school isn’t as (big \\ bigger) as mine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en4l-q1",
+      "paperId": "english-prep4lit-mid-2025",
+      "order": 1,
+      "statement": "Q-1) Read the following passage carefully (10M). Answer the following questions (5only):",
+      "body": "Mr. Wall is the manager of a big bank. Last Thursday afternoon, Mr. Nelson came to Mr. Wall’s office in the bank and talked to him for a long time. Then Mr. Wall looked at his watch and said, “Look at the Time “The bank closed a quarter of an hour ago! They’ve locked all the Doors now, and there are three of them between us and the street. But I’ve got keys, because I sometimes work late here after everyone else.” He took some keys out of his pocket. Mr. Wall and his visitor went out of his office, and then they saw Mrs. Field. She cleaned the bank every evening after 5.30. Go out through the back door,’ she said to the manager. They Never lock that one.’",
+      "points": [
+        {
+          "text": "1. What was Mr. Wall?"
+        },
+        {
+          "text": "2. Mr. Nelson came to Mr. Wall last Friday (True \\ false)"
+        },
+        {
+          "text": "3. What did Mr. Wall say to Mr. Nelson?"
+        },
+        {
+          "text": "4. Did Mr. Wall take some keys out of his pocket?"
+        },
+        {
+          "text": "5. When Mr. Wall and Mr. Nelson went out, they saw Mrs. Field (True \\ False)"
+        },
+        {
+          "text": "6. Did Mrs. Field clean the bank every evening?"
+        }
+      ]
+    },
+    {
+      "id": "en4l-q2",
+      "paperId": "english-prep4lit-mid-2025",
+      "order": 2,
+      "statement": "Q-2) Textbook passage. Answer the following questions (5only) (10M):",
+      "points": [
+        {
+          "text": "1. The official language of Canada are __________ and ____________"
+        },
+        {
+          "text": "2. English language has changed a lot over time (True \\ False)"
+        },
+        {
+          "text": "3. What does F in UNICEF stand for?"
+        },
+        {
+          "text": "4. How many children don’t study at school today?"
+        },
+        {
+          "text": "5. How did Sandra get to the hanging garden?"
+        },
+        {
+          "text": "6. What was great pyramid made of?"
+        }
+      ]
+    },
+    {
+      "id": "en4l-q3",
+      "paperId": "english-prep4lit-mid-2025",
+      "order": 3,
+      "statement": "Q-3) Grammar and Function:",
+      "branches": [
+        {
+          "statement": "A) Do as required (5only) (10M):",
+          "points": [
+            {
+              "text": "1. She uses her computer to do her homework. (make sentence negative)"
+            },
+            {
+              "text": "2. The chief (cook) the dinner (present perfect continuous)"
+            },
+            {
+              "text": "3. Where are the dictionaries? (indirect questions)"
+            },
+            {
+              "text": "4. The boy likes (read) the toys stories. (correct)"
+            },
+            {
+              "text": "5. While I (have) a shower. Some body knocked at the door. (Correct the verb)"
+            },
+            {
+              "text": "6. Huda (ask) her father for a permission. (past perfect)"
+            }
+          ]
+        },
+        {
+          "statement": "B-) Grammar and function, choose the correct option (5M):",
+          "points": [
+            {
+              "text": "1. We had very (tiring \\ tired) day."
+            },
+            {
+              "text": "2. Have you (ever \\never) visited them?"
+            },
+            {
+              "text": "3. He has lived here (since \\ for) 1989."
+            },
+            {
+              "text": "4. My sister (Lent \\ borrowed) me her headphones."
+            },
+            {
+              "text": "5. All children should get an education (and / because) a good nutrition"
+            },
+            {
+              "text": "6. your school isn’t as (big \\ bigger) as mine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phy4-q1",
+      "paperId": "physics-prep4sci-mid-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "أ) قطار يتحرك بانطلاق (v) وأن المسافة التي يقطعها القطار (d) تتغيّر طردياً مع الزمن (t) الذي يستغرقه القطار لقطع تلك المسافة. فإذا كانت المسافة المقطوعة في ساعتين (160km) ما الزمن اللازم لقطع مسافة (400km)؟"
+        },
+        {
+          "statement": "ب) عرّف خمساً مما يأتي:",
+          "points": [
+            {
+              "text": "1. المرونة"
+            },
+            {
+              "text": "2. حد المرونة"
+            },
+            {
+              "text": "3. اللزوجة"
+            },
+            {
+              "text": "4. المسعر"
+            },
+            {
+              "text": "5. كمية الحرارة"
+            },
+            {
+              "text": "6. الحرارة النوعية"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phy4-q2",
+      "paperId": "physics-prep4sci-mid-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "أ) احسب كمية الحرارة اللازمة لتحويل قطعة من الجليد كتلتها 25g بدرجة حرارة 0C° إلى ماء عند درجة الحرارة نفسها علماً أن الحرارة الكامنة للانصهار 335؟"
+        },
+        {
+          "statement": "ب) قارن بين التصادم المرن والتصادم الغير مرن؟"
+        }
+      ]
+    },
+    {
+      "id": "phy4-q3",
+      "paperId": "physics-prep4sci-mid-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "أ) يجري الماء في أنبوب أفقي ذي مقطعين نصف قطر المقطع الكبير 2.5m بسرعة 2m/s إلى مقطعه الصغير الذي نصف قطره 3cm، ما مقدار سرعة جريان الماء في الأنبوب الضيقة؟"
+        },
+        {
+          "statement": "ب) للخاصية الشعرية أهمية عملية كبيرة عدّدها؟"
+        }
+      ]
+    },
+    {
+      "id": "phy4-q4",
+      "paperId": "physics-prep4sci-mid-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "أ) سلك من الفولاذ طوله 4m ومساحته مقطعة 0.05cm² ما مقدار الزيادة الحاصلة في طوله إذا سُحب بقوة 500N علماً أن معامل يونغ للفولاذ 200x10^9N/m²؟"
+        },
+        {
+          "statement": "ب) ما المقصود بمرواز تورشلي؟ مع الرسم؟"
+        }
+      ]
+    },
+    {
+      "id": "phy4-q5",
+      "paperId": "physics-prep4sci-mid-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "أ) ما هي مميزات السائل المثالي؟"
+        },
+        {
+          "statement": "ب) جسم يزن في الهواء (5N) ووزنه في الماء (4.55) عند غمره تماماً في الماء، احسب حجم الجسم؟ علماً أن كثافة الماء تساوي (1000KG/m³) وأن التعجيل الأرضي يساوي (10n/kg)؟"
+        }
+      ]
+    },
+    {
+      "id": "phy4-q6",
+      "paperId": "physics-prep4sci-mid-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "أ) ما مقدار الطاقة اللازمة لرفع درجة حرارة 3kg من الألمنيوم من (15C°) إلى (25C°) علماً بأن الحرارة النوعية للألمنيوم (900J/kg.C°)؟"
+        },
+        {
+          "statement": "ب) علّل ما يأتي:",
+          "points": [
+            {
+              "text": "1. يمكن وضع شفرة الحلاقة على سطح ماء ساكن من غير أن تغطس؟"
+            },
+            {
+              "text": "2. تقعّر سطوح السوائل التي تلامس جدران الأوعية الشعرية؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem4-q1",
+      "paperId": "chemistry-prep4sci-mid-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "أ) عرّف أربعاً مما يأتي:",
+          "points": [
+            {
+              "text": "1_ الغاز المثالي"
+            },
+            {
+              "text": "2_ الضغط"
+            },
+            {
+              "text": "3_ قانون أفوكادرو"
+            },
+            {
+              "text": "4_ الكتلة المكافئة"
+            },
+            {
+              "text": "5_ المعادلة الكيميائية"
+            }
+          ]
+        },
+        {
+          "statement": "ب) ما النسبة المئوية للعناصر الموجودة في حامض الأوكزاليك H₂C₂O₄ وما النسبة المئوية لماء التبلور في بلورات حامض الأوكزاليك المائي صيغته الجزيئية H₂C₂O₄.2H₂O؟"
+        }
+      ]
+    },
+    {
+      "id": "chem4-q2",
+      "paperId": "chemistry-prep4sci-mid-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "أ) املأ الفراغات التالية بما يناسبها:",
+          "points": [
+            {
+              "text": "1- .............. = 1cm³"
+            },
+            {
+              "text": "2- درجة غليان السائل هي الدرجة الحرارية التي يتساوى عندها ........ مع ........"
+            },
+            {
+              "text": "3- يمكن تطبيق قانون شارل عند .............."
+            },
+            {
+              "text": "4- الرمز aq هو دليل على أن المادة .............."
+            }
+          ]
+        },
+        {
+          "statement": "ب) الكوليسترول مركب عضوي يوجد تقريباً في جميع أنسجة الجسم وهو المسؤول عن مرض تصلب الشرايين، يتكون من 83.87% كاربون و 11.99% هيدروجين و 4.14% أوكسجين. أوجد الصيغة الوضعية للكوليسترول؟"
+        }
+      ]
+    },
+    {
+      "id": "chem4-q3",
+      "paperId": "chemistry-prep4sci-mid-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "أ) عدّد فرضيات النظرية الذرية لدالتون؟"
+        },
+        {
+          "statement": "ب) كم عدد مولات أكسيد الصوديوم التي يمكن تحضيرها من تفاعل 4.8mol من الصوديوم حسب المعادلة الموزونة الآتية: 4Na + O₂ ⟶ 2Na₂O؟"
+        }
+      ]
+    },
+    {
+      "id": "chem4-q4",
+      "paperId": "chemistry-prep4sci-mid-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "أ) مبتدئاً من PV = K اشتق العلاقة الرياضية لقانون الغاز المثالي PV = nRT."
+        },
+        {
+          "statement": "ب) ما هي الفرضيات التي تحيد عن السلوك الحقيقي للغازات؟ عدّدها."
+        }
+      ]
+    },
+    {
+      "id": "chem4-q5",
+      "paperId": "chemistry-prep4sci-mid-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "أ) على ماذا ينص قانون غي لوساك للحجوم الغازية المتفاعلة؟ وضّح ذلك."
+        },
+        {
+          "statement": "ب) تنتشر عيّنة من غاز الهيدروجين خلال ثقب في 5S وينتشر غاز آخر خلال نفس الثقب تحت نفس الظروف في 20S، احسب الكتلة المولية للغاز الثاني إذا علمت أن الكتلة المولية لغاز الهيدروجين تساوي 2g/mole."
+        }
+      ]
+    },
+    {
+      "id": "chem4-q6",
+      "paperId": "chemistry-prep4sci-mid-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "أ) قام العالم البريطاني روبرت بويل بأول تجربة لاختبار علاقة الحجم والضغط للغازات، وضّح هذه التجربة مع كتابة قانونه الشهير؟"
+        },
+        {
+          "statement": "ب) ضغط غاز في صفيحة معطّر جو يساوي 3atm وحجمه نصف لتر، ما حجمه عندما يصبح الضغط المُسلّط عليها 4atm؟"
+        }
+      ]
+    },
+    {
+      "id": "bio4-q1",
+      "paperId": "biology-prep4sci-mid-2025",
+      "order": 1,
+      "branches": [
+        {
+          "statement": "أ) عرّف خمساً مما يأتي (10 درجة):",
+          "marks": 10,
+          "points": [
+            {
+              "text": "1_ الرطوبة"
+            },
+            {
+              "text": "2_ الأعور البوابية"
+            },
+            {
+              "text": "3_ علم التصنيف"
+            },
+            {
+              "text": "4_ الموطن"
+            },
+            {
+              "text": "5_ التماثل"
+            },
+            {
+              "text": "6_ التربة القاعدية"
+            },
+            {
+              "text": "7_ القوارت"
+            }
+          ]
+        },
+        {
+          "statement": "ب) ما وظيفة كل مما يأتي (10 درجات):",
+          "marks": 10,
+          "points": [
+            {
+              "text": "1_ الشبكة العجيبة"
+            },
+            {
+              "text": "2_ غطاء الخياشيم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio4-q2",
+      "paperId": "biology-prep4sci-mid-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "أ) املأ الفراغات الآتية بما يناسبها (10 درجات):",
+          "marks": 10,
+          "points": [
+            {
+              "text": "1- تستطيع معظم النباتات أن تقوم بوظائفها ضمن مدى حراري يقع بين ............"
+            },
+            {
+              "text": "2- يُسمّى ............ ما يجري داخل النظام البيئي من تفاعلات وعلاقات بين المستويات الاغتذائية على أساس أوزانها أو القيمة الحرارية في داخلها"
+            },
+            {
+              "text": "3- يضم عالم الفطريات............ و ............"
+            },
+            {
+              "text": "4- يكون موقع الفم في الأسماك العظمية ............"
+            },
+            {
+              "text": "5- الأحياء التي تتحمل مدى واسع لدرجة الملوحة هي الأحياء ............"
+            }
+          ]
+        },
+        {
+          "statement": "ب) اذكر صور تواجد ثنائي أوكسيد الكاربون في مياه البحر؟ (10 درجات)",
+          "marks": 10
+        }
+      ]
+    },
+    {
+      "id": "bio4-q3",
+      "paperId": "biology-prep4sci-mid-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "أ) علّل ما يأتي (10 درجات):",
+          "marks": 10,
+          "points": [
+            {
+              "text": "1- تتميز مياه البحار والمحيطات بطعمها الملحي؟"
+            },
+            {
+              "text": "2- تكون الطاقة المنقولة بين المستويات على أقلّها في نهاية السلسلة الغذائية؟"
+            },
+            {
+              "text": "3- تظهر التربة الحامضية في المناطق التي يكون فيها تساقط الأمطار فيها غزيرة؟"
+            },
+            {
+              "text": "4- تزداد شدة الضوء في المناطق الاستوائية؟"
+            },
+            {
+              "text": "5- حاجة الإنسان منذ القدم إلى تفهم الظروف البيئية المختلفة المحيطة به؟"
+            }
+          ]
+        },
+        {
+          "statement": "ب) تُنجز مثانة السباحة عدة مهام وضّحها؟ (10 درجات)",
+          "marks": 10
+        }
+      ]
+    },
+    {
+      "id": "bio4-q4",
+      "paperId": "biology-prep4sci-mid-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "أ) عدّد ما يأتي (أجب عن اثنين) (10 درجات):",
+          "marks": 10,
+          "points": [
+            {
+              "text": "1- اذكر أثر النبات على التربة"
+            },
+            {
+              "text": "2- عدد الغدد الهضمية الملحقة بالقناة الهضمية في الأسماك العظمية"
+            },
+            {
+              "text": "3- تأثير الفترة الضوئية على الفعاليات الوظيفية للطيور"
+            }
+          ]
+        },
+        {
+          "statement": "ب) ارسم مع التأشير الكامل الدماغ في السمكة العظمية (10 درجات)",
+          "marks": 10
+        }
+      ]
+    },
+    {
+      "id": "bio4-q5",
+      "paperId": "biology-prep4sci-mid-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "أ) ضع كلمة (صح) أو (خطأ) للعبارات التالية وصحّح الخطأ إن وجد (10 درجات):",
+          "marks": 10,
+          "points": [
+            {
+              "text": "1- تشمل المكونات اللاحيائية المواد المعدنية والصلبة والغازات والمياه والطاقة الشمسية"
+            },
+            {
+              "text": "2- يُعد الجاحظ أول من طبّق عملياً علم البيئة في الطب"
+            },
+            {
+              "text": "3- الكائنات الرمّية كائنات حية تعيش على المواد العضوية الميتة"
+            },
+            {
+              "text": "4- قاد مرحلة التطور العضوي العالم مندل"
+            },
+            {
+              "text": "5- يكون تركيز الأوكسجين في الجو بحدود 0.03%"
+            }
+          ]
+        },
+        {
+          "statement": "ب) ما المصادر النتروجينية في التربة وضّحها (10 درجات)",
+          "marks": 10
+        }
+      ]
+    },
+    {
+      "id": "bio4-q6",
+      "paperId": "biology-prep4sci-mid-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "أ) أجب عن واحد فقط (10 درجات):",
+          "marks": 10,
+          "points": [
+            {
+              "text": "1- اذكر خمسة من الصفات العامة للأسماك العظمية"
+            },
+            {
+              "text": "2- عدّد نظام العوالم الخمسة؟ ومن اقترحه؟"
+            }
+          ]
+        },
+        {
+          "statement": "ب) ارسم القناة الهضمية في الأسماك العظمية مع التأشير (10 درجات)",
+          "marks": 10
+        }
+      ]
+    },
+    {
+      "id": "his4-q1",
+      "paperId": "history-prep4lit-mid-2025",
+      "order": 1,
+      "statement": "س1: عرّف خمسة مما يأتي:",
+      "points": [
+        {
+          "text": "1_ الوزارة"
+        },
+        {
+          "text": "2_ الثقافة"
+        },
+        {
+          "text": "3_ الحجابة"
+        },
+        {
+          "text": "4_ ذات الصواري"
+        },
+        {
+          "text": "5_ الحسبة"
+        },
+        {
+          "text": "6_ العلاء بن الحضرمي"
+        }
+      ]
+    },
+    {
+      "id": "his4-q2",
+      "paperId": "history-prep4lit-mid-2025",
+      "order": 2,
+      "statement": "س2: علّل خمسة فقط:",
+      "points": [
+        {
+          "text": "1- عُرِفت الحقبة التاريخية التي سبقت الإسلام بالجاهلية؟"
+        },
+        {
+          "text": "2- اعتاد زياد بن أبيه أن يحتفظ بنسخة من جميع أوامره؟"
+        },
+        {
+          "text": "3- لما ظهر الإسلام وبلغت حركة الفتوح الإسلامية شعروا بأهمية الأسطول؟"
+        },
+        {
+          "text": "4- ازدهرت التجارة مع تدمر؟"
+        },
+        {
+          "text": "5- كان ديوان الخراج بمثابة وزارة المالية؟"
+        },
+        {
+          "text": "6- عزل الإمام علي بن أبي طالب عليه السلام بعض الولاة؟"
+        }
+      ]
+    },
+    {
+      "id": "his4-q3",
+      "paperId": "history-prep4lit-mid-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "أ) ما هي أصول الحضارة العربية الإسلامية؟"
+        },
+        {
+          "statement": "ب) تكلّم عن ديوان الجند؟"
+        }
+      ]
+    },
+    {
+      "id": "his4-q4",
+      "paperId": "history-prep4lit-mid-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "أ) اذكر الأعضاء الدائمين لديوان المظالم مع التوضيح."
+        },
+        {
+          "statement": "ب) اتخذ الخليفة عمر بن الخطاب سياسة بحرية دفاعية ضد الروم البيزنطيين، اذكرها؟"
+        }
+      ]
+    },
+    {
+      "id": "his4-q5",
+      "paperId": "history-prep4lit-mid-2025",
+      "order": 5,
+      "branches": [
+        {
+          "statement": "ما هي العوامل المؤثرة في قيام الحضارة العربية الإسلامية؟"
+        },
+        {
+          "statement": "ب) ما هو الفرق بين وزارة التفويض ووزارة التنفيذ؟"
+        }
+      ]
+    },
+    {
+      "id": "his4-q6",
+      "paperId": "history-prep4lit-mid-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "أ) أكمل الفراغات بما يناسبها:",
+          "points": [
+            {
+              "text": "1- في عهد الخليفة .................. تقدّم نظام البريد تقدماً ملموساً."
+            },
+            {
+              "text": "2- كان نظام الحكم في الحضارة المصرية .............. ويُلقّب الملك .............."
+            },
+            {
+              "text": "3- كان الخليفة .............. أول من مارس وظيفة الحسبة."
+            },
+            {
+              "text": "4- كان الوالي .............. أول من قام بغارة بحرية."
+            }
+          ]
+        },
+        {
+          "statement": "ب) من هم العباد؟"
+        }
+      ]
+    },
+    {
+      "id": "geo4-q1",
+      "paperId": "geography-prep4lit-mid-2025",
+      "order": 1,
+      "statement": "س1: عرّف خمساً مما يأتي:",
+      "points": [
+        {
+          "text": "1_ الفينيقيون"
+        },
+        {
+          "text": "2_ الخارطة المأمونية"
+        },
+        {
+          "text": "3_ البيانات"
+        },
+        {
+          "text": "4_ المسح الأرضي"
+        },
+        {
+          "text": "5_ المتغير"
+        },
+        {
+          "text": "6_ التبويب الزمني"
+        }
+      ]
+    },
+    {
+      "id": "geo4-q2",
+      "paperId": "geography-prep4lit-mid-2025",
+      "order": 2,
+      "branches": [
+        {
+          "statement": "أ) عرّف التبويب النوعي مع ذكر أقسامه مع الشرح معزّزاً إجابتك بالرسم؟"
+        },
+        {
+          "statement": "ب) هنالك بعض الأسس التي من خلالها التمييز بين البيانات المتصلة والبيانات المنفصلة، اذكرها بالتفصيل؟"
+        }
+      ]
+    },
+    {
+      "id": "geo4-q3",
+      "paperId": "geography-prep4lit-mid-2025",
+      "order": 3,
+      "branches": [
+        {
+          "statement": "أ) هنالك بعض التعاريف الخاصة بعلم الجغرافية، اذكرها بالتفصيل؟"
+        },
+        {
+          "statement": "ب) تكلّم عن المعرفة الجغرافية عند حضارات وادي النيل على صعيد الظواهر الفلكية ومحاولة تفسيرها؟"
+        }
+      ]
+    },
+    {
+      "id": "geo4-q4",
+      "paperId": "geography-prep4lit-mid-2025",
+      "order": 4,
+      "branches": [
+        {
+          "statement": "أ) عدّد فقط خطوات البحث العلمي الجغرافي؟"
+        },
+        {
+          "statement": "ب) يمكن تقسيم الأخطاء في البيانات الجغرافية إلى قسمين، اذكرها مع الشرح؟"
+        },
+        {
+          "statement": "ج) يمكن جمع البيانات من المصادر الابتدائية بطرق عدة، اذكر طريقة الهاتف؟"
+        }
+      ]
+    },
+    {
+      "id": "geo4-q5",
+      "paperId": "geography-prep4lit-mid-2025",
+      "order": 5,
+      "statement": "س5: اذكر بالتفصيل خصائص التبويب (التصنيف) الجيد؟"
+    },
+    {
+      "id": "geo4-q6",
+      "paperId": "geography-prep4lit-mid-2025",
+      "order": 6,
+      "branches": [
+        {
+          "statement": "أ) تُعد حضارة بلاد الرافدين واحدة من أقدم الحضارات الإنسانية القديمة، تكلّم عن أبرز ما حققته هذه المرحلة على صعيد رسم الخرائط (الكارتوغرافية)."
+        },
+        {
+          "statement": "ب) عدّد فقط العوامل التي أسهمت في ظهور وتطور علم الجغرافية؟"
+        },
+        {
+          "statement": "ج) يمكن تصنيف ما يحصل عليه الباحث أو الدارس من الحقل الميداني بعدة أمور، اشرح طريقة جمع العينات على اختلاف أنواعها؟"
         }
       ]
     }
