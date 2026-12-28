@@ -964,7 +964,7 @@ class _RichContentFieldState extends State<RichContentField> {
       focusNode: _focusNode,
       // بداية الكتابة من جهة اتجاه الواجهة: في العربية (RTL) يبدأ
       // المؤشر والإدخال من اليمين، فتُكتب المعادلة من اليمين داخل الجملة.
-      textDirection: Directionality.of(context).textDirection,
+      textDirection: Directionality.of(context),
       enabled: widget.enabled,
       minLines: 1,
       maxLines: null,

@@ -1133,7 +1133,7 @@ class _VisualEquationEditorState extends State<VisualEquationEditor> {
       // تتابع المكوّنات من جهة اتجاه الواجهة (يمين في العربية): أول
       // مكوّن يُكتب أقصى اليمين. صفوف البنى الداخلية (√/أس/قوس) تفرض
       // LTR على نفسها فلا ينعكس ترتيب داخل البنية الواحدة.
-      textDirection: Directionality.of(context).textDirection,
+      textDirection: Directionality.of(context),
       alignment: WrapAlignment.start,
       spacing: 6,
       runSpacing: 8,
