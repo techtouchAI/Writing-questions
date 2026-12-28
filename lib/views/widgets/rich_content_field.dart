@@ -962,6 +962,9 @@ class _RichContentFieldState extends State<RichContentField> {
     return TextField(
       controller: _controller,
       focusNode: _focusNode,
+      // بداية الكتابة من جهة اتجاه الواجهة: في العربية (RTL) يبدأ
+      // المؤشر والإدخال من اليمين، فتُكتب المعادلة من اليمين داخل الجملة.
+      textDirection: Directionality.of(context).textDirection,
       enabled: widget.enabled,
       minLines: 1,
       maxLines: null,
@@ -1023,31 +1026,31 @@ class _RichContentFieldState extends State<RichContentField> {
 
   Widget _buildSymbolKeyboard(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
-    return Directionality(
-      textDirection: TextDirection.ltr,
-      child: Container(
-        key: const Key('rich-content-symbol-keyboard'),
-        margin: const EdgeInsets.fromLTRB(8, 0, 8, 8),
-        padding: const EdgeInsets.all(8),
-        decoration: BoxDecoration(
-          color: colorScheme.surfaceContainerHighest.withOpacity(0.55),
-          borderRadius: BorderRadius.circular(8),
-          border: Border.all(color: colorScheme.outlineVariant),
-        ),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: <Widget>[
-            _structureRow(),
-            const SizedBox(height: 6),
-            _keyRow(_numberKeys),
-            _keyRow(_operatorKeys),
-            _keyRow(_topLetterKeys),
-            _keyRow(_middleLetterKeys, leadingFlex: 1, trailingFlex: 1),
-            _keyRow(_bottomLetterKeys, leadingFlex: 2, trailingFlex: 2),
-            _keyRow(_greekKeys),
-            _utilityRow(),
-          ],
-        ),
+    // اللوحة تتبع اتجاه الواجهة المحيط: في العربية (RTL) يبدأ كل صف
+    // من اليمين — أول مفتاح أقصى اليمين — كما تبدأ الكتابة اليدوية
+    // والكيبورد العربي، فتبدأ المعادلة من اليمين لا من اليسار.
+    return Container(
+      key: const Key('rich-content-symbol-keyboard'),
+      margin: const EdgeInsets.fromLTRB(8, 0, 8, 8),
+      padding: const EdgeInsets.all(8),
+      decoration: BoxDecoration(
+        color: colorScheme.surfaceContainerHighest.withOpacity(0.55),
+        borderRadius: BorderRadius.circular(8),
+        border: Border.all(color: colorScheme.outlineVariant),
+      ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: <Widget>[
+          _structureRow(),
+          const SizedBox(height: 6),
+          _keyRow(_numberKeys),
+          _keyRow(_operatorKeys),
+          _keyRow(_topLetterKeys),
+          _keyRow(_middleLetterKeys, leadingFlex: 1, trailingFlex: 1),
+          _keyRow(_bottomLetterKeys, leadingFlex: 2, trailingFlex: 2),
+          _keyRow(_greekKeys),
+          _utilityRow(),
+        ],
       ),
     );
   }

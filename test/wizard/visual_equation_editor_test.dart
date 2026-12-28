@@ -84,7 +84,9 @@ void main() {
         final rect = tester.getRect(viewport);
         // Drag in the blank gutter above the scrollbar, not a text field's
         // independent cursor/selection or a scrollbar thumb at its boundary.
-        await tester.dragFrom(Offset(rect.left + 2, rect.bottom - 10), const Offset(-160, 0));
+        // The Arabic (RTL) canvas starts from the right, so revealing the
+        // overflow to the left is a rightward drag that increases pixels.
+        await tester.dragFrom(Offset(rect.left + 2, rect.bottom - 10), const Offset(160, 0));
         await tester.pumpAndSettle();
         expect(position.pixels, greaterThan(before));
         final tail = find.byType(TextField).last;
