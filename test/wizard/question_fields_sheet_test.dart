@@ -9,7 +9,6 @@ import 'package:writing_questions_app/models/exam_document.dart';
 import 'package:writing_questions_app/models/exam_header_model.dart';
 import 'package:writing_questions_app/models/question_model.dart';
 import 'package:writing_questions_app/providers/exam_wizard_controller.dart';
-import 'package:writing_questions_app/views/widgets/mixed_content_editor.dart';
 import 'package:writing_questions_app/views/wizard/exam_preview_screen.dart';
 import 'package:writing_questions_app/views/wizard/question_fields_sheet.dart';
 
@@ -71,7 +70,8 @@ void main() {
     expect(find.byType(QuestionFieldsSheet), findsOneWidget);
     expect(find.text('خانات السؤال'), findsOneWidget);
     expect(find.text('منطوق السؤال'), findsOneWidget);
-    expect(find.text('نص السؤال (اختياري)'), findsOneWidget);
+    // للسؤال فرع موجود: نص السؤال العام لا يظهر (للفروع نصوصها الخاصة).
+    expect(find.text('نص السؤال (اختياري)'), findsNothing);
     expect(find.text('منطوق الفرع'), findsOneWidget);
 
     // درجة السؤال بحقل الخانات المباشر.
@@ -82,34 +82,43 @@ void main() {
     await tester.pump();
     expect(controller.questions.single.marksOverride, 12);
 
-    // منطوق الفرع يُكتب من حقل الخانات الغني (نفس محرر الورقة) فيُحفظ
-    // في النموذج فور إغلاق المحرر، بلا مغادرة مكان السؤال.
+    // منطوق الفرع يُكتب مباشرة داخل خانته في ورقة الخانات نفسها — بلا
+    // حوار متداخل وبلا زر حفظ: يصل النموذج فور الكتابة.
     await tester.tap(
       find.byKey(const ValueKey<String>('sheet-branch-statement-q1a')),
     );
     await tester.pump();
     await tester.pump();
+    expect(find.byType(Dialog), findsNothing);
+    expect(find.text('حفظ المحتوى'), findsNothing);
     await tester.enterText(
-      find
-          .descendant(
-            of: find.byType(MixedContentEditor),
-            matching: find.byType(TextField),
-          )
-          .first,
+      find.descendant(
+        of: find.byKey(
+          const ValueKey<String>('sheet-branch-statement-q1a'),
+        ),
+        matching: find.byType(TextField),
+      ),
       'منطوق فرع مكتوب بالخانات',
     );
-    await tester.tap(find.text('حفظ المحتوى'));
-    await tester.pump();
     await tester.pump();
     expect(
       controller.questions.single.branches.single.content.statement,
       'منطوق فرع مكتوب بالخانات',
     );
 
-    // فرع جديد ونقطة للسؤال من داخل الورقة نفسها.
+    // حذف الفرع الأخير يعيد إظهار نص السؤال (سؤال بلا فروع)، وإضافة
+    // فرع جديد تخفيه من جديد.
+    await tester.tap(
+      find.byKey(const ValueKey<String>('sheet-delete-branch-q1a')),
+    );
+    await tester.pumpAndSettle();
+    expect(controller.questions.single.branches, isEmpty);
+    expect(find.text('نص السؤال (اختياري)'), findsOneWidget);
+
     await tester.tap(find.byKey(const ValueKey<String>('sheet-add-branch')));
     await tester.pumpAndSettle();
-    expect(controller.questions.single.branches, hasLength(2));
+    expect(controller.questions.single.branches, hasLength(1));
+    expect(find.text('نص السؤال (اختياري)'), findsNothing);
 
     await tester.tap(
       find.byKey(const ValueKey<String>('sheet-question-add-point')),

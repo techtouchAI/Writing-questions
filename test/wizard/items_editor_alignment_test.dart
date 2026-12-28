@@ -93,13 +93,20 @@ void main() {
       initialItems: <BranchItem>[BranchItem(id: 'i1')],
     );
 
-    // النقر على الحقل الغني يفتح محرر المحتوى، وتُكتب فيه عبارة النقطة.
+    // النقر على الحقل يحوّله إلى كتابة مباشرة في مكانه — بلا أي حوار،
+    // وبلا زر حفظ: النص يصل النموذج فور كتابته.
     await tester.tap(find.byType(RichContentField).last);
     await tester.pump();
     await tester.pump();
-    await tester.enterText(find.byType(TextField).last, 'الأرض كروية');
-    await tester.tap(find.text('حفظ المحتوى'));
-    await tester.pump();
+    expect(find.byType(Dialog), findsNothing);
+    expect(find.text('حفظ المحتوى'), findsNothing);
+    await tester.enterText(
+      find.descendant(
+        of: find.byType(RichContentField),
+        matching: find.byType(TextField),
+      ),
+      'الأرض كروية',
+    );
     await tester.pump();
 
     expect(read().single.text, 'الأرض كروية');
@@ -148,5 +155,19 @@ void main() {
       findsNothing,
     );
     expect(read().single.text, r'احسب $1+1$');
+
+    // وعند اللمس يُكتب مباشرة في الخانة نفسها بصيغة خطية مقروءة
+    // («احسب 1+1») — لا دولارات ولا أكواد، وبلا نافذة وسيطة.
+    await tester.tap(find.byType(RichContentField).last);
+    await tester.pump();
+    await tester.pump();
+    final editingField = tester.widget<TextField>(
+      find.descendant(
+        of: find.byType(RichContentField),
+        matching: find.byType(TextField),
+      ),
+    );
+    expect(editingField.controller!.text, 'احسب 1+1');
+    expect(find.byType(Dialog), findsNothing);
   });
 }

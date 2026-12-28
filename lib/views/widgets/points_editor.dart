@@ -249,8 +249,8 @@ class _PointsEditorState extends State<PointsEditor> {
             ],
           ),
           const SizedBox(height: 8),
-          // نص النقطة: يُعرض بشكله النهائي (والمعادلات مرسومة) ويُحرَّر في
-          // محرر المحتوى المختلط — بلا أي كود LaTeX على الشاشة.
+          // نص النقطة: يُكتب مباشرة داخل الخانة نفسها — عرض نهائي قبل
+          // اللمس، وتحرير حي في موضعه بعده، بلا أي نافذة وسيطة.
           RichContentField(
             value: point.text,
             enabled: widget.enabled,

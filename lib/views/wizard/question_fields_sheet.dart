@@ -9,10 +9,11 @@ import '../widgets/rich_content_field.dart';
 /// خانات السؤال: طريقة الكتابة الثانية بجانب الكتابة المباشرة على الورقة.
 ///
 /// تُفتح من الشريط السياقي السفلي في المعاينة عند تحديد سؤال، فتعرض خانات
-/// بسيطة — منطوق السؤال، نصّه، درجته، نقاطه، ولكل فرع: منطوقه ونصّه
-/// ودرجته ونقاطه — بنفس إمكانيات الورقة (حقول غنية بالمعادلات المرئية).
-/// كل تعديل مربوط حياً بالنموذج، فيُحفظ السؤال وفروعه في مكانه على الورقة
-/// فور كتابته، ويكفي «تم» للإغلاق والعودة للورقة.
+/// بسيطة لهذا السؤال وحده بفروعه — منطوق السؤال، نصّه (للسؤال بلا فروع
+/// فقط؛ فالفروع تحمل نصوصها الخاصة)، درجته، نقاطه، ولكل فرع: منطوقه
+/// ونصّه ودرجته ونقاطه. كل خانة تُكتب مباشرة داخلها (بلا نوافذ متداخلة)
+/// وكل تعديل مربوط حياً بالنموذج، فيُحفظ السؤال وفروعه في مكانه على
+/// الورقة فور كتابته، ويكفي «تم» للإغلاق والعودة للورقة.
 class QuestionFieldsSheet extends StatelessWidget {
   const QuestionFieldsSheet({
     super.key,
@@ -109,7 +110,9 @@ class QuestionFieldsSheet extends StatelessWidget {
             const SizedBox(height: 4),
             const Text(
               'املأ الخانات فيُحفظ السؤال وفروعه في مكانه على الورقة فوراً. '
-              'وللكتابة المباشرة أغلق هذه الورقة واكتب في حقول الورقة نفسها.',
+              'اكتب مباشرة داخل كل خانة؛ وزر المعادلة الصغير يظهر عند '
+              'التركيز فيفتح لوحة الرموز في مكانها. وللكتابة المباشرة على '
+              'الورقة نفسها أغلق هذه الورقة واكتب في حقولها.',
               style: TextStyle(fontSize: 12.5, color: Colors.black54),
             ),
             const SizedBox(height: 12),
@@ -126,17 +129,21 @@ class QuestionFieldsSheet extends StatelessWidget {
               onChanged: (value) =>
                   controller.updateQuestionStatement(questionIndex, value),
             ),
-            const SizedBox(height: 12),
-            RichContentField(
-              key: const ValueKey<String>('sheet-question-body'),
-              label: _label('نص السؤال (اختياري)', 'Question text (optional)'),
-              hint: 'يُحذف من الورقة تلقائياً إذا تُرك فارغاً',
-              title: 'تحرير نص السؤال',
-              value: question.body,
-              minHeight: 56,
-              onChanged: (value) =>
-                  controller.updateQuestionBody(questionIndex, value),
-            ),
+            // نص السؤال للسؤال بلا فروع فقط: بوجود فروع تحمل كلٌّ منها
+            // نصها ومنطوقها، فلا حاجة لنص عام فوقها.
+            if (question.branches.isEmpty) ...<Widget>[
+              const SizedBox(height: 12),
+              RichContentField(
+                key: const ValueKey<String>('sheet-question-body'),
+                label: _label('نص السؤال (اختياري)', 'Question text (optional)'),
+                hint: 'يُحذف من الورقة تلقائياً إذا تُرك فارغاً',
+                title: 'تحرير نص السؤال',
+                value: question.body,
+                minHeight: 56,
+                onChanged: (value) =>
+                    controller.updateQuestionBody(questionIndex, value),
+              ),
+            ],
             const SizedBox(height: 12),
             Row(
               children: <Widget>[
@@ -323,16 +330,16 @@ class QuestionFieldsSheet extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.only(bottom: 8),
             child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
                 Expanded(
-                  child: TextFormField(
+                  // نص النقطة حقل مباشر كسائر الخانات: يُكتب في مكانه
+                  // وله زر المعادلة الصغير نفسه عند التركيز.
+                  child: RichContentField(
                     key: ValueKey<String>('$keyPrefix-point-${item.id}'),
-                    initialValue: item.text,
-                    decoration: InputDecoration(
-                      hintText: _label('نص النقطة...', 'Point text...'),
-                      isDense: true,
-                      border: const OutlineInputBorder(),
-                    ),
+                    hint: _label('نص النقطة...', 'Point text...'),
+                    value: item.text,
+                    minHeight: 40,
                     onChanged: (value) {
                       final owner = resolveOwner();
                       if (owner != null) {
