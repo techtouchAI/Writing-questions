@@ -321,6 +321,8 @@ void main() {
       expect(find.text('منطوق الفرع'), findsOneWidget);
       expect(find.text('درجة الفرع'), findsOneWidget);
       expect(find.text('نص الفرع (اختياري)'), findsOneWidget);
+      // للسؤال فرع: لا خانة «نص السؤال» العامة فوق الفروع.
+      expect(find.text('نص السؤال (اختياري)'), findsNothing);
       // خيارات النقطة تُكتب في محرر النقاط نفسه.
       expect(find.text('بغداد'), findsOneWidget);
       expect(find.text('البصرة'), findsOneWidget);

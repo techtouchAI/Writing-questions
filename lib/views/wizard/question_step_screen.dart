@@ -12,8 +12,9 @@ import 'branch_editor_card.dart';
 /// الخطوة 2 من المعالج: إعداد سؤال واحد بمنطوقه ونقاطه وفروعه (أ، ب، ج...).
 ///
 /// الحقول بترتيب الطباعة نفسه:
-/// الرقم ← المنطوق ← الدرجة (رقم خام يطبعه النظام «(٢٠ درجة)») ← النص (يُحذف
-/// من الورقة عند فراغه) ← النقاط المرقّمة ذات النص الحر ← الفروع.
+/// الرقم ← المنطوق ← الدرجة (رقم خام يطبعه النظام «(٢٠ درجة)») ← النص
+/// (يُحذف من الورقة عند فراغه، ولا يظهر أصلاً لسؤال له فروع — فالفروع
+/// تحمل نصوصها الخاصة) ← النقاط المرقّمة ذات النص الحر ← الفروع.
 ///
 /// - العنوان ديناميكي: «إعداد السؤال الأول» ثم «الثاني»...
 /// - الدرجة تلقائية (مجموع الفروع والنقاط) ما لم يكتب المدرس رقماً.
@@ -287,15 +288,16 @@ class _QuestionStepScreenState extends State<QuestionStepScreen> {
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: const Text(
-                  'اكتب النص في محرره، وأضف المعادلات من محرر النص والمعادلات: '
-                  'النص والمعادلات يظهران دائماً بشكلهما النهائي بلا أي أكواد.',
+                  'اكتب مباشرة داخل كل خانة، بلا نوافذ منفصلة. وعند الحاجة '
+                  'إلى معادلة يظهر زر صغير داخل الخانة يفتح لوحة الرموز '
+                  'في مكانها، فتُكتب المعادلة طبيعياً كما في Word.',
                   textDirection: TextDirection.rtl,
                 ),
               ),
             _buildQuestionNumberField(controller, questionIndex, question),
             const SizedBox(height: 12),
-            // منطوق السؤال: عرض نهائي + تحرير في محرر المحتوى المختلط (نص
-            // ومعادلات مرئية) — فلا يظهر كود LaTeX في أي مرحلة.
+            // منطوق السؤال: يُكتب مباشرة داخل الخانة نفسها (عرض نهائي
+            // قبل اللمس، وتحرير حي في موضعه بعد اللمس — بلا نافذة وسيطة).
             RichContentField(
               label: layout.isLtr ? 'Question statement' : 'منطوق السؤال',
               hint: layout.isLtr
@@ -349,18 +351,23 @@ class _QuestionStepScreenState extends State<QuestionStepScreen> {
                 ),
               ],
             ),
-            const SizedBox(height: 12),
-            RichContentField(
-              label: layout.isLtr
-                  ? 'Question text (optional)'
-                  : 'نص السؤال (اختياري)',
-              hint: 'يُحذف من الورقة تلقائياً إذا تُرك فارغاً',
-              title: 'تحرير نص السؤال',
-              value: question.body,
-              minHeight: 56,
-              onChanged: (value) =>
-                  controller.updateQuestionBody(questionIndex, value),
-            ),
+            // نص السؤال يظهر فقط للسؤال بلا فروع: متى أُنشئ فرع صار
+            // للفروع نصوصها الخاصة، فلا حاجة لنص سؤال عام فوقها. حذف
+            // الفروع جميعها يعيد إظهار الخانة كما كانت.
+            if (question.branches.isEmpty) ...<Widget>[
+              const SizedBox(height: 12),
+              RichContentField(
+                label: layout.isLtr
+                    ? 'Question text (optional)'
+                    : 'نص السؤال (اختياري)',
+                hint: 'يُحذف من الورقة تلقائياً إذا تُرك فارغاً',
+                title: 'تحرير نص السؤال',
+                value: question.body,
+                minHeight: 56,
+                onChanged: (value) =>
+                    controller.updateQuestionBody(questionIndex, value),
+              ),
+            ],
             const SizedBox(height: 12),
             TextFormField(
               initialValue: question.spacingAfter.toString(),
