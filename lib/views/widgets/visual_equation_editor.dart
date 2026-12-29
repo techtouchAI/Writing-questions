@@ -1039,9 +1039,13 @@ class _VisualEquationEditorState extends State<VisualEquationEditor> {
     );
   }
 
-  /// منطقة البناء البصري: اتجاه المعادلة الرياضي دائماً من اليسار إلى اليمين
-  /// (`TextDirection.ltr`) حتى داخل واجهة التطبيق العربية (`RTL`)، فلا تنعكس
-  /// مواقع الجذور أو الأسس أو الأقواس أو إشارة `=`.
+  /// منطقة البناء البصري: تتابع مكوّنات المعادلة يبدأ من جهة اتجاه
+  /// الواجهة — في العربية (`RTL`) من اليمين، فيُكتب أول مكوّن أقصى
+  /// اليمين وتمتد بقية المكوّنات إلى اليسار. أما داخل كل بنية (جذر،
+  /// كسر، أسس، أقواس) فيبقى الترتيب الرياضي القياسي من اليسار إلى
+  /// اليمين (`TextDirection.ltr` على صفوف البنى نفسها) فلا تنعكس
+  /// مواقع الجذور أو الأسس أو الأقواس أو إشارة `=` داخل البنية،
+  /// وتبقى المعاينة الحية الرسمية بالترتيب الرياضي المعتاد.
   Widget _buildModelArea(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
     if (_model.nodes.isEmpty) {
@@ -1086,36 +1090,34 @@ class _VisualEquationEditorState extends State<VisualEquationEditor> {
         });
         _focusAfterBuild(slot, caretOffset: slot.text.length);
       },
-      child: Directionality(
-        textDirection: TextDirection.ltr,
-        child: Container(
-          key: const Key('eq_canvas_ltr'),
-          width: double.infinity,
-          alignment: Alignment.centerLeft,
-          padding: const EdgeInsets.all(10),
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(10),
-            border: Border.all(color: colorScheme.outlineVariant),
-          ),
-          child: LayoutBuilder(
-            builder: (context, constraints) => Scrollbar(
+      child: Container(
+        key: const Key('eq_canvas_start'),
+        width: double.infinity,
+        // بداية التتابع من جهة الاتجاه: يمين في RTL، يسار في LTR.
+        alignment: AlignmentDirectional.centerStart,
+        padding: const EdgeInsets.all(10),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(10),
+          border: Border.all(color: colorScheme.outlineVariant),
+        ),
+        child: LayoutBuilder(
+          builder: (context, constraints) => Scrollbar(
+            controller: _modelScroll,
+            thumbVisibility: true,
+            child: SingleChildScrollView(
               controller: _modelScroll,
-              thumbVisibility: true,
-              child: SingleChildScrollView(
-                controller: _modelScroll,
-                key: const Key('eq_model_horizontal_scroll'),
-                scrollDirection: Axis.horizontal,
-                child: ConstrainedBox(
-                  constraints: BoxConstraints(minWidth: constraints.maxWidth),
-                  // Structured roots/scripts/fractions are indivisible. Give
-                  // them natural width rather than compressing their typography
-                  // into the dialog. Keep the default viewport clip and make
-                  // every component reachable by real horizontal scrolling.
-                  // Internal padding also preserves the existing delete grips.
-                  child: Padding(
-                    padding: const EdgeInsets.all(8),
-                    child: _buildSequence(_model.nodes),
-                  ),
+              key: const Key('eq_model_horizontal_scroll'),
+              scrollDirection: Axis.horizontal,
+              child: ConstrainedBox(
+                constraints: BoxConstraints(minWidth: constraints.maxWidth),
+                // Structured roots/scripts/fractions are indivisible. Give
+                // them natural width rather than compressing their typography
+                // into the dialog. Keep the default viewport clip and make
+                // every component reachable by real horizontal scrolling.
+                // Internal padding also preserves the existing delete grips.
+                child: Padding(
+                  padding: const EdgeInsets.all(8),
+                  child: _buildSequence(_model.nodes),
                 ),
               ),
             ),
@@ -1128,7 +1130,10 @@ class _VisualEquationEditorState extends State<VisualEquationEditor> {
   Widget _buildSequence(List<EqNode> nodes) {
     return Wrap(
       direction: Axis.horizontal,
-      textDirection: TextDirection.ltr,
+      // تتابع المكوّنات من جهة اتجاه الواجهة (يمين في العربية): أول
+      // مكوّن يُكتب أقصى اليمين. صفوف البنى الداخلية (√/أس/قوس) تفرض
+      // LTR على نفسها فلا ينعكس ترتيب داخل البنية الواحدة.
+      textDirection: Directionality.of(context),
       alignment: WrapAlignment.start,
       spacing: 6,
       runSpacing: 8,

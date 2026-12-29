@@ -112,10 +112,16 @@ void main() {
       expect(find.textContaining('حفظ المحتوى'), findsNothing);
 
       // الترتيب كلوحة المفاتيح: أرقام، ثم عمليات، ثم حروف (QWERTY)،
-      // ثم يونانية — كل صف تحت سابقه، وداخل الصف من اليسار لليمين.
+      // ثم يونانية — كل صف تحت سابقه. والمضيف عربي (RTL): تبدأ
+      // المعادلة واللوحة من اليمين، فالمفتاح الأول أقصى اليمين ويليه
+      // إلى اليسار.
       final top = tester.getTopLeft(find.text('1'));
       final second = tester.getTopLeft(find.text('2'));
-      expect(second.dx, greaterThan(top.dx));
+      expect(second.dx, lessThan(top.dx));
+      expect(
+        tester.getTopLeft(find.text('كسر')).dx,
+        greaterThan(tester.getTopLeft(find.text('√')).dx),
+      );
       expect(tester.getTopLeft(find.text('×')).dy, greaterThan(top.dy));
       expect(tester.getTopLeft(find.text('q')).dy,
           greaterThan(tester.getTopLeft(find.text('×')).dy));

@@ -213,7 +213,7 @@ void main() {
 
   group('Issue 2 — VisualEquationEditor Widget Lifecycle in Real RTL App Context', () {
     testWidgets(
-        'Scenario 2A: builds "\\sqrt{5}+\\sqrt{8}=" smoothly in RTL app with strict left-to-right visual coordinates',
+        'Scenario 2A: builds "\\sqrt{5}+\\sqrt{8}=" smoothly in RTL app with right-to-left entry coordinates',
         (tester) async {
       await _pumpRtlApp(tester, const _RtlEquationDialogHost());
       await tester.tap(find.text('فتح المعادلة'));
@@ -225,9 +225,11 @@ void main() {
       await tester.pumpAndSettle();
 
       // Verify inside RTL app that '√' symbol inside the equation canvas sits
-      // STRICTLY TO THE LEFT of its radicand TextField (never reversed as "5√")!
+      // STRICTLY TO THE LEFT of its radicand TextField (never reversed as "5√"):
+      // entry of the top-level sequence starts from the right, but the
+      // inside of each structure keeps the standard math order!
       final canvasSqrtFinder = find.descendant(
-        of: find.byKey(const Key('eq_canvas_ltr')),
+        of: find.byKey(const Key('eq_canvas_start')),
         matching: find.text('√'),
       );
       final sqrtSymbolDx = tester.getTopLeft(canvasSqrtFinder.first).dx;
@@ -252,16 +254,18 @@ void main() {
       await _tapVisible(tester, find.byKey(const Key('eq_nav_next')));
       await _tapVisible(tester, _toolBtn('='));
 
-      // Verify ALL 4 visual slots increase strictly left-to-right on screen:
-      // [5] < [+] < [8] < [=] even inside `Directionality.rtl`!
+      // Verify ALL 4 visual slots decrease strictly right-to-left on screen:
+      // entry starts from the right in the Arabic (RTL) app, so the first
+      // slot [5] is rightmost and [=] is leftmost — while the stored
+      // math order stays sqrt(5)+sqrt(8)= as asserted below!
       final allFields = find.byType(TextField);
       expect(allFields, findsNWidgets(4));
       final xs = <double>[
         for (var i = 0; i < 4; i++) tester.getTopLeft(allFields.at(i)).dx,
       ];
-      expect(xs[0], lessThan(xs[1]));
-      expect(xs[1], lessThan(xs[2]));
-      expect(xs[2], lessThan(xs[3]));
+      expect(xs[0], greaterThan(xs[1]));
+      expect(xs[1], greaterThan(xs[2]));
+      expect(xs[2], greaterThan(xs[3]));
 
       // Live preview widget exists and renders without fallback error!
       expect(find.byType(SafeMathTex), findsOneWidget);
